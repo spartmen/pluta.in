@@ -21,6 +21,14 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v6
 
+      - name: Prepare private SMTP configuration
+        env:
+          SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
+        run: |
+          test -n "$SMTP_PASSWORD" || (echo "Missing repository secret SMTP_PASSWORD" && exit 1)
+          mkdir -p private
+          printf "<?php\\nreturn ['smtp_password' => '%s'];\\n" "$(printf '%s' "$SMTP_PASSWORD" | base64 -w0)" > private/contact-config.php
+
       - name: Deploy website
         uses: SamKirkland/FTP-Deploy-Action@v4.4.0
         with:
@@ -41,3 +49,4 @@ jobs:
             .vscode/**
             **/node_modules/**
             **/README.md
+          private/contact-config.php
