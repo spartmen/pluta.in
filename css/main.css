@@ -86,3 +86,30 @@
   .contact-form .contact-hint{grid-column:1}
   .contact-form .button{width:100%;justify-content:space-between}
 }
+
+
+/* Portal wyboru strony */
+.portal-page{min-height:100vh;background:var(--navy);color:#fff;display:grid;place-items:center;overflow-x:hidden;position:relative}
+.portal-page:before{content:"";position:fixed;width:620px;height:620px;border-radius:50%;right:-180px;top:-230px;background:radial-gradient(circle,rgba(197,168,117,.13),transparent 68%);pointer-events:none}
+.portal{width:min(920px,calc(100% - 48px));padding:70px 0 34px;position:relative;z-index:1}
+.portal-brand{font-size:15px;font-weight:800;letter-spacing:.18em;margin-bottom:78px;color:#fff}
+.portal-brand span{color:var(--gold)}
+.portal .eyebrow{margin-bottom:20px}
+.portal h1{font-size:clamp(48px,7vw,76px);line-height:1.04;letter-spacing:-.055em;font-weight:600;margin:0 0 18px}
+.portal h1 em{font-family:var(--serif);font-weight:400;color:var(--gold)}
+.portal-intro{color:#aeb9c8;font-size:15px;margin-bottom:38px}
+.portal-choices{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.portal-card{min-height:245px;padding:27px 29px;background:#17263b;border:1px solid rgba(255,255,255,.12);display:flex;flex-direction:column;position:relative;transition:transform .2s,border-color .2s,background .2s}
+.portal-card-active:hover{transform:translateY(-5px);border-color:var(--gold);background:#1b2c43}
+.portal-card-number{font-size:10px;letter-spacing:.15em;color:var(--gold)}
+.portal-card-name{font-family:var(--serif);font-size:38px;margin-top:22px}
+.portal-card-description{font-size:12px;color:#aeb9c8;margin-top:7px}
+.portal-card-action{margin-top:auto;padding-top:24px;font-size:11px;font-weight:700;letter-spacing:.04em;color:#e8d5b2;display:flex;justify-content:space-between}
+.portal-card-action b{font-size:17px;font-weight:400}
+.portal-card-coming{background:rgba(255,255,255,.035);border-style:dashed;border-color:rgba(255,255,255,.2)}
+.portal-card-coming .portal-card-name{color:#c6ccd5}
+.coming-label{position:absolute;right:25px;top:24px;padding:6px 9px;border:1px solid rgba(197,168,117,.45);color:var(--gold);font-size:9px;letter-spacing:.12em;text-transform:uppercase}
+.portal-card-coming .portal-card-action{color:#8996a8}
+.portal-footer{margin:54px 0 0;color:#77869a;font-size:9px;letter-spacing:.17em}
+.portal-footer span{color:var(--gold);padding:0 8px}
+@media(max-width:600px){.portal{padding:42px 0 25px}.portal-brand{margin-bottom:62px}.portal-choices{grid-template-columns:1fr}.portal-card{min-height:215px}.portal-footer{margin-top:35px}}
