@@ -6,7 +6,7 @@ header('Cache-Control: no-store');
 header('X-Content-Type-Options: nosniff');
 
 function finish(string $status): never {
-    header('Location: /?status=' . rawurlencode($status) . '#contact', true, 303);
+    header('Location: /dawid/?status=' . rawurlencode($status) . '#contact', true, 303);
     exit;
 }
 function smtp_read($socket): string {
