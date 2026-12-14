@@ -27,7 +27,7 @@ jobs:
         run: |
           test -n "$SMTP_PASSWORD" || (echo "Missing repository secret SMTP_PASSWORD" && exit 1)
           mkdir -p private
-          printf "<?php\\nreturn ['smtp_password' => '%s'];\\n" "$(printf '%s' "$SMTP_PASSWORD" | base64 -w0)" > private/contact-config.php
+          printf "<?php\\nreturn ['smtp_password' => base64_decode('%s', true)];\\n" "$(printf '%s' "$SMTP_PASSWORD" | base64 -w0)" > private/contact-config.php
 
       - name: Deploy website
         uses: SamKirkland/FTP-Deploy-Action@v4.4.0
@@ -49,4 +49,3 @@ jobs:
             .vscode/**
             **/node_modules/**
             **/README.md
-          private/contact-config.php
