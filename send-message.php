@@ -6,7 +6,7 @@ header('Cache-Control: no-store');
 header('X-Content-Type-Options: nosniff');
 
 function finish(string $status): never {
-    header('Location: /#contact?status=' . rawurlencode($status), true, 303);
+    header('Location: /?status=' . rawurlencode($status) . '#contact', true, 303);
     exit;
 }
 function smtp_read($socket): string {
@@ -46,9 +46,9 @@ $name = trim((string) ($_POST['name'] ?? ''));
 $email = trim((string) ($_POST['email'] ?? ''));
 $subject = trim((string) ($_POST['subject'] ?? ''));
 $message = trim((string) ($_POST['message'] ?? ''));
-$consent = (string) ($_POST['consent'] ?? '');
+$privacyAck = (string) ($_POST['privacy_ack'] ?? '');
 
-if ($consent !== 'yes' || $name === '' || strlen($name) > 160 ||
+if ($privacyAck !== 'yes' || $name === '' || strlen($name) > 160 ||
     !filter_var($email, FILTER_VALIDATE_EMAIL) || strlen($email) > 254 ||
     $subject === '' || strlen($subject) > 240 ||
     $message === '' || strlen($message) > 10000) {
