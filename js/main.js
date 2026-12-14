@@ -14,6 +14,24 @@
       toggle.setAttribute('aria-label', 'Otwórz menu');
     }));
   }
+  const params = new URLSearchParams(window.location.search);
+  const status = params.get('status');
+  const contact = document.querySelector('.contact-form');
+  const messages = {
+    sent: 'Dziękuję. Wiadomość została wysłana.',
+    invalid: 'Sprawdź poprawność wypełnionych pól i zaznaczenie potwierdzenia zapoznania się z informacją o prywatności.',
+    limit: 'Wysłano już kilka wiadomości. Spróbuj ponownie za kilka minut.',
+    error: 'Nie udało się wysłać wiadomości. Spróbuj ponownie później.'
+  };
+  if (status && messages[status] && contact) {
+    const notice = document.createElement('p');
+    notice.className = 'contact-status ' + (status === 'sent' ? 'success' : 'error');
+    notice.setAttribute('role', 'status');
+    notice.textContent = messages[status];
+    contact.parentNode.insertBefore(notice, contact);
+    if (status === 'sent') contact.reset();
+    window.history.replaceState({}, document.title, window.location.pathname + '#contact');
+  }
   const year = document.querySelector('#year');
   if (year) year.textContent = new Date().getFullYear();
 })();
