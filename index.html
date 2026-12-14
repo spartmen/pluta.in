@@ -6,7 +6,50 @@
   <meta name="theme-color" content="#101a2b">
   <meta name="description" content="Pluta.in — wybierz stronę Dawida lub Katarzyny.">
   <title>Pluta.in | Wybierz stronę</title>
-  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/main.css?v=portal2">
+  <style>
+*{box-sizing:border-box}
+html{min-height:100%;background:#101a2b}
+body.portal-page{margin:0;min-height:100vh;background:#101a2b!important;color:#fff!important;font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.55;display:flex;align-items:center;justify-content:center;padding:32px 22px;overflow-x:hidden}
+.portal-page:before{content:"";position:fixed;inset:auto -160px -240px auto;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,rgba(197,168,117,.17),transparent 68%);pointer-events:none}
+.portal{width:100%;max-width:920px;margin:auto;position:relative;z-index:1;padding:24px 0}
+.portal-brand{font-size:14px;font-weight:800;letter-spacing:.2em;color:#fff;margin:0 0 58px}
+.portal-brand span{color:#c5a875}
+.portal .eyebrow{display:flex;align-items:center;gap:12px;margin:0 0 20px;color:#c5a875;font-size:10px;font-weight:700;letter-spacing:.2em;text-transform:uppercase}
+.portal .eyebrow-line{display:inline-block;width:28px;height:1px;background:#c5a875}
+.portal h1{font-size:clamp(42px,8vw,72px);line-height:1.02;letter-spacing:-.055em;font-weight:650;color:#fff;margin:0 0 18px}
+.portal h1 em{font-family:Georgia,serif;font-weight:400;color:#c5a875}
+.portal-intro{font-size:15px;color:#b8c2d0;margin:0 0 32px}
+.portal-choices{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.portal-card{min-width:0;min-height:230px;padding:25px 26px;background:#192940;border:1px solid rgba(255,255,255,.13);display:flex;flex-direction:column;position:relative;border-radius:3px;color:#fff!important}
+.portal-card-active{border-color:rgba(197,168,117,.65);transition:transform .2s,border-color .2s,background .2s}
+.portal-card-active:hover{transform:translateY(-4px);border-color:#c5a875;background:#20334c}
+.portal-card-number{font-size:10px;letter-spacing:.16em;color:#c5a875}
+.portal-card-name{font-family:Georgia,serif;font-size:36px;line-height:1.15;color:#fff;margin-top:24px}
+.portal-card-description{font-size:12px;line-height:1.6;color:#b8c2d0;margin-top:9px}
+.portal-card-action{margin-top:auto;padding-top:24px;font-size:11px;font-weight:700;letter-spacing:.04em;color:#e8d5b2;display:flex;justify-content:space-between;align-items:center}
+.portal-card-action b{font-size:18px;font-weight:400}
+.portal-card-coming{background:rgba(255,255,255,.035);border:1px dashed rgba(255,255,255,.22)}
+.portal-card-coming .portal-card-name{color:#cbd1da}
+.coming-label{position:absolute;right:20px;top:20px;padding:5px 8px;border:1px solid rgba(197,168,117,.5);color:#d8bd8e;font-size:8px;letter-spacing:.12em;text-transform:uppercase}
+.portal-card-coming .portal-card-action{color:#929fb0}
+.portal-footer{margin:42px 0 0;color:#8290a3;font-size:9px;letter-spacing:.16em}
+.portal-footer span{color:#c5a875;padding:0 8px}
+@media(max-width:620px){
+ body.portal-page{padding:27px 22px;align-items:flex-start}
+ .portal{padding:18px 0 10px}
+ .portal-brand{margin-bottom:52px}
+ .portal h1{font-size:clamp(42px,12vw,58px);line-height:1.04}
+ .portal-intro{margin-bottom:25px;font-size:14px}
+ .portal-choices{grid-template-columns:1fr;gap:12px}
+ .portal-card{min-height:174px;padding:20px 21px}
+ .portal-card-name{font-size:30px;margin-top:16px}
+ .portal-card-description{font-size:11px;margin-top:6px}
+ .portal-card-action{padding-top:17px}
+ .portal-card-coming{min-height:160px}
+ .portal-footer{margin-top:30px}
+}
+</style>
 </head>
 <body class="portal-page">
   <main class="portal">
