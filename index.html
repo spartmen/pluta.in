@@ -106,7 +106,35 @@
     <section class="section contact-section" id="contact">
       <div class="container contact-inner">
         <div><p class="eyebrow">04 / Kontakt</p><h2>Masz ciekawy temat?<br><em>Porozmawiajmy.</em></h2></div>
-        <div class="contact-copy"><p>Chętnie wymienię doświadczenia i porozmawiam o zarządzaniu rozwojem IT, projektach oraz współpracy zespołów.</p><a class="button button-primary" href="https://github.com/spartmen" target="_blank" rel="noopener noreferrer">Znajdź mnie na GitHubie <span aria-hidden="true">↗</span></a><p class="contact-hint">Dane kontaktowe zostaną uzupełnione po skonfigurowaniu firmowej skrzynki i formularza.</p></div>
+        <div class="contact-copy">
+          <p>Chętnie wymienię doświadczenia i porozmawiam o zarządzaniu rozwojem IT, projektach oraz współpracy zespołów. Napisz do mnie — odpowiem najszybciej, jak to możliwe.</p>
+          <form class="contact-form" action="send-message.php" method="post">
+            <div class="form-row">
+              <label for="contact-name">Imię</label>
+              <input id="contact-name" name="name" type="text" autocomplete="name" maxlength="80" required>
+            </div>
+            <div class="form-row">
+              <label for="contact-email">Adres e-mail</label>
+              <input id="contact-email" name="email" type="email" autocomplete="email" maxlength="254" required>
+            </div>
+            <div class="form-row">
+              <label for="contact-subject">Temat</label>
+              <input id="contact-subject" name="subject" type="text" maxlength="120" required>
+            </div>
+            <div class="form-row">
+              <label for="contact-message">Wiadomość</label>
+              <textarea id="contact-message" name="message" rows="5" maxlength="5000" required></textarea>
+            </div>
+            <div class="form-trap" aria-hidden="true">
+              <label for="website">Nie wypełniaj tego pola</label>
+              <input id="website" name="website" type="text" tabindex="-1" autocomplete="off">
+            </div>
+            <label class="consent-label"><input type="checkbox" name="consent" value="yes" required><span>Wyrażam zgodę na kontakt w celu udzielenia odpowiedzi na przesłaną wiadomość. <a href="privacy.html" target="_blank" rel="noopener">Informacja o prywatności</a>.</span></label>
+            <button class="button button-primary" type="submit">Wyślij wiadomość <span aria-hidden="true">→</span></button>
+            <p class="contact-hint" role="status">Formularz służy wyłącznie do kontaktu w sprawie przesłanej wiadomości.</p>
+          </form>
+          <a class="text-link contact-github" href="https://github.com/spartmen" target="_blank" rel="noopener noreferrer">Znajdź mnie na GitHubie ↗</a>
+        </div>
       </div>
     </section>
   </main>
