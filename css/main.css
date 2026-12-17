@@ -113,3 +113,22 @@
 .portal-footer{margin:54px 0 0;color:#77869a;font-size:9px;letter-spacing:.17em}
 .portal-footer span{color:var(--gold);padding:0 8px}
 @media(max-width:600px){.portal{padding:42px 0 25px}.portal-brand{margin-bottom:62px}.portal-choices{grid-template-columns:1fr}.portal-card{min-height:215px}.portal-footer{margin-top:35px}}
+
+/* Floating back-to-top button on Dawid profile */
+.floating-back-top{
+  position:fixed;right:24px;bottom:24px;z-index:40;
+  display:flex;align-items:center;gap:9px;
+  padding:12px 16px;
+  color:#fff;background:rgba(16,26,43,.94);
+  border:1px solid rgba(197,168,117,.65);
+  box-shadow:0 10px 28px rgba(16,26,43,.2);
+  font-size:11px;font-weight:700;letter-spacing:.04em;
+  opacity:0;visibility:hidden;transform:translateY(12px);
+  transition:opacity .22s,visibility .22s,transform .22s,background .22s;
+  backdrop-filter:blur(10px);
+}
+.floating-back-top span{font-size:19px;line-height:1;color:#c5a875}
+.floating-back-top.is-visible{opacity:1;visibility:visible;transform:translateY(0)}
+.floating-back-top:hover{background:#24354d;border-color:#c5a875}
+@media(max-width:600px){.floating-back-top{right:16px;bottom:18px;padding:12px 14px;border-radius:2px}.floating-back-top small{font-size:10px}}
+@media(prefers-reduced-motion:reduce){.floating-back-top{transition:none}}
