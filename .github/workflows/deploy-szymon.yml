@@ -1,0 +1,42 @@
+name: Deploy Akademia Szymona to Hostido
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - "nauka/**"
+      - ".github/workflows/deploy-szymon.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: deploy-akademia-szymon
+  cancel-in-progress: true
+
+jobs:
+  deploy-szymon:
+    name: Deploy learning portal to /szymon/
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout main
+        uses: actions/checkout@v6
+
+      - name: Deploy only the learning portal to Szymon directory
+        uses: SamKirkland/FTP-Deploy-Action@v4.4.0
+        with:
+          server: ${{ secrets.FTP_SERVER }}
+          username: ${{ secrets.FTP_USERNAME }}
+          password: ${{ secrets.FTP_PASSWORD }}
+          protocol: ftps
+          port: 21
+          security: strict
+          local-dir: ./nauka/
+          server-dir: ./szymon/
+          timeout: 180000
+          exclude: |
+            **/.git*
+            **/.git*/**
+            **/README.md
