@@ -57,3 +57,18 @@
  .panel{padding:20px 17px}
  .answerrow button{padding:11px}
 }
+
+/* Fix mobile horizontal overflow and enforce academy card styling */
+html,body{width:100%;max-width:100%;overflow-x:hidden}
+body{min-width:0}
+.shell,.panel,.welcome,.grid,.subject,.hero,.tasks,.task{max-width:100%;min-width:0}
+.shell{width:100%}
+.welcome{overflow:hidden}
+.welcome>div:first-child{min-width:0;max-width:100%}
+.heading,.welcome h1,.intro,.welcome p{overflow-wrap:anywhere;word-break:normal}
+.grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.subject{color:var(--ink)!important;text-decoration:none!important}
+.subject h2{color:var(--navy)}
+.subject p{color:var(--muted)}
+.subject .action{color:#365b91}
+@media(max-width:700px){.grid{grid-template-columns:minmax(0,1fr)}.shell{width:100%;padding-left:14px;padding-right:14px}.welcome{width:100%}.welcome .heading{font-size:clamp(28px,8vw,36px)}.intro{max-width:100%}}
