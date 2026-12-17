@@ -32,6 +32,12 @@
     if (status === 'sent') contact.reset();
     window.history.replaceState({}, document.title, window.location.pathname + '#contact');
   }
+  const backTop = document.querySelector('.floating-back-top');
+  if (backTop) {
+    const updateBackTop = () => backTop.classList.toggle('is-visible', window.scrollY > 420);
+    updateBackTop();
+    window.addEventListener('scroll', updateBackTop, { passive: true });
+  }
   const year = document.querySelector('#year');
   if (year) year.textContent = new Date().getFullYear();
 })();
