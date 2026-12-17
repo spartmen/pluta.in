@@ -1,0 +1,44 @@
+name: Deploy Akademia preview to Hostido
+
+on:
+  push:
+    branches:
+      - preview/learning-portal
+    paths:
+      - "nauka/**"
+      - ".github/workflows/deploy-preview.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: deploy-akademia-preview
+  cancel-in-progress: true
+
+jobs:
+  deploy-preview:
+    name: Deploy isolated preview under /podglad/
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout preview branch
+        uses: actions/checkout@v6
+        with:
+          ref: preview/learning-portal
+
+      - name: Deploy only the learning portal to preview folder
+        uses: SamKirkland/FTP-Deploy-Action@v4.4.0
+        with:
+          server: ${{ secrets.FTP_SERVER }}
+          username: ${{ secrets.FTP_USERNAME }}
+          password: ${{ secrets.FTP_PASSWORD }}
+          protocol: ftps
+          port: 21
+          security: strict
+          local-dir: ./nauka/
+          server-dir: ./podglad/
+          timeout: 180000
+          exclude: |
+            **/.git*
+            **/.git*/**
+            **/README.md
