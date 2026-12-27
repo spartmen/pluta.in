@@ -45,7 +45,8 @@ if (!$validMenu) {
   $soupPool = array_values(array_filter($recipes, $isSoup));
   $mainPool = array_values(array_filter($recipes, fn($r)=>!$isSoup($r)));
   $pickWeighted = function(array $pool, int $count, array $exclude) use ($ratings) {
-    $pool = array_values(array_filter($pool, fn($r)=>!in_array((int)$r['id'],$exclude,true)));
+    // Recipes rated with a thumbs-down are excluded from future random menus.
+    $pool = array_values(array_filter($pool, fn($r)=>(int)($ratings[(string)$r['id']]??0) !== -1 && !in_array((int)$r['id'],$exclude,true)));
     if(count($pool)<$count) $pool = array_values(array_filter($pool, fn($r)=>!in_array((int)$r['id'],$exclude,true)));
     $weighted=[];
     foreach($pool as $r) {
