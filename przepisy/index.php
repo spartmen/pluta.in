@@ -22,32 +22,42 @@ $now = new DateTimeImmutable('now');
 $weekStart = $now->modify('monday this week')->setTime(15,0);
 if ($now < $weekStart) $weekStart = $weekStart->modify('-7 days');
 $weekKey = $weekStart->format('o-\\WW');
+
+// Soup recipes are explicitly separated from main courses.
+$soupIds = [1,9,17,23,24,25,26,38,39,50,53,132,133,134,135,136,137,138,139,140,141,142,143,144,145,146,147,148,149,150,151];
+$isSoup = fn($r) => in_array((int)$r['id'], $soupIds, true);
+$history = file_exists($historyFile) ? (json_decode((string)file_get_contents($historyFile),true) ?: []) : [];
 $menu = array_values(array_unique(array_map('intval', $history[$weekKey] ?? [])));
-if (count($menu) < 14) {
-  $lastIds = [];
-  foreach (array_slice(array_values($history), -4) as $old) $lastIds = array_merge($lastIds, $old);
-  $ratingsFile = __DIR__ . '/data/ratings.json';
-  $ratings = file_exists($ratingsFile) ? (json_decode((string)file_get_contents($ratingsFile), true) ?: []) : [];
-  $pool = array_values(array_filter($recipes, fn($r)=>!in_array((int)$r['id'],$lastIds,true) && !in_array((int)$r['id'],$menu,true)));
-  if(count($pool) < (14-count($menu))) $pool=array_values(array_filter($recipes, fn($r)=>!in_array((int)$r['id'],$menu,true)));
-  $weighted = [];
-  foreach($pool as $r) {
-    $rating = (int)($ratings[(string)$r['id']] ?? 0);
-    $copies = $rating > 0 ? 2 : 1;
-    for($i=0;$i<$copies;$i++) $weighted[]=$r;
-  }
-  shuffle($weighted);
-  $chosen=[]; foreach($weighted as $r) if(!in_array($r['id'],$chosen,true)) $chosen[]=$r['id'];
-  $menu=array_merge($menu,array_slice($chosen,0,14-count($menu)));
-  $history[$weekKey]=$menu;
-  file_put_contents($historyFile,json_encode($history,JSON_PRETTY_PRINT|JSON_UNESCAPED_UNICODE),LOCK_EX);
+$validMenu = count($menu) === 14;
+if ($validMenu) {
+  $menuRecipes = array_values(array_filter($recipes, fn($r)=>in_array((int)$r['id'],$menu,true)));
+  $soupCount = count(array_filter($menuRecipes,$isSoup));
+  $validMenu = count($menuRecipes) === 14 && $soupCount === 7;
 }
-if (!$menu) {
+if (!$validMenu) {
   $lastIds = [];
   foreach (array_slice(array_values($history), -4) as $old) $lastIds = array_merge($lastIds, $old);
-  $pool = array_values(array_filter($recipes, fn($r)=>!in_array($r['id'],$lastIds,true)));
-  if(count($pool)<7) $pool=$recipes;
-  shuffle($pool); $menu=array_column(array_slice($pool,0,7),'id');
+  $soupPool = array_values(array_filter($recipes, $isSoup));
+  $mainPool = array_values(array_filter($recipes, fn($r)=>!$isSoup($r)));
+  $pickWeighted = function(array $pool, int $count, array $exclude) use ($ratings) {
+    $pool = array_values(array_filter($pool, fn($r)=>!in_array((int)$r['id'],$exclude,true)));
+    if(count($pool)<$count) $pool = array_values(array_filter($pool, fn($r)=>!in_array((int)$r['id'],$exclude,true)));
+    $weighted=[];
+    foreach($pool as $r) {
+      $rating=(int)($ratings[(string)$r['id']]??0);
+      $copies=$rating>0?2:1;
+      for($i=0;$i<$copies;$i++) $weighted[]=$r;
+    }
+    shuffle($weighted);
+    $chosen=[];
+    foreach($weighted as $r) if(!in_array((int)$r['id'],$chosen,true)) $chosen[]=(int)$r['id'];
+    return array_slice($chosen,0,$count);
+  };
+  $soupMenu=$pickWeighted($soupPool,7,$lastIds);
+  $mainMenu=$pickWeighted($mainPool,7,$lastIds);
+  // Alternate a soup and a main course for each weekday.
+  $menu=[];
+  for($i=0;$i<7;$i++){ $menu[]=$soupMenu[$i]; $menu[]=$mainMenu[$i]; }
   $history[$weekKey]=$menu;
   file_put_contents($historyFile,json_encode($history,JSON_PRETTY_PRINT|JSON_UNESCAPED_UNICODE),LOCK_EX);
 }
