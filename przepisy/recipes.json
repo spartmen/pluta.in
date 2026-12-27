@@ -1261,5 +1261,3316 @@
       "Przygotuj dodatek skrobiowy i podaj świeżo po przygotowaniu."
     ],
     "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 58,
+    "name": "Zapiekanka ziemniaczana z brokułem",
+    "note": "Rodzinny przepis na cztery porcje, z łagodnymi przyprawami i możliwością podania dodatków osobno.",
+    "time": 55,
+    "ingredients": [
+      "700 g ziemniaków lub warzyw z nazwy",
+      "250 g dodatkowych warzyw",
+      "1 cebula",
+      "150 g sera, fety lub twarogu",
+      "2 łyżki oliwy",
+      "150 ml passaty, jogurtu lub bulionu",
+      "zioła, sól, pieprz"
+    ],
+    "steps": [
+      "Warzywa pokrój równo, twardsze podgotuj 8–10 minut; cebulę posiekaj.",
+      "Podsmaż cebulę na oliwie, przygotuj sos i farsz wskazany w nazwie, dopraw ziołami.",
+      "Ułóż składniki w naczyniu, dodaj sos i ser/farsz, skrop oliwą.",
+      "Piecz w 190°C przez 30–40 minut, aż warzywa zmiękną, a wierzch się zarumieni."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 59,
+    "name": "Kurczak w sosie cytrynowo-ziołowym",
+    "note": "Rodzinny przepis na cztery porcje, z łagodnymi przyprawami i możliwością podania dodatków osobno.",
+    "time": 55,
+    "ingredients": [
+      "700 g kurczaka",
+      "700 g ziemniaków lub 250 g ryżu",
+      "2 marchewki",
+      "1 cebula",
+      "1 papryka lub cukinia",
+      "2 łyżki oliwy",
+      "150 ml bulionu",
+      "zioła, łagodna papryka, sól i pieprz"
+    ],
+    "steps": [
+      "Mięso i warzywa pokrój, kurczaka dopraw ziołami i papryką.",
+      "Obsmaż kurczaka na oliwie, dodaj cebulę i warzywa, krótko podsmaż.",
+      "Wlej bulion, przykryj i duś 20 minut lub piecz w 200°C około 30 minut, aż mięso będzie gotowe.",
+      "Ugotuj ziemniaki, ryż albo kaszę, dopraw sos i podawaj."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 60,
+    "name": "Indyk duszony z cukinią",
+    "note": "Rodzinny przepis na cztery porcje, z łagodnymi przyprawami i możliwością podania dodatków osobno.",
+    "time": 55,
+    "ingredients": [
+      "700 g kurczaka",
+      "700 g ziemniaków lub 250 g ryżu",
+      "2 marchewki",
+      "1 cebula",
+      "1 papryka lub cukinia",
+      "2 łyżki oliwy",
+      "150 ml bulionu",
+      "zioła, łagodna papryka, sól i pieprz"
+    ],
+    "steps": [
+      "Mięso i warzywa pokrój, kurczaka dopraw ziołami i papryką.",
+      "Obsmaż kurczaka na oliwie, dodaj cebulę i warzywa, krótko podsmaż.",
+      "Wlej bulion, przykryj i duś 20 minut lub piecz w 200°C około 30 minut, aż mięso będzie gotowe.",
+      "Ugotuj ziemniaki, ryż albo kaszę, dopraw sos i podawaj."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 61,
+    "name": "Kurczak z kaszą bulgur",
+    "note": "Rodzinny przepis na cztery porcje, z łagodnymi przyprawami i możliwością podania dodatków osobno.",
+    "time": 55,
+    "ingredients": [
+      "250 g kaszy z nazwy",
+      "400 g kurczaka, pieczarek lub warzyw",
+      "1 cebula",
+      "2 marchewki",
+      "1 cukinia lub 250 g pieczarek",
+      "600 ml bulionu",
+      "1 łyżka oliwy",
+      "100 g fety lub twarogu opcjonalnie",
+      "natka, sól, pieprz"
+    ],
+    "steps": [
+      "Kaszę przepłucz, warzywa i główny składnik pokrój; cebulę posiekaj.",
+      "Na oliwie podsmaż cebulę, mięso lub warzywa przez 5–7 minut.",
+      "Wsyp kaszę, wlej bulion i gotuj pod przykryciem zgodnie z jej rodzajem, dolewając płyn w razie potrzeby.",
+      "Dopraw, dodaj zieleninę i opcjonalnie fetę; kuskus przygotuj przez zalanie wrzątkiem i odstaw na 5 minut."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 62,
+    "name": "Pulpeciki z indyka w sosie pomidorowym",
+    "note": "Rodzinny przepis na cztery porcje, z łagodnymi przyprawami i możliwością podania dodatków osobno.",
+    "time": 55,
+    "ingredients": [
+      "700 g kurczaka",
+      "700 g ziemniaków lub 250 g ryżu",
+      "2 marchewki",
+      "1 cebula",
+      "1 papryka lub cukinia",
+      "2 łyżki oliwy",
+      "150 ml bulionu",
+      "zioła, łagodna papryka, sól i pieprz"
+    ],
+    "steps": [
+      "Mięso i warzywa pokrój, kurczaka dopraw ziołami i papryką.",
+      "Obsmaż kurczaka na oliwie, dodaj cebulę i warzywa, krótko podsmaż.",
+      "Wlej bulion, przykryj i duś 20 minut lub piecz w 200°C około 30 minut, aż mięso będzie gotowe.",
+      "Ugotuj ziemniaki, ryż albo kaszę, dopraw sos i podawaj."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 63,
+    "name": "Kurczak teriyaki łagodny",
+    "note": "Rodzinny przepis na cztery porcje, z łagodnymi przyprawami i możliwością podania dodatków osobno.",
+    "time": 55,
+    "ingredients": [
+      "700 g kurczaka",
+      "700 g ziemniaków lub 250 g ryżu",
+      "2 marchewki",
+      "1 cebula",
+      "1 papryka lub cukinia",
+      "2 łyżki oliwy",
+      "150 ml bulionu",
+      "zioła, łagodna papryka, sól i pieprz"
+    ],
+    "steps": [
+      "Mięso i warzywa pokrój, kurczaka dopraw ziołami i papryką.",
+      "Obsmaż kurczaka na oliwie, dodaj cebulę i warzywa, krótko podsmaż.",
+      "Wlej bulion, przykryj i duś 20 minut lub piecz w 200°C około 30 minut, aż mięso będzie gotowe.",
+      "Ugotuj ziemniaki, ryż albo kaszę, dopraw sos i podawaj."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 64,
+    "name": "Pieczone pałki kurczaka z batatami",
+    "note": "Rodzinny przepis na cztery porcje, z łagodnymi przyprawami i możliwością podania dodatków osobno.",
+    "time": 55,
+    "ingredients": [
+      "700 g ziemniaków lub warzyw z nazwy",
+      "250 g dodatkowych warzyw",
+      "1 cebula",
+      "150 g sera, fety lub twarogu",
+      "2 łyżki oliwy",
+      "150 ml passaty, jogurtu lub bulionu",
+      "zioła, sól, pieprz"
+    ],
+    "steps": [
+      "Warzywa pokrój równo, twardsze podgotuj 8–10 minut; cebulę posiekaj.",
+      "Podsmaż cebulę na oliwie, przygotuj sos i farsz wskazany w nazwie, dopraw ziołami.",
+      "Ułóż składniki w naczyniu, dodaj sos i ser/farsz, skrop oliwą.",
+      "Piecz w 190°C przez 30–40 minut, aż warzywa zmiękną, a wierzch się zarumieni."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 65,
+    "name": "Filet z kurczaka ze szpinakiem",
+    "note": "Rodzinny przepis na cztery porcje, z łagodnymi przyprawami i możliwością podania dodatków osobno.",
+    "time": 55,
+    "ingredients": [
+      "700 g kurczaka",
+      "700 g ziemniaków lub 250 g ryżu",
+      "2 marchewki",
+      "1 cebula",
+      "1 papryka lub cukinia",
+      "2 łyżki oliwy",
+      "150 ml bulionu",
+      "zioła, łagodna papryka, sól i pieprz"
+    ],
+    "steps": [
+      "Mięso i warzywa pokrój, kurczaka dopraw ziołami i papryką.",
+      "Obsmaż kurczaka na oliwie, dodaj cebulę i warzywa, krótko podsmaż.",
+      "Wlej bulion, przykryj i duś 20 minut lub piecz w 200°C około 30 minut, aż mięso będzie gotowe.",
+      "Ugotuj ziemniaki, ryż albo kaszę, dopraw sos i podawaj."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 66,
+    "name": "Kurczak w sosie pieczarkowym",
+    "note": "Rodzinny przepis na cztery porcje, z łagodnymi przyprawami i możliwością podania dodatków osobno.",
+    "time": 55,
+    "ingredients": [
+      "700 g kurczaka",
+      "700 g ziemniaków lub 250 g ryżu",
+      "2 marchewki",
+      "1 cebula",
+      "1 papryka lub cukinia",
+      "2 łyżki oliwy",
+      "150 ml bulionu",
+      "zioła, łagodna papryka, sól i pieprz"
+    ],
+    "steps": [
+      "Mięso i warzywa pokrój, kurczaka dopraw ziołami i papryką.",
+      "Obsmaż kurczaka na oliwie, dodaj cebulę i warzywa, krótko podsmaż.",
+      "Wlej bulion, przykryj i duś 20 minut lub piecz w 200°C około 30 minut, aż mięso będzie gotowe.",
+      "Ugotuj ziemniaki, ryż albo kaszę, dopraw sos i podawaj."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 67,
+    "name": "Indyk z papryką i ryżem",
+    "note": "Rodzinny przepis na cztery porcje, z łagodnymi przyprawami i możliwością podania dodatków osobno.",
+    "time": 55,
+    "ingredients": [
+      "250 g kaszy z nazwy",
+      "400 g kurczaka, pieczarek lub warzyw",
+      "1 cebula",
+      "2 marchewki",
+      "1 cukinia lub 250 g pieczarek",
+      "600 ml bulionu",
+      "1 łyżka oliwy",
+      "100 g fety lub twarogu opcjonalnie",
+      "natka, sól, pieprz"
+    ],
+    "steps": [
+      "Kaszę przepłucz, warzywa i główny składnik pokrój; cebulę posiekaj.",
+      "Na oliwie podsmaż cebulę, mięso lub warzywa przez 5–7 minut.",
+      "Wsyp kaszę, wlej bulion i gotuj pod przykryciem zgodnie z jej rodzajem, dolewając płyn w razie potrzeby.",
+      "Dopraw, dodaj zieleninę i opcjonalnie fetę; kuskus przygotuj przez zalanie wrzątkiem i odstaw na 5 minut."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 68,
+    "name": "Kurczak z pesto i pomidorami",
+    "note": "Rodzinny przepis na cztery porcje, z łagodnymi przyprawami i możliwością podania dodatków osobno.",
+    "time": 55,
+    "ingredients": [
+      "700 g kurczaka",
+      "700 g ziemniaków lub 250 g ryżu",
+      "2 marchewki",
+      "1 cebula",
+      "1 papryka lub cukinia",
+      "2 łyżki oliwy",
+      "150 ml bulionu",
+      "zioła, łagodna papryka, sól i pieprz"
+    ],
+    "steps": [
+      "Mięso i warzywa pokrój, kurczaka dopraw ziołami i papryką.",
+      "Obsmaż kurczaka na oliwie, dodaj cebulę i warzywa, krótko podsmaż.",
+      "Wlej bulion, przykryj i duś 20 minut lub piecz w 200°C około 30 minut, aż mięso będzie gotowe.",
+      "Ugotuj ziemniaki, ryż albo kaszę, dopraw sos i podawaj."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 69,
+    "name": "Leczo warzywne z ciecierzycą",
+    "note": "Rodzinny przepis na cztery porcje, z łagodnymi przyprawami i możliwością podania dodatków osobno.",
+    "time": 55,
+    "ingredients": [
+      "600 g mięsa lub 1 puszka fasoli/ciecierzycy",
+      "2 cebule",
+      "2 marchewki",
+      "1 papryka lub 300 g dyni/cukinii",
+      "400 g pomidorów z puszki",
+      "250 ml bulionu",
+      "1 łyżka oliwy",
+      "250 g ryżu/kaszy lub pieczywo",
+      "papryka, oregano/majeranek, sól, pieprz"
+    ],
+    "steps": [
+      "Cebulę posiekaj, warzywa i mięso pokrój w kostkę.",
+      "Na oliwie podsmaż cebulę, następnie mięso lub warzywa przez kilka minut.",
+      "Dodaj pomidory, bulion, przyprawy i odsączone strączki. Duś 20–35 minut, aż składniki zmiękną.",
+      "Ugotuj dodatek, dopraw gulasz i odparuj sos bez przykrycia, jeśli jest zbyt rzadki."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 70,
+    "name": "Chili sin carne",
+    "note": "Rodzinny przepis na cztery porcje, z łagodnymi przyprawami i możliwością podania dodatków osobno.",
+    "time": 55,
+    "ingredients": [
+      "600 g mięsa lub 1 puszka fasoli/ciecierzycy",
+      "2 cebule",
+      "2 marchewki",
+      "1 papryka lub 300 g dyni/cukinii",
+      "400 g pomidorów z puszki",
+      "250 ml bulionu",
+      "1 łyżka oliwy",
+      "250 g ryżu/kaszy lub pieczywo",
+      "papryka, oregano/majeranek, sól, pieprz"
+    ],
+    "steps": [
+      "Cebulę posiekaj, warzywa i mięso pokrój w kostkę.",
+      "Na oliwie podsmaż cebulę, następnie mięso lub warzywa przez kilka minut.",
+      "Dodaj pomidory, bulion, przyprawy i odsączone strączki. Duś 20–35 minut, aż składniki zmiękną.",
+      "Ugotuj dodatek, dopraw gulasz i odparuj sos bez przykrycia, jeśli jest zbyt rzadki."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 71,
+    "name": "Gulasz z indyka z dynią",
+    "note": "Rodzinny przepis na cztery porcje, z łagodnymi przyprawami i możliwością podania dodatków osobno.",
+    "time": 55,
+    "ingredients": [
+      "600 g mięsa lub 1 puszka fasoli/ciecierzycy",
+      "2 cebule",
+      "2 marchewki",
+      "1 papryka lub 300 g dyni/cukinii",
+      "400 g pomidorów z puszki",
+      "250 ml bulionu",
+      "1 łyżka oliwy",
+      "250 g ryżu/kaszy lub pieczywo",
+      "papryka, oregano/majeranek, sól, pieprz"
+    ],
+    "steps": [
+      "Cebulę posiekaj, warzywa i mięso pokrój w kostkę.",
+      "Na oliwie podsmaż cebulę, następnie mięso lub warzywa przez kilka minut.",
+      "Dodaj pomidory, bulion, przyprawy i odsączone strączki. Duś 20–35 minut, aż składniki zmiękną.",
+      "Ugotuj dodatek, dopraw gulasz i odparuj sos bez przykrycia, jeśli jest zbyt rzadki."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 72,
+    "name": "Wołowina duszona z warzywami",
+    "note": "Rodzinny przepis na cztery porcje, z łagodnymi przyprawami i możliwością podania dodatków osobno.",
+    "time": 55,
+    "ingredients": [
+      "700 g kurczaka",
+      "700 g ziemniaków lub 250 g ryżu",
+      "2 marchewki",
+      "1 cebula",
+      "1 papryka lub cukinia",
+      "2 łyżki oliwy",
+      "150 ml bulionu",
+      "zioła, łagodna papryka, sól i pieprz"
+    ],
+    "steps": [
+      "Mięso i warzywa pokrój, kurczaka dopraw ziołami i papryką.",
+      "Obsmaż kurczaka na oliwie, dodaj cebulę i warzywa, krótko podsmaż.",
+      "Wlej bulion, przykryj i duś 20 minut lub piecz w 200°C około 30 minut, aż mięso będzie gotowe.",
+      "Ugotuj ziemniaki, ryż albo kaszę, dopraw sos i podawaj."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 73,
+    "name": "Polędwiczka wieprzowa z jabłkami",
+    "note": "Rodzinny przepis na cztery porcje, z łagodnymi przyprawami i możliwością podania dodatków osobno.",
+    "time": 55,
+    "ingredients": [
+      "700 g schabu, karkówki lub polędwiczki",
+      "700 g ziemniaków lub 250 g kaszy",
+      "2 cebule",
+      "250 g pieczarek lub 2 jabłka",
+      "1 łyżka oleju",
+      "250 ml bulionu",
+      "majeranek, sól, pieprz"
+    ],
+    "steps": [
+      "Mięso pokrój na porcje, osusz i dopraw majerankiem, solą oraz pieprzem.",
+      "Obsmaż mięso na oleju z obu stron, dodaj cebulę i składnik z nazwy.",
+      "Wlej bulion, przykryj i duś 30–45 minut, aż mięso zmięknie; polędwiczkę duś krócej.",
+      "Ugotuj dodatek, dopraw sos i podawaj mięso z warzywami."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 74,
+    "name": "Schab w sosie własnym z kaszą",
+    "note": "Rodzinny przepis na cztery porcje, z łagodnymi przyprawami i możliwością podania dodatków osobno.",
+    "time": 55,
+    "ingredients": [
+      "250 g kaszy z nazwy",
+      "400 g kurczaka, pieczarek lub warzyw",
+      "1 cebula",
+      "2 marchewki",
+      "1 cukinia lub 250 g pieczarek",
+      "600 ml bulionu",
+      "1 łyżka oliwy",
+      "100 g fety lub twarogu opcjonalnie",
+      "natka, sól, pieprz"
+    ],
+    "steps": [
+      "Kaszę przepłucz, warzywa i główny składnik pokrój; cebulę posiekaj.",
+      "Na oliwie podsmaż cebulę, mięso lub warzywa przez 5–7 minut.",
+      "Wsyp kaszę, wlej bulion i gotuj pod przykryciem zgodnie z jej rodzajem, dolewając płyn w razie potrzeby.",
+      "Dopraw, dodaj zieleninę i opcjonalnie fetę; kuskus przygotuj przez zalanie wrzątkiem i odstaw na 5 minut."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 75,
+    "name": "Karkówka pieczona z cebulą",
+    "note": "Rodzinny przepis na cztery porcje, z łagodnymi przyprawami i możliwością podania dodatków osobno.",
+    "time": 55,
+    "ingredients": [
+      "700 g schabu, karkówki lub polędwiczki",
+      "700 g ziemniaków lub 250 g kaszy",
+      "2 cebule",
+      "250 g pieczarek lub 2 jabłka",
+      "1 łyżka oleju",
+      "250 ml bulionu",
+      "majeranek, sól, pieprz"
+    ],
+    "steps": [
+      "Mięso pokrój na porcje, osusz i dopraw majerankiem, solą oraz pieprzem.",
+      "Obsmaż mięso na oleju z obu stron, dodaj cebulę i składnik z nazwy.",
+      "Wlej bulion, przykryj i duś 30–45 minut, aż mięso zmięknie; polędwiczkę duś krócej.",
+      "Ugotuj dodatek, dopraw sos i podawaj mięso z warzywami."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 76,
+    "name": "Klopsiki w sosie pieczarkowym",
+    "note": "Rodzinny przepis na cztery porcje, z łagodnymi przyprawami i możliwością podania dodatków osobno.",
+    "time": 55,
+    "ingredients": [
+      "600 g mielonego mięsa",
+      "1 jajko",
+      "50 g bułki tartej",
+      "1 mała cebula",
+      "2 marchewki",
+      "500 ml bulionu",
+      "200 g passaty lub pieczarek",
+      "250 g ryżu albo 700 g ziemniaków",
+      "majeranek, sól, pieprz"
+    ],
+    "steps": [
+      "Cebulę posiekaj, mięso wymieszaj z jajkiem, bułką i przyprawami; uformuj 16 pulpecików.",
+      "Zagotuj bulion z marchewką i składnikiem sosu, delikatnie włóż pulpety.",
+      "Gotuj pod przykryciem 15–20 minut, aż będą w pełni ugotowane; sos dopraw i ewentualnie lekko zagęść.",
+      "Ugotuj ryż lub ziemniaki i podawaj z pulpecikami oraz sosem."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 77,
+    "name": "Pieczeń z indyka z warzywami",
+    "note": "Rodzinny przepis na cztery porcje, z łagodnymi przyprawami i możliwością podania dodatków osobno.",
+    "time": 55,
+    "ingredients": [
+      "700 g schabu, karkówki lub polędwiczki",
+      "700 g ziemniaków lub 250 g kaszy",
+      "2 cebule",
+      "250 g pieczarek lub 2 jabłka",
+      "1 łyżka oleju",
+      "250 ml bulionu",
+      "majeranek, sól, pieprz"
+    ],
+    "steps": [
+      "Mięso pokrój na porcje, osusz i dopraw majerankiem, solą oraz pieprzem.",
+      "Obsmaż mięso na oleju z obu stron, dodaj cebulę i składnik z nazwy.",
+      "Wlej bulion, przykryj i duś 30–45 minut, aż mięso zmięknie; polędwiczkę duś krócej.",
+      "Ugotuj dodatek, dopraw sos i podawaj mięso z warzywami."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 78,
+    "name": "Kotleciki z cukinii i fety",
+    "note": "Rodzinny przepis na cztery porcje, z łagodnymi przyprawami i możliwością podania dodatków osobno.",
+    "time": 55,
+    "ingredients": [
+      "700 g warzywa lub ziemniaków z nazwy",
+      "2 jajka lub 150 g ugotowanej soczewicy",
+      "80 g płatków owsianych lub bułki tartej",
+      "1 cebula",
+      "100 g fety lub twarogu opcjonalnie",
+      "2 łyżki oleju",
+      "200 g jogurtu na sos",
+      "koperek, sól, pieprz"
+    ],
+    "steps": [
+      "Warzywa zetrzyj lub ugotuj i rozgnieć; odciśnij nadmiar płynu.",
+      "Połącz z jajkami lub soczewicą, płatkami, cebulą i dodatkami z nazwy; dopraw i odstaw na 10 minut.",
+      "Uformuj kotleciki/placki, ułóż na papierze, skrop olejem i piecz w 200°C przez 20–30 minut, obracając w połowie.",
+      "Jogurt wymieszaj z koperkiem i podaj z kotlecikami oraz sałatą lub kaszą."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 79,
+    "name": "Placki z marchewki i ziemniaków",
+    "note": "Rodzinny przepis na cztery porcje, z łagodnymi przyprawami i możliwością podania dodatków osobno.",
+    "time": 55,
+    "ingredients": [
+      "700 g warzywa lub ziemniaków z nazwy",
+      "2 jajka lub 150 g ugotowanej soczewicy",
+      "80 g płatków owsianych lub bułki tartej",
+      "1 cebula",
+      "100 g fety lub twarogu opcjonalnie",
+      "2 łyżki oleju",
+      "200 g jogurtu na sos",
+      "koperek, sól, pieprz"
+    ],
+    "steps": [
+      "Warzywa zetrzyj lub ugotuj i rozgnieć; odciśnij nadmiar płynu.",
+      "Połącz z jajkami lub soczewicą, płatkami, cebulą i dodatkami z nazwy; dopraw i odstaw na 10 minut.",
+      "Uformuj kotleciki/placki, ułóż na papierze, skrop olejem i piecz w 200°C przez 20–30 minut, obracając w połowie.",
+      "Jogurt wymieszaj z koperkiem i podaj z kotlecikami oraz sałatą lub kaszą."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 80,
+    "name": "Burgery z soczewicy",
+    "note": "Rodzinny przepis na cztery porcje, z łagodnymi przyprawami i możliwością podania dodatków osobno.",
+    "time": 55,
+    "ingredients": [
+      "700 g warzywa lub ziemniaków z nazwy",
+      "2 jajka lub 150 g ugotowanej soczewicy",
+      "80 g płatków owsianych lub bułki tartej",
+      "1 cebula",
+      "100 g fety lub twarogu opcjonalnie",
+      "2 łyżki oleju",
+      "200 g jogurtu na sos",
+      "koperek, sól, pieprz"
+    ],
+    "steps": [
+      "Warzywa zetrzyj lub ugotuj i rozgnieć; odciśnij nadmiar płynu.",
+      "Połącz z jajkami lub soczewicą, płatkami, cebulą i dodatkami z nazwy; dopraw i odstaw na 10 minut.",
+      "Uformuj kotleciki/placki, ułóż na papierze, skrop olejem i piecz w 200°C przez 20–30 minut, obracając w połowie.",
+      "Jogurt wymieszaj z koperkiem i podaj z kotlecikami oraz sałatą lub kaszą."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 81,
+    "name": "Falafel pieczony z sosem jogurtowym",
+    "note": "Rodzinny przepis na cztery porcje, z łagodnymi przyprawami i możliwością podania dodatków osobno.",
+    "time": 55,
+    "ingredients": [
+      "700 g warzywa lub ziemniaków z nazwy",
+      "2 jajka lub 150 g ugotowanej soczewicy",
+      "80 g płatków owsianych lub bułki tartej",
+      "1 cebula",
+      "100 g fety lub twarogu opcjonalnie",
+      "2 łyżki oleju",
+      "200 g jogurtu na sos",
+      "koperek, sól, pieprz"
+    ],
+    "steps": [
+      "Warzywa zetrzyj lub ugotuj i rozgnieć; odciśnij nadmiar płynu.",
+      "Połącz z jajkami lub soczewicą, płatkami, cebulą i dodatkami z nazwy; dopraw i odstaw na 10 minut.",
+      "Uformuj kotleciki/placki, ułóż na papierze, skrop olejem i piecz w 200°C przez 20–30 minut, obracając w połowie.",
+      "Jogurt wymieszaj z koperkiem i podaj z kotlecikami oraz sałatą lub kaszą."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 82,
+    "name": "Ciecierzyca w sosie pomidorowym",
+    "note": "Rodzinny przepis na cztery porcje, z łagodnymi przyprawami i możliwością podania dodatków osobno.",
+    "time": 55,
+    "ingredients": [
+      "600 g mięsa lub 1 puszka fasoli/ciecierzycy",
+      "2 cebule",
+      "2 marchewki",
+      "1 papryka lub 300 g dyni/cukinii",
+      "400 g pomidorów z puszki",
+      "250 ml bulionu",
+      "1 łyżka oliwy",
+      "250 g ryżu/kaszy lub pieczywo",
+      "papryka, oregano/majeranek, sól, pieprz"
+    ],
+    "steps": [
+      "Cebulę posiekaj, warzywa i mięso pokrój w kostkę.",
+      "Na oliwie podsmaż cebulę, następnie mięso lub warzywa przez kilka minut.",
+      "Dodaj pomidory, bulion, przyprawy i odsączone strączki. Duś 20–35 minut, aż składniki zmiękną.",
+      "Ugotuj dodatek, dopraw gulasz i odparuj sos bez przykrycia, jeśli jest zbyt rzadki."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 83,
+    "name": "Faszerowana papryka z ryżem i mięsem",
+    "note": "Rodzinny przepis na cztery porcje, z łagodnymi przyprawami i możliwością podania dodatków osobno.",
+    "time": 55,
+    "ingredients": [
+      "250 g kaszy z nazwy",
+      "400 g kurczaka, pieczarek lub warzyw",
+      "1 cebula",
+      "2 marchewki",
+      "1 cukinia lub 250 g pieczarek",
+      "600 ml bulionu",
+      "1 łyżka oliwy",
+      "100 g fety lub twarogu opcjonalnie",
+      "natka, sól, pieprz"
+    ],
+    "steps": [
+      "Kaszę przepłucz, warzywa i główny składnik pokrój; cebulę posiekaj.",
+      "Na oliwie podsmaż cebulę, mięso lub warzywa przez 5–7 minut.",
+      "Wsyp kaszę, wlej bulion i gotuj pod przykryciem zgodnie z jej rodzajem, dolewając płyn w razie potrzeby.",
+      "Dopraw, dodaj zieleninę i opcjonalnie fetę; kuskus przygotuj przez zalanie wrzątkiem i odstaw na 5 minut."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 84,
+    "name": "Faszerowana cukinia z kaszą",
+    "note": "Rodzinny przepis na cztery porcje, z łagodnymi przyprawami i możliwością podania dodatków osobno.",
+    "time": 55,
+    "ingredients": [
+      "250 g kaszy z nazwy",
+      "400 g kurczaka, pieczarek lub warzyw",
+      "1 cebula",
+      "2 marchewki",
+      "1 cukinia lub 250 g pieczarek",
+      "600 ml bulionu",
+      "1 łyżka oliwy",
+      "100 g fety lub twarogu opcjonalnie",
+      "natka, sól, pieprz"
+    ],
+    "steps": [
+      "Kaszę przepłucz, warzywa i główny składnik pokrój; cebulę posiekaj.",
+      "Na oliwie podsmaż cebulę, mięso lub warzywa przez 5–7 minut.",
+      "Wsyp kaszę, wlej bulion i gotuj pod przykryciem zgodnie z jej rodzajem, dolewając płyn w razie potrzeby.",
+      "Dopraw, dodaj zieleninę i opcjonalnie fetę; kuskus przygotuj przez zalanie wrzątkiem i odstaw na 5 minut."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 85,
+    "name": "Bakłażan zapiekany z pomidorami",
+    "note": "Rodzinny przepis na cztery porcje, z łagodnymi przyprawami i możliwością podania dodatków osobno.",
+    "time": 55,
+    "ingredients": [
+      "700 g ziemniaków lub warzyw z nazwy",
+      "250 g dodatkowych warzyw",
+      "1 cebula",
+      "150 g sera, fety lub twarogu",
+      "2 łyżki oliwy",
+      "150 ml passaty, jogurtu lub bulionu",
+      "zioła, sól, pieprz"
+    ],
+    "steps": [
+      "Warzywa pokrój równo, twardsze podgotuj 8–10 minut; cebulę posiekaj.",
+      "Podsmaż cebulę na oliwie, przygotuj sos i farsz wskazany w nazwie, dopraw ziołami.",
+      "Ułóż składniki w naczyniu, dodaj sos i ser/farsz, skrop oliwą.",
+      "Piecz w 190°C przez 30–40 minut, aż warzywa zmiękną, a wierzch się zarumieni."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 86,
+    "name": "Lasagne warzywna",
+    "note": "Rodzinny przepis na cztery porcje, z łagodnymi przyprawami i możliwością podania dodatków osobno.",
+    "time": 55,
+    "ingredients": [
+      "350 g makaronu",
+      "400 g głównego składnika z nazwy (kurczak, tuńczyk, pieczarki lub warzywa)",
+      "1 cebula i 2 ząbki czosnku",
+      "300 g warzyw",
+      "200 g passaty lub 150 ml śmietanki 12%",
+      "1 łyżka oliwy",
+      "30 g sera lub 2 łyżki pesto",
+      "zioła, sól, pieprz"
+    ],
+    "steps": [
+      "Makaron ugotuj al dente, zachowaj pół szklanki wody z gotowania.",
+      "Na oliwie zeszklij cebulę i czosnek, dodaj składnik główny z nazwy i podsmaż do gotowości.",
+      "Dodaj warzywa i passatę/śmietankę, duś 5–8 minut, dopraw ziołami.",
+      "Połącz sos z makaronem, w razie potrzeby dolej wodę z gotowania, posyp serem i podawaj."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 87,
+    "name": "Cannelloni ze szpinakiem i ricottą",
+    "note": "Rodzinny przepis na cztery porcje, z łagodnymi przyprawami i możliwością podania dodatków osobno.",
+    "time": 55,
+    "ingredients": [
+      "350 g makaronu",
+      "400 g głównego składnika z nazwy (kurczak, tuńczyk, pieczarki lub warzywa)",
+      "1 cebula i 2 ząbki czosnku",
+      "300 g warzyw",
+      "200 g passaty lub 150 ml śmietanki 12%",
+      "1 łyżka oliwy",
+      "30 g sera lub 2 łyżki pesto",
+      "zioła, sól, pieprz"
+    ],
+    "steps": [
+      "Makaron ugotuj al dente, zachowaj pół szklanki wody z gotowania.",
+      "Na oliwie zeszklij cebulę i czosnek, dodaj składnik główny z nazwy i podsmaż do gotowości.",
+      "Dodaj warzywa i passatę/śmietankę, duś 5–8 minut, dopraw ziołami.",
+      "Połącz sos z makaronem, w razie potrzeby dolej wodę z gotowania, posyp serem i podawaj."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 88,
+    "name": "Makaron ze szpinakiem",
+    "note": "Rodzinny przepis na cztery porcje, z łagodnymi przyprawami i możliwością podania dodatków osobno.",
+    "time": 55,
+    "ingredients": [
+      "350 g makaronu",
+      "400 g głównego składnika z nazwy (kurczak, tuńczyk, pieczarki lub warzywa)",
+      "1 cebula i 2 ząbki czosnku",
+      "300 g warzyw",
+      "200 g passaty lub 150 ml śmietanki 12%",
+      "1 łyżka oliwy",
+      "30 g sera lub 2 łyżki pesto",
+      "zioła, sól, pieprz"
+    ],
+    "steps": [
+      "Makaron ugotuj al dente, zachowaj pół szklanki wody z gotowania.",
+      "Na oliwie zeszklij cebulę i czosnek, dodaj składnik główny z nazwy i podsmaż do gotowości.",
+      "Dodaj warzywa i passatę/śmietankę, duś 5–8 minut, dopraw ziołami.",
+      "Połącz sos z makaronem, w razie potrzeby dolej wodę z gotowania, posyp serem i podawaj."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 89,
+    "name": "Penne z kurczakiem i brokułem",
+    "note": "Rodzinny przepis na cztery porcje, z łagodnymi przyprawami i możliwością podania dodatków osobno.",
+    "time": 55,
+    "ingredients": [
+      "350 g makaronu",
+      "400 g głównego składnika z nazwy (kurczak, tuńczyk, pieczarki lub warzywa)",
+      "1 cebula i 2 ząbki czosnku",
+      "300 g warzyw",
+      "200 g passaty lub 150 ml śmietanki 12%",
+      "1 łyżka oliwy",
+      "30 g sera lub 2 łyżki pesto",
+      "zioła, sól, pieprz"
+    ],
+    "steps": [
+      "Makaron ugotuj al dente, zachowaj pół szklanki wody z gotowania.",
+      "Na oliwie zeszklij cebulę i czosnek, dodaj składnik główny z nazwy i podsmaż do gotowości.",
+      "Dodaj warzywa i passatę/śmietankę, duś 5–8 minut, dopraw ziołami.",
+      "Połącz sos z makaronem, w razie potrzeby dolej wodę z gotowania, posyp serem i podawaj."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 90,
+    "name": "Spaghetti z tuńczykiem i pomidorami",
+    "note": "Rodzinny przepis na cztery porcje, z łagodnymi przyprawami i możliwością podania dodatków osobno.",
+    "time": 55,
+    "ingredients": [
+      "350 g makaronu",
+      "400 g głównego składnika z nazwy (kurczak, tuńczyk, pieczarki lub warzywa)",
+      "1 cebula i 2 ząbki czosnku",
+      "300 g warzyw",
+      "200 g passaty lub 150 ml śmietanki 12%",
+      "1 łyżka oliwy",
+      "30 g sera lub 2 łyżki pesto",
+      "zioła, sól, pieprz"
+    ],
+    "steps": [
+      "Makaron ugotuj al dente, zachowaj pół szklanki wody z gotowania.",
+      "Na oliwie zeszklij cebulę i czosnek, dodaj składnik główny z nazwy i podsmaż do gotowości.",
+      "Dodaj warzywa i passatę/śmietankę, duś 5–8 minut, dopraw ziołami.",
+      "Połącz sos z makaronem, w razie potrzeby dolej wodę z gotowania, posyp serem i podawaj."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 91,
+    "name": "Makaron z pieczarkami i natką",
+    "note": "Rodzinny przepis na cztery porcje, z łagodnymi przyprawami i możliwością podania dodatków osobno.",
+    "time": 55,
+    "ingredients": [
+      "350 g makaronu",
+      "400 g głównego składnika z nazwy (kurczak, tuńczyk, pieczarki lub warzywa)",
+      "1 cebula i 2 ząbki czosnku",
+      "300 g warzyw",
+      "200 g passaty lub 150 ml śmietanki 12%",
+      "1 łyżka oliwy",
+      "30 g sera lub 2 łyżki pesto",
+      "zioła, sól, pieprz"
+    ],
+    "steps": [
+      "Makaron ugotuj al dente, zachowaj pół szklanki wody z gotowania.",
+      "Na oliwie zeszklij cebulę i czosnek, dodaj składnik główny z nazwy i podsmaż do gotowości.",
+      "Dodaj warzywa i passatę/śmietankę, duś 5–8 minut, dopraw ziołami.",
+      "Połącz sos z makaronem, w razie potrzeby dolej wodę z gotowania, posyp serem i podawaj."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 92,
+    "name": "Tagliatelle z indykiem i cukinią",
+    "note": "Rodzinny przepis na cztery porcje, z łagodnymi przyprawami i możliwością podania dodatków osobno.",
+    "time": 55,
+    "ingredients": [
+      "700 g kurczaka",
+      "700 g ziemniaków lub 250 g ryżu",
+      "2 marchewki",
+      "1 cebula",
+      "1 papryka lub cukinia",
+      "2 łyżki oliwy",
+      "150 ml bulionu",
+      "zioła, łagodna papryka, sól i pieprz"
+    ],
+    "steps": [
+      "Mięso i warzywa pokrój, kurczaka dopraw ziołami i papryką.",
+      "Obsmaż kurczaka na oliwie, dodaj cebulę i warzywa, krótko podsmaż.",
+      "Wlej bulion, przykryj i duś 20 minut lub piecz w 200°C około 30 minut, aż mięso będzie gotowe.",
+      "Ugotuj ziemniaki, ryż albo kaszę, dopraw sos i podawaj."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 93,
+    "name": "Makaron z pesto i fasolką",
+    "note": "Rodzinny przepis na cztery porcje, z łagodnymi przyprawami i możliwością podania dodatków osobno.",
+    "time": 55,
+    "ingredients": [
+      "350 g makaronu",
+      "400 g głównego składnika z nazwy (kurczak, tuńczyk, pieczarki lub warzywa)",
+      "1 cebula i 2 ząbki czosnku",
+      "300 g warzyw",
+      "200 g passaty lub 150 ml śmietanki 12%",
+      "1 łyżka oliwy",
+      "30 g sera lub 2 łyżki pesto",
+      "zioła, sól, pieprz"
+    ],
+    "steps": [
+      "Makaron ugotuj al dente, zachowaj pół szklanki wody z gotowania.",
+      "Na oliwie zeszklij cebulę i czosnek, dodaj składnik główny z nazwy i podsmaż do gotowości.",
+      "Dodaj warzywa i passatę/śmietankę, duś 5–8 minut, dopraw ziołami.",
+      "Połącz sos z makaronem, w razie potrzeby dolej wodę z gotowania, posyp serem i podawaj."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 94,
+    "name": "Ravioli z ricottą i szpinakiem",
+    "note": "Rodzinny przepis na cztery porcje, z łagodnymi przyprawami i możliwością podania dodatków osobno.",
+    "time": 55,
+    "ingredients": [
+      "350 g makaronu",
+      "400 g głównego składnika z nazwy (kurczak, tuńczyk, pieczarki lub warzywa)",
+      "1 cebula i 2 ząbki czosnku",
+      "300 g warzyw",
+      "200 g passaty lub 150 ml śmietanki 12%",
+      "1 łyżka oliwy",
+      "30 g sera lub 2 łyżki pesto",
+      "zioła, sól, pieprz"
+    ],
+    "steps": [
+      "Makaron ugotuj al dente, zachowaj pół szklanki wody z gotowania.",
+      "Na oliwie zeszklij cebulę i czosnek, dodaj składnik główny z nazwy i podsmaż do gotowości.",
+      "Dodaj warzywa i passatę/śmietankę, duś 5–8 minut, dopraw ziołami.",
+      "Połącz sos z makaronem, w razie potrzeby dolej wodę z gotowania, posyp serem i podawaj."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 95,
+    "name": "Pasta primavera z warzywami",
+    "note": "Rodzinny przepis na cztery porcje, z łagodnymi przyprawami i możliwością podania dodatków osobno.",
+    "time": 55,
+    "ingredients": [
+      "700 g kurczaka",
+      "700 g ziemniaków lub 250 g ryżu",
+      "2 marchewki",
+      "1 cebula",
+      "1 papryka lub cukinia",
+      "2 łyżki oliwy",
+      "150 ml bulionu",
+      "zioła, łagodna papryka, sól i pieprz"
+    ],
+    "steps": [
+      "Mięso i warzywa pokrój, kurczaka dopraw ziołami i papryką.",
+      "Obsmaż kurczaka na oliwie, dodaj cebulę i warzywa, krótko podsmaż.",
+      "Wlej bulion, przykryj i duś 20 minut lub piecz w 200°C około 30 minut, aż mięso będzie gotowe.",
+      "Ugotuj ziemniaki, ryż albo kaszę, dopraw sos i podawaj."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 96,
+    "name": "Risotto z dynią i szałwią",
+    "note": "Rodzinny przepis na cztery porcje, z łagodnymi przyprawami i możliwością podania dodatków osobno.",
+    "time": 55,
+    "ingredients": [
+      "250 g kaszy z nazwy",
+      "400 g kurczaka, pieczarek lub warzyw",
+      "1 cebula",
+      "2 marchewki",
+      "1 cukinia lub 250 g pieczarek",
+      "600 ml bulionu",
+      "1 łyżka oliwy",
+      "100 g fety lub twarogu opcjonalnie",
+      "natka, sól, pieprz"
+    ],
+    "steps": [
+      "Kaszę przepłucz, warzywa i główny składnik pokrój; cebulę posiekaj.",
+      "Na oliwie podsmaż cebulę, mięso lub warzywa przez 5–7 minut.",
+      "Wsyp kaszę, wlej bulion i gotuj pod przykryciem zgodnie z jej rodzajem, dolewając płyn w razie potrzeby.",
+      "Dopraw, dodaj zieleninę i opcjonalnie fetę; kuskus przygotuj przez zalanie wrzątkiem i odstaw na 5 minut."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 97,
+    "name": "Risotto z pieczarkami",
+    "note": "Rodzinny przepis na cztery porcje, z łagodnymi przyprawami i możliwością podania dodatków osobno.",
+    "time": 55,
+    "ingredients": [
+      "250 g kaszy z nazwy",
+      "400 g kurczaka, pieczarek lub warzyw",
+      "1 cebula",
+      "2 marchewki",
+      "1 cukinia lub 250 g pieczarek",
+      "600 ml bulionu",
+      "1 łyżka oliwy",
+      "100 g fety lub twarogu opcjonalnie",
+      "natka, sól, pieprz"
+    ],
+    "steps": [
+      "Kaszę przepłucz, warzywa i główny składnik pokrój; cebulę posiekaj.",
+      "Na oliwie podsmaż cebulę, mięso lub warzywa przez 5–7 minut.",
+      "Wsyp kaszę, wlej bulion i gotuj pod przykryciem zgodnie z jej rodzajem, dolewając płyn w razie potrzeby.",
+      "Dopraw, dodaj zieleninę i opcjonalnie fetę; kuskus przygotuj przez zalanie wrzątkiem i odstaw na 5 minut."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 98,
+    "name": "Ryż z kurczakiem i groszkiem",
+    "note": "Rodzinny przepis na cztery porcje, z łagodnymi przyprawami i możliwością podania dodatków osobno.",
+    "time": 55,
+    "ingredients": [
+      "250 g kaszy z nazwy",
+      "400 g kurczaka, pieczarek lub warzyw",
+      "1 cebula",
+      "2 marchewki",
+      "1 cukinia lub 250 g pieczarek",
+      "600 ml bulionu",
+      "1 łyżka oliwy",
+      "100 g fety lub twarogu opcjonalnie",
+      "natka, sól, pieprz"
+    ],
+    "steps": [
+      "Kaszę przepłucz, warzywa i główny składnik pokrój; cebulę posiekaj.",
+      "Na oliwie podsmaż cebulę, mięso lub warzywa przez 5–7 minut.",
+      "Wsyp kaszę, wlej bulion i gotuj pod przykryciem zgodnie z jej rodzajem, dolewając płyn w razie potrzeby.",
+      "Dopraw, dodaj zieleninę i opcjonalnie fetę; kuskus przygotuj przez zalanie wrzątkiem i odstaw na 5 minut."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 99,
+    "name": "Paella z kurczakiem",
+    "note": "Rodzinny przepis na cztery porcje, z łagodnymi przyprawami i możliwością podania dodatków osobno.",
+    "time": 55,
+    "ingredients": [
+      "250 g kaszy z nazwy",
+      "400 g kurczaka, pieczarek lub warzyw",
+      "1 cebula",
+      "2 marchewki",
+      "1 cukinia lub 250 g pieczarek",
+      "600 ml bulionu",
+      "1 łyżka oliwy",
+      "100 g fety lub twarogu opcjonalnie",
+      "natka, sól, pieprz"
+    ],
+    "steps": [
+      "Kaszę przepłucz, warzywa i główny składnik pokrój; cebulę posiekaj.",
+      "Na oliwie podsmaż cebulę, mięso lub warzywa przez 5–7 minut.",
+      "Wsyp kaszę, wlej bulion i gotuj pod przykryciem zgodnie z jej rodzajem, dolewając płyn w razie potrzeby.",
+      "Dopraw, dodaj zieleninę i opcjonalnie fetę; kuskus przygotuj przez zalanie wrzątkiem i odstaw na 5 minut."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 100,
+    "name": "Kasza bulgur z warzywami i fetą",
+    "note": "Rodzinny przepis na cztery porcje, z łagodnymi przyprawami i możliwością podania dodatków osobno.",
+    "time": 55,
+    "ingredients": [
+      "250 g kaszy z nazwy",
+      "400 g kurczaka, pieczarek lub warzyw",
+      "1 cebula",
+      "2 marchewki",
+      "1 cukinia lub 250 g pieczarek",
+      "600 ml bulionu",
+      "1 łyżka oliwy",
+      "100 g fety lub twarogu opcjonalnie",
+      "natka, sól, pieprz"
+    ],
+    "steps": [
+      "Kaszę przepłucz, warzywa i główny składnik pokrój; cebulę posiekaj.",
+      "Na oliwie podsmaż cebulę, mięso lub warzywa przez 5–7 minut.",
+      "Wsyp kaszę, wlej bulion i gotuj pod przykryciem zgodnie z jej rodzajem, dolewając płyn w razie potrzeby.",
+      "Dopraw, dodaj zieleninę i opcjonalnie fetę; kuskus przygotuj przez zalanie wrzątkiem i odstaw na 5 minut."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 101,
+    "name": "Kasza gryczana z pieczarkami",
+    "note": "Rodzinny przepis na cztery porcje, z łagodnymi przyprawami i możliwością podania dodatków osobno.",
+    "time": 55,
+    "ingredients": [
+      "250 g kaszy z nazwy",
+      "400 g kurczaka, pieczarek lub warzyw",
+      "1 cebula",
+      "2 marchewki",
+      "1 cukinia lub 250 g pieczarek",
+      "600 ml bulionu",
+      "1 łyżka oliwy",
+      "100 g fety lub twarogu opcjonalnie",
+      "natka, sól, pieprz"
+    ],
+    "steps": [
+      "Kaszę przepłucz, warzywa i główny składnik pokrój; cebulę posiekaj.",
+      "Na oliwie podsmaż cebulę, mięso lub warzywa przez 5–7 minut.",
+      "Wsyp kaszę, wlej bulion i gotuj pod przykryciem zgodnie z jej rodzajem, dolewając płyn w razie potrzeby.",
+      "Dopraw, dodaj zieleninę i opcjonalnie fetę; kuskus przygotuj przez zalanie wrzątkiem i odstaw na 5 minut."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 102,
+    "name": "Pęczotto z kurczakiem",
+    "note": "Rodzinny przepis na cztery porcje, z łagodnymi przyprawami i możliwością podania dodatków osobno.",
+    "time": 55,
+    "ingredients": [
+      "250 g kaszy z nazwy",
+      "400 g kurczaka, pieczarek lub warzyw",
+      "1 cebula",
+      "2 marchewki",
+      "1 cukinia lub 250 g pieczarek",
+      "600 ml bulionu",
+      "1 łyżka oliwy",
+      "100 g fety lub twarogu opcjonalnie",
+      "natka, sól, pieprz"
+    ],
+    "steps": [
+      "Kaszę przepłucz, warzywa i główny składnik pokrój; cebulę posiekaj.",
+      "Na oliwie podsmaż cebulę, mięso lub warzywa przez 5–7 minut.",
+      "Wsyp kaszę, wlej bulion i gotuj pod przykryciem zgodnie z jej rodzajem, dolewając płyn w razie potrzeby.",
+      "Dopraw, dodaj zieleninę i opcjonalnie fetę; kuskus przygotuj przez zalanie wrzątkiem i odstaw na 5 minut."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 103,
+    "name": "Kuskus z pieczonymi warzywami",
+    "note": "Rodzinny przepis na cztery porcje, z łagodnymi przyprawami i możliwością podania dodatków osobno.",
+    "time": 55,
+    "ingredients": [
+      "250 g kaszy z nazwy",
+      "400 g kurczaka, pieczarek lub warzyw",
+      "1 cebula",
+      "2 marchewki",
+      "1 cukinia lub 250 g pieczarek",
+      "600 ml bulionu",
+      "1 łyżka oliwy",
+      "100 g fety lub twarogu opcjonalnie",
+      "natka, sól, pieprz"
+    ],
+    "steps": [
+      "Kaszę przepłucz, warzywa i główny składnik pokrój; cebulę posiekaj.",
+      "Na oliwie podsmaż cebulę, mięso lub warzywa przez 5–7 minut.",
+      "Wsyp kaszę, wlej bulion i gotuj pod przykryciem zgodnie z jej rodzajem, dolewając płyn w razie potrzeby.",
+      "Dopraw, dodaj zieleninę i opcjonalnie fetę; kuskus przygotuj przez zalanie wrzątkiem i odstaw na 5 minut."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 104,
+    "name": "Łosoś pieczony z cytryną",
+    "note": "Rodzinny przepis na cztery porcje, z łagodnymi przyprawami i możliwością podania dodatków osobno.",
+    "time": 55,
+    "ingredients": [
+      "600 g filetów rybnych",
+      "700 g ziemniaków lub 250 g ryżu",
+      "1 por lub cebula",
+      "1 cytryna",
+      "2 łyżki oliwy",
+      "200 g pomidorów albo jogurtu",
+      "koperek, sól, pieprz",
+      "300 g warzyw na surówkę"
+    ],
+    "steps": [
+      "Rybę rozmroź w lodówce, osusz i sprawdź ości; skrop cytryną, dopraw.",
+      "Ziemniaki podpiecz 20 minut w 200°C lub nastaw ryż. Por pokrój i lekko podsmaż.",
+      "Rybę ułóż w naczyniu z warzywami i sosem, piecz 12–20 minut w 190°C.",
+      "Sprawdź, czy ryba łatwo rozdziela się widelcem; podaj z dodatkiem i surówką."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 105,
+    "name": "Mintaj w panierce owsianej",
+    "note": "Rodzinny przepis na cztery porcje, z łagodnymi przyprawami i możliwością podania dodatków osobno.",
+    "time": 55,
+    "ingredients": [
+      "600 g filetów rybnych",
+      "700 g ziemniaków lub 250 g ryżu",
+      "1 por lub cebula",
+      "1 cytryna",
+      "2 łyżki oliwy",
+      "200 g pomidorów albo jogurtu",
+      "koperek, sól, pieprz",
+      "300 g warzyw na surówkę"
+    ],
+    "steps": [
+      "Rybę rozmroź w lodówce, osusz i sprawdź ości; skrop cytryną, dopraw.",
+      "Ziemniaki podpiecz 20 minut w 200°C lub nastaw ryż. Por pokrój i lekko podsmaż.",
+      "Rybę ułóż w naczyniu z warzywami i sosem, piecz 12–20 minut w 190°C.",
+      "Sprawdź, czy ryba łatwo rozdziela się widelcem; podaj z dodatkiem i surówką."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 106,
+    "name": "Dorsz w sosie porowym",
+    "note": "Rodzinny przepis na cztery porcje, z łagodnymi przyprawami i możliwością podania dodatków osobno.",
+    "time": 55,
+    "ingredients": [
+      "600 g filetów rybnych",
+      "700 g ziemniaków lub 250 g ryżu",
+      "1 por lub cebula",
+      "1 cytryna",
+      "2 łyżki oliwy",
+      "200 g pomidorów albo jogurtu",
+      "koperek, sól, pieprz",
+      "300 g warzyw na surówkę"
+    ],
+    "steps": [
+      "Rybę rozmroź w lodówce, osusz i sprawdź ości; skrop cytryną, dopraw.",
+      "Ziemniaki podpiecz 20 minut w 200°C lub nastaw ryż. Por pokrój i lekko podsmaż.",
+      "Rybę ułóż w naczyniu z warzywami i sosem, piecz 12–20 minut w 190°C.",
+      "Sprawdź, czy ryba łatwo rozdziela się widelcem; podaj z dodatkiem i surówką."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 107,
+    "name": "Pstrąg z pieczonymi warzywami",
+    "note": "Rodzinny przepis na cztery porcje, z łagodnymi przyprawami i możliwością podania dodatków osobno.",
+    "time": 55,
+    "ingredients": [
+      "600 g filetów rybnych",
+      "700 g ziemniaków lub 250 g ryżu",
+      "1 por lub cebula",
+      "1 cytryna",
+      "2 łyżki oliwy",
+      "200 g pomidorów albo jogurtu",
+      "koperek, sól, pieprz",
+      "300 g warzyw na surówkę"
+    ],
+    "steps": [
+      "Rybę rozmroź w lodówce, osusz i sprawdź ości; skrop cytryną, dopraw.",
+      "Ziemniaki podpiecz 20 minut w 200°C lub nastaw ryż. Por pokrój i lekko podsmaż.",
+      "Rybę ułóż w naczyniu z warzywami i sosem, piecz 12–20 minut w 190°C.",
+      "Sprawdź, czy ryba łatwo rozdziela się widelcem; podaj z dodatkiem i surówką."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 108,
+    "name": "Pulpeciki rybne w koperku",
+    "note": "Rodzinny przepis na cztery porcje, z łagodnymi przyprawami i możliwością podania dodatków osobno.",
+    "time": 55,
+    "ingredients": [
+      "600 g filetów rybnych",
+      "700 g ziemniaków lub 250 g ryżu",
+      "1 por lub cebula",
+      "1 cytryna",
+      "2 łyżki oliwy",
+      "200 g pomidorów albo jogurtu",
+      "koperek, sól, pieprz",
+      "300 g warzyw na surówkę"
+    ],
+    "steps": [
+      "Rybę rozmroź w lodówce, osusz i sprawdź ości; skrop cytryną, dopraw.",
+      "Ziemniaki podpiecz 20 minut w 200°C lub nastaw ryż. Por pokrój i lekko podsmaż.",
+      "Rybę ułóż w naczyniu z warzywami i sosem, piecz 12–20 minut w 190°C.",
+      "Sprawdź, czy ryba łatwo rozdziela się widelcem; podaj z dodatkiem i surówką."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 109,
+    "name": "Ryba po grecku",
+    "note": "Rodzinny przepis na cztery porcje, z łagodnymi przyprawami i możliwością podania dodatków osobno.",
+    "time": 55,
+    "ingredients": [
+      "600 g filetów rybnych",
+      "700 g ziemniaków lub 250 g ryżu",
+      "1 por lub cebula",
+      "1 cytryna",
+      "2 łyżki oliwy",
+      "200 g pomidorów albo jogurtu",
+      "koperek, sól, pieprz",
+      "300 g warzyw na surówkę"
+    ],
+    "steps": [
+      "Rybę rozmroź w lodówce, osusz i sprawdź ości; skrop cytryną, dopraw.",
+      "Ziemniaki podpiecz 20 minut w 200°C lub nastaw ryż. Por pokrój i lekko podsmaż.",
+      "Rybę ułóż w naczyniu z warzywami i sosem, piecz 12–20 minut w 190°C.",
+      "Sprawdź, czy ryba łatwo rozdziela się widelcem; podaj z dodatkiem i surówką."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 110,
+    "name": "Łosoś w sosie jogurtowym",
+    "note": "Rodzinny przepis na cztery porcje, z łagodnymi przyprawami i możliwością podania dodatków osobno.",
+    "time": 55,
+    "ingredients": [
+      "600 g filetów rybnych",
+      "700 g ziemniaków lub 250 g ryżu",
+      "1 por lub cebula",
+      "1 cytryna",
+      "2 łyżki oliwy",
+      "200 g pomidorów albo jogurtu",
+      "koperek, sól, pieprz",
+      "300 g warzyw na surówkę"
+    ],
+    "steps": [
+      "Rybę rozmroź w lodówce, osusz i sprawdź ości; skrop cytryną, dopraw.",
+      "Ziemniaki podpiecz 20 minut w 200°C lub nastaw ryż. Por pokrój i lekko podsmaż.",
+      "Rybę ułóż w naczyniu z warzywami i sosem, piecz 12–20 minut w 190°C.",
+      "Sprawdź, czy ryba łatwo rozdziela się widelcem; podaj z dodatkiem i surówką."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 111,
+    "name": "Tortilla z jajkiem i warzywami",
+    "note": "Rodzinny przepis na cztery porcje, z łagodnymi przyprawami i możliwością podania dodatków osobno.",
+    "time": 55,
+    "ingredients": [
+      "6 jajek",
+      "400 g ziemniaków lub 250 g pieczywa",
+      "300 g warzyw z nazwy",
+      "1 cebula",
+      "50 g sera opcjonalnie",
+      "1 łyżka oliwy",
+      "szczypiorek, sól, pieprz",
+      "200 g sałaty lub pomidorów"
+    ],
+    "steps": [
+      "Warzywa pokrój; ziemniaki ugotuj lub podsmaż do miękkości, cebulę zeszklij na oliwie.",
+      "Dodaj warzywa i krótko podsmaż. Jajka roztrzep z przyprawami.",
+      "Wlej jajka, przykryj i smaż na małym ogniu 6–8 minut lub piecz w 180°C przez 12–18 minut.",
+      "Posyp serem i szczypiorkiem, podawaj z ziemniakami/pieczywem oraz sałatą."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 112,
+    "name": "Omlet pieczony z brokułem",
+    "note": "Rodzinny przepis na cztery porcje, z łagodnymi przyprawami i możliwością podania dodatków osobno.",
+    "time": 55,
+    "ingredients": [
+      "6 jajek",
+      "400 g ziemniaków lub 250 g pieczywa",
+      "300 g warzyw z nazwy",
+      "1 cebula",
+      "50 g sera opcjonalnie",
+      "1 łyżka oliwy",
+      "szczypiorek, sól, pieprz",
+      "200 g sałaty lub pomidorów"
+    ],
+    "steps": [
+      "Warzywa pokrój; ziemniaki ugotuj lub podsmaż do miękkości, cebulę zeszklij na oliwie.",
+      "Dodaj warzywa i krótko podsmaż. Jajka roztrzep z przyprawami.",
+      "Wlej jajka, przykryj i smaż na małym ogniu 6–8 minut lub piecz w 180°C przez 12–18 minut.",
+      "Posyp serem i szczypiorkiem, podawaj z ziemniakami/pieczywem oraz sałatą."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 113,
+    "name": "Szakszuka łagodna",
+    "note": "Rodzinny przepis na cztery porcje, z łagodnymi przyprawami i możliwością podania dodatków osobno.",
+    "time": 55,
+    "ingredients": [
+      "6 jajek",
+      "400 g ziemniaków lub 250 g pieczywa",
+      "300 g warzyw z nazwy",
+      "1 cebula",
+      "50 g sera opcjonalnie",
+      "1 łyżka oliwy",
+      "szczypiorek, sól, pieprz",
+      "200 g sałaty lub pomidorów"
+    ],
+    "steps": [
+      "Warzywa pokrój; ziemniaki ugotuj lub podsmaż do miękkości, cebulę zeszklij na oliwie.",
+      "Dodaj warzywa i krótko podsmaż. Jajka roztrzep z przyprawami.",
+      "Wlej jajka, przykryj i smaż na małym ogniu 6–8 minut lub piecz w 180°C przez 12–18 minut.",
+      "Posyp serem i szczypiorkiem, podawaj z ziemniakami/pieczywem oraz sałatą."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 114,
+    "name": "Jajka z młodymi ziemniakami i fasolką",
+    "note": "Rodzinny przepis na cztery porcje, z łagodnymi przyprawami i możliwością podania dodatków osobno.",
+    "time": 55,
+    "ingredients": [
+      "6 jajek",
+      "400 g ziemniaków lub 250 g pieczywa",
+      "300 g warzyw z nazwy",
+      "1 cebula",
+      "50 g sera opcjonalnie",
+      "1 łyżka oliwy",
+      "szczypiorek, sól, pieprz",
+      "200 g sałaty lub pomidorów"
+    ],
+    "steps": [
+      "Warzywa pokrój; ziemniaki ugotuj lub podsmaż do miękkości, cebulę zeszklij na oliwie.",
+      "Dodaj warzywa i krótko podsmaż. Jajka roztrzep z przyprawami.",
+      "Wlej jajka, przykryj i smaż na małym ogniu 6–8 minut lub piecz w 180°C przez 12–18 minut.",
+      "Posyp serem i szczypiorkiem, podawaj z ziemniakami/pieczywem oraz sałatą."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 115,
+    "name": "Kopytka z sosem pomidorowym",
+    "note": "Rodzinny przepis na cztery porcje, z łagodnymi przyprawami i możliwością podania dodatków osobno.",
+    "time": 55,
+    "ingredients": [
+      "700 g kurczaka",
+      "700 g ziemniaków lub 250 g ryżu",
+      "2 marchewki",
+      "1 cebula",
+      "1 papryka lub cukinia",
+      "2 łyżki oliwy",
+      "150 ml bulionu",
+      "zioła, łagodna papryka, sól i pieprz"
+    ],
+    "steps": [
+      "Mięso i warzywa pokrój, kurczaka dopraw ziołami i papryką.",
+      "Obsmaż kurczaka na oliwie, dodaj cebulę i warzywa, krótko podsmaż.",
+      "Wlej bulion, przykryj i duś 20 minut lub piecz w 200°C około 30 minut, aż mięso będzie gotowe.",
+      "Ugotuj ziemniaki, ryż albo kaszę, dopraw sos i podawaj."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 116,
+    "name": "Kopytka szpinakowe z twarogiem",
+    "note": "Rodzinny przepis na cztery porcje, z łagodnymi przyprawami i możliwością podania dodatków osobno.",
+    "time": 55,
+    "ingredients": [
+      "700 g kurczaka",
+      "700 g ziemniaków lub 250 g ryżu",
+      "2 marchewki",
+      "1 cebula",
+      "1 papryka lub cukinia",
+      "2 łyżki oliwy",
+      "150 ml bulionu",
+      "zioła, łagodna papryka, sól i pieprz"
+    ],
+    "steps": [
+      "Mięso i warzywa pokrój, kurczaka dopraw ziołami i papryką.",
+      "Obsmaż kurczaka na oliwie, dodaj cebulę i warzywa, krótko podsmaż.",
+      "Wlej bulion, przykryj i duś 20 minut lub piecz w 200°C około 30 minut, aż mięso będzie gotowe.",
+      "Ugotuj ziemniaki, ryż albo kaszę, dopraw sos i podawaj."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 117,
+    "name": "Gnocchi z warzywami i mozzarellą",
+    "note": "Rodzinny przepis na cztery porcje, z łagodnymi przyprawami i możliwością podania dodatków osobno.",
+    "time": 55,
+    "ingredients": [
+      "700 g kurczaka",
+      "700 g ziemniaków lub 250 g ryżu",
+      "2 marchewki",
+      "1 cebula",
+      "1 papryka lub cukinia",
+      "2 łyżki oliwy",
+      "150 ml bulionu",
+      "zioła, łagodna papryka, sól i pieprz"
+    ],
+    "steps": [
+      "Mięso i warzywa pokrój, kurczaka dopraw ziołami i papryką.",
+      "Obsmaż kurczaka na oliwie, dodaj cebulę i warzywa, krótko podsmaż.",
+      "Wlej bulion, przykryj i duś 20 minut lub piecz w 200°C około 30 minut, aż mięso będzie gotowe.",
+      "Ugotuj ziemniaki, ryż albo kaszę, dopraw sos i podawaj."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 118,
+    "name": "Pierogi z mięsem",
+    "note": "Rodzinny przepis na cztery porcje, z łagodnymi przyprawami i możliwością podania dodatków osobno.",
+    "time": 55,
+    "ingredients": [
+      "700 g kurczaka",
+      "700 g ziemniaków lub 250 g ryżu",
+      "2 marchewki",
+      "1 cebula",
+      "1 papryka lub cukinia",
+      "2 łyżki oliwy",
+      "150 ml bulionu",
+      "zioła, łagodna papryka, sól i pieprz"
+    ],
+    "steps": [
+      "Mięso i warzywa pokrój, kurczaka dopraw ziołami i papryką.",
+      "Obsmaż kurczaka na oliwie, dodaj cebulę i warzywa, krótko podsmaż.",
+      "Wlej bulion, przykryj i duś 20 minut lub piecz w 200°C około 30 minut, aż mięso będzie gotowe.",
+      "Ugotuj ziemniaki, ryż albo kaszę, dopraw sos i podawaj."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 119,
+    "name": "Pierogi ze szpinakiem i fetą",
+    "note": "Rodzinny przepis na cztery porcje, z łagodnymi przyprawami i możliwością podania dodatków osobno.",
+    "time": 55,
+    "ingredients": [
+      "700 g kurczaka",
+      "700 g ziemniaków lub 250 g ryżu",
+      "2 marchewki",
+      "1 cebula",
+      "1 papryka lub cukinia",
+      "2 łyżki oliwy",
+      "150 ml bulionu",
+      "zioła, łagodna papryka, sól i pieprz"
+    ],
+    "steps": [
+      "Mięso i warzywa pokrój, kurczaka dopraw ziołami i papryką.",
+      "Obsmaż kurczaka na oliwie, dodaj cebulę i warzywa, krótko podsmaż.",
+      "Wlej bulion, przykryj i duś 20 minut lub piecz w 200°C około 30 minut, aż mięso będzie gotowe.",
+      "Ugotuj ziemniaki, ryż albo kaszę, dopraw sos i podawaj."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 120,
+    "name": "Pierogi z jagodami i jogurtem",
+    "note": "Rodzinny przepis na cztery porcje, z łagodnymi przyprawami i możliwością podania dodatków osobno.",
+    "time": 55,
+    "ingredients": [
+      "700 g kurczaka",
+      "700 g ziemniaków lub 250 g ryżu",
+      "2 marchewki",
+      "1 cebula",
+      "1 papryka lub cukinia",
+      "2 łyżki oliwy",
+      "150 ml bulionu",
+      "zioła, łagodna papryka, sól i pieprz"
+    ],
+    "steps": [
+      "Mięso i warzywa pokrój, kurczaka dopraw ziołami i papryką.",
+      "Obsmaż kurczaka na oliwie, dodaj cebulę i warzywa, krótko podsmaż.",
+      "Wlej bulion, przykryj i duś 20 minut lub piecz w 200°C około 30 minut, aż mięso będzie gotowe.",
+      "Ugotuj ziemniaki, ryż albo kaszę, dopraw sos i podawaj."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 121,
+    "name": "Pyzy z mięsem i surówką",
+    "note": "Rodzinny przepis na cztery porcje, z łagodnymi przyprawami i możliwością podania dodatków osobno.",
+    "time": 55,
+    "ingredients": [
+      "700 g kurczaka",
+      "700 g ziemniaków lub 250 g ryżu",
+      "2 marchewki",
+      "1 cebula",
+      "1 papryka lub cukinia",
+      "2 łyżki oliwy",
+      "150 ml bulionu",
+      "zioła, łagodna papryka, sól i pieprz"
+    ],
+    "steps": [
+      "Mięso i warzywa pokrój, kurczaka dopraw ziołami i papryką.",
+      "Obsmaż kurczaka na oliwie, dodaj cebulę i warzywa, krótko podsmaż.",
+      "Wlej bulion, przykryj i duś 20 minut lub piecz w 200°C około 30 minut, aż mięso będzie gotowe.",
+      "Ugotuj ziemniaki, ryż albo kaszę, dopraw sos i podawaj."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 122,
+    "name": "Babka ziemniaczana z pieczarkami",
+    "note": "Rodzinny przepis na cztery porcje, z łagodnymi przyprawami i możliwością podania dodatków osobno.",
+    "time": 55,
+    "ingredients": [
+      "700 g ziemniaków lub warzyw z nazwy",
+      "250 g dodatkowych warzyw",
+      "1 cebula",
+      "150 g sera, fety lub twarogu",
+      "2 łyżki oliwy",
+      "150 ml passaty, jogurtu lub bulionu",
+      "zioła, sól, pieprz"
+    ],
+    "steps": [
+      "Warzywa pokrój równo, twardsze podgotuj 8–10 minut; cebulę posiekaj.",
+      "Podsmaż cebulę na oliwie, przygotuj sos i farsz wskazany w nazwie, dopraw ziołami.",
+      "Ułóż składniki w naczyniu, dodaj sos i ser/farsz, skrop oliwą.",
+      "Piecz w 190°C przez 30–40 minut, aż warzywa zmiękną, a wierzch się zarumieni."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 123,
+    "name": "Zapiekanka ryżowa z jabłkami i twarogiem",
+    "note": "Rodzinny przepis na cztery porcje, z łagodnymi przyprawami i możliwością podania dodatków osobno.",
+    "time": 55,
+    "ingredients": [
+      "250 g kaszy z nazwy",
+      "400 g kurczaka, pieczarek lub warzyw",
+      "1 cebula",
+      "2 marchewki",
+      "1 cukinia lub 250 g pieczarek",
+      "600 ml bulionu",
+      "1 łyżka oliwy",
+      "100 g fety lub twarogu opcjonalnie",
+      "natka, sól, pieprz"
+    ],
+    "steps": [
+      "Kaszę przepłucz, warzywa i główny składnik pokrój; cebulę posiekaj.",
+      "Na oliwie podsmaż cebulę, mięso lub warzywa przez 5–7 minut.",
+      "Wsyp kaszę, wlej bulion i gotuj pod przykryciem zgodnie z jej rodzajem, dolewając płyn w razie potrzeby.",
+      "Dopraw, dodaj zieleninę i opcjonalnie fetę; kuskus przygotuj przez zalanie wrzątkiem i odstaw na 5 minut."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 124,
+    "name": "Naleśniki ze szpinakiem i serem",
+    "note": "Rodzinny przepis na cztery porcje, z łagodnymi przyprawami i możliwością podania dodatków osobno.",
+    "time": 55,
+    "ingredients": [
+      "250 g ryżu lub 700 g ziemniaków",
+      "400 g twarogu",
+      "3 jajka",
+      "300 g jabłek lub owoców",
+      "250 ml mleka",
+      "2 łyżki jogurtu",
+      "cynamon, 1 łyżka miodu opcjonalnie",
+      "masło do formy"
+    ],
+    "steps": [
+      "Ryż ugotuj w mleku lub ziemniaki ugotuj i rozgnieć. Twaróg rozdrobnij, owoce pokrój.",
+      "Połącz bazę z twarogiem, jajkami, jogurtem i cynamonem; dosłódź tylko w razie potrzeby.",
+      "Przełóż do natłuszczonego naczynia, wyrównaj wierzch i opcjonalnie posmaruj jogurtem.",
+      "Piecz w 180°C przez 25–35 minut, aż masa się zetnie i lekko zarumieni; podawaj z jogurtem."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 125,
+    "name": "Naleśniki z kurczakiem i warzywami",
+    "note": "Rodzinny przepis na cztery porcje, z łagodnymi przyprawami i możliwością podania dodatków osobno.",
+    "time": 55,
+    "ingredients": [
+      "250 g ryżu lub 700 g ziemniaków",
+      "400 g twarogu",
+      "3 jajka",
+      "300 g jabłek lub owoców",
+      "250 ml mleka",
+      "2 łyżki jogurtu",
+      "cynamon, 1 łyżka miodu opcjonalnie",
+      "masło do formy"
+    ],
+    "steps": [
+      "Ryż ugotuj w mleku lub ziemniaki ugotuj i rozgnieć. Twaróg rozdrobnij, owoce pokrój.",
+      "Połącz bazę z twarogiem, jajkami, jogurtem i cynamonem; dosłódź tylko w razie potrzeby.",
+      "Przełóż do natłuszczonego naczynia, wyrównaj wierzch i opcjonalnie posmaruj jogurtem.",
+      "Piecz w 180°C przez 25–35 minut, aż masa się zetnie i lekko zarumieni; podawaj z jogurtem."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 126,
+    "name": "Tortilla pełnoziarnista z fasolą",
+    "note": "Rodzinny przepis na cztery porcje, z łagodnymi przyprawami i możliwością podania dodatków osobno.",
+    "time": 55,
+    "ingredients": [
+      "700 g kurczaka",
+      "700 g ziemniaków lub 250 g ryżu",
+      "2 marchewki",
+      "1 cebula",
+      "1 papryka lub cukinia",
+      "2 łyżki oliwy",
+      "150 ml bulionu",
+      "zioła, łagodna papryka, sól i pieprz"
+    ],
+    "steps": [
+      "Mięso i warzywa pokrój, kurczaka dopraw ziołami i papryką.",
+      "Obsmaż kurczaka na oliwie, dodaj cebulę i warzywa, krótko podsmaż.",
+      "Wlej bulion, przykryj i duś 20 minut lub piecz w 200°C około 30 minut, aż mięso będzie gotowe.",
+      "Ugotuj ziemniaki, ryż albo kaszę, dopraw sos i podawaj."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 127,
+    "name": "Quesadilla z kurczakiem i kukurydzą",
+    "note": "Rodzinny przepis na cztery porcje, z łagodnymi przyprawami i możliwością podania dodatków osobno.",
+    "time": 55,
+    "ingredients": [
+      "700 g kurczaka",
+      "700 g ziemniaków lub 250 g ryżu",
+      "2 marchewki",
+      "1 cebula",
+      "1 papryka lub cukinia",
+      "2 łyżki oliwy",
+      "150 ml bulionu",
+      "zioła, łagodna papryka, sól i pieprz"
+    ],
+    "steps": [
+      "Mięso i warzywa pokrój, kurczaka dopraw ziołami i papryką.",
+      "Obsmaż kurczaka na oliwie, dodaj cebulę i warzywa, krótko podsmaż.",
+      "Wlej bulion, przykryj i duś 20 minut lub piecz w 200°C około 30 minut, aż mięso będzie gotowe.",
+      "Ugotuj ziemniaki, ryż albo kaszę, dopraw sos i podawaj."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 128,
+    "name": "Bowl z kurczakiem i ryżem",
+    "note": "Rodzinny przepis na cztery porcje, z łagodnymi przyprawami i możliwością podania dodatków osobno.",
+    "time": 55,
+    "ingredients": [
+      "250 g kaszy z nazwy",
+      "400 g kurczaka, pieczarek lub warzyw",
+      "1 cebula",
+      "2 marchewki",
+      "1 cukinia lub 250 g pieczarek",
+      "600 ml bulionu",
+      "1 łyżka oliwy",
+      "100 g fety lub twarogu opcjonalnie",
+      "natka, sól, pieprz"
+    ],
+    "steps": [
+      "Kaszę przepłucz, warzywa i główny składnik pokrój; cebulę posiekaj.",
+      "Na oliwie podsmaż cebulę, mięso lub warzywa przez 5–7 minut.",
+      "Wsyp kaszę, wlej bulion i gotuj pod przykryciem zgodnie z jej rodzajem, dolewając płyn w razie potrzeby.",
+      "Dopraw, dodaj zieleninę i opcjonalnie fetę; kuskus przygotuj przez zalanie wrzątkiem i odstaw na 5 minut."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 129,
+    "name": "Bowl z tofu i warzywami",
+    "note": "Rodzinny przepis na cztery porcje, z łagodnymi przyprawami i możliwością podania dodatków osobno.",
+    "time": 55,
+    "ingredients": [
+      "600 g mięsa lub 1 puszka fasoli/ciecierzycy",
+      "2 cebule",
+      "2 marchewki",
+      "1 papryka lub 300 g dyni/cukinii",
+      "400 g pomidorów z puszki",
+      "250 ml bulionu",
+      "1 łyżka oliwy",
+      "250 g ryżu/kaszy lub pieczywo",
+      "papryka, oregano/majeranek, sól, pieprz"
+    ],
+    "steps": [
+      "Cebulę posiekaj, warzywa i mięso pokrój w kostkę.",
+      "Na oliwie podsmaż cebulę, następnie mięso lub warzywa przez kilka minut.",
+      "Dodaj pomidory, bulion, przyprawy i odsączone strączki. Duś 20–35 minut, aż składniki zmiękną.",
+      "Ugotuj dodatek, dopraw gulasz i odparuj sos bez przykrycia, jeśli jest zbyt rzadki."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 130,
+    "name": "Sałatka z burakiem i fetą",
+    "note": "Rodzinny przepis na cztery porcje, z łagodnymi przyprawami i możliwością podania dodatków osobno.",
+    "time": 55,
+    "ingredients": [
+      "700 g kurczaka",
+      "700 g ziemniaków lub 250 g ryżu",
+      "2 marchewki",
+      "1 cebula",
+      "1 papryka lub cukinia",
+      "2 łyżki oliwy",
+      "150 ml bulionu",
+      "zioła, łagodna papryka, sól i pieprz"
+    ],
+    "steps": [
+      "Mięso i warzywa pokrój, kurczaka dopraw ziołami i papryką.",
+      "Obsmaż kurczaka na oliwie, dodaj cebulę i warzywa, krótko podsmaż.",
+      "Wlej bulion, przykryj i duś 20 minut lub piecz w 200°C około 30 minut, aż mięso będzie gotowe.",
+      "Ugotuj ziemniaki, ryż albo kaszę, dopraw sos i podawaj."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 131,
+    "name": "Sałatka z kaszą i kurczakiem",
+    "note": "Rodzinny przepis na cztery porcje, z łagodnymi przyprawami i możliwością podania dodatków osobno.",
+    "time": 55,
+    "ingredients": [
+      "250 g kaszy z nazwy",
+      "400 g kurczaka, pieczarek lub warzyw",
+      "1 cebula",
+      "2 marchewki",
+      "1 cukinia lub 250 g pieczarek",
+      "600 ml bulionu",
+      "1 łyżka oliwy",
+      "100 g fety lub twarogu opcjonalnie",
+      "natka, sól, pieprz"
+    ],
+    "steps": [
+      "Kaszę przepłucz, warzywa i główny składnik pokrój; cebulę posiekaj.",
+      "Na oliwie podsmaż cebulę, mięso lub warzywa przez 5–7 minut.",
+      "Wsyp kaszę, wlej bulion i gotuj pod przykryciem zgodnie z jej rodzajem, dolewając płyn w razie potrzeby.",
+      "Dopraw, dodaj zieleninę i opcjonalnie fetę; kuskus przygotuj przez zalanie wrzątkiem i odstaw na 5 minut."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 132,
+    "name": "Krem z dyni i czerwonej soczewicy",
+    "note": "Rodzinny przepis na cztery porcje, z łagodnymi przyprawami i możliwością podania dodatków osobno.",
+    "time": 40,
+    "ingredients": [
+      "1,2 l bulionu",
+      "450 g głównego warzywa lub strączków z nazwy",
+      "3 ziemniaki lub 100 g ryżu/kaszy",
+      "2 marchewki",
+      "1 cebula",
+      "1 łyżka oliwy",
+      "100 ml jogurtu lub mleka opcjonalnie",
+      "koperek, sól, pieprz"
+    ],
+    "steps": [
+      "Warzywa umyj, obierz i pokrój, cebulę posiekaj; strączki przepłucz.",
+      "Na oliwie zeszklij cebulę, dodaj warzywa, bulion i ziemniaki lub kaszę.",
+      "Gotuj 20–30 minut do miękkości; ryż lub makaron dodaj w czasie wskazanym na opakowaniu.",
+      "Zupę krem zmiksuj i opcjonalnie zabiel zahartowanym jogurtem; dopraw i dodaj zieleninę."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 133,
+    "name": "Krem z pieczonych pomidorów",
+    "note": "Rodzinny przepis na cztery porcje, z łagodnymi przyprawami i możliwością podania dodatków osobno.",
+    "time": 40,
+    "ingredients": [
+      "1,2 l bulionu",
+      "450 g głównego warzywa lub strączków z nazwy",
+      "3 ziemniaki lub 100 g ryżu/kaszy",
+      "2 marchewki",
+      "1 cebula",
+      "1 łyżka oliwy",
+      "100 ml jogurtu lub mleka opcjonalnie",
+      "koperek, sól, pieprz"
+    ],
+    "steps": [
+      "Warzywa umyj, obierz i pokrój, cebulę posiekaj; strączki przepłucz.",
+      "Na oliwie zeszklij cebulę, dodaj warzywa, bulion i ziemniaki lub kaszę.",
+      "Gotuj 20–30 minut do miękkości; ryż lub makaron dodaj w czasie wskazanym na opakowaniu.",
+      "Zupę krem zmiksuj i opcjonalnie zabiel zahartowanym jogurtem; dopraw i dodaj zieleninę."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 134,
+    "name": "Krem z cukinii i ziemniaków",
+    "note": "Rodzinny przepis na cztery porcje, z łagodnymi przyprawami i możliwością podania dodatków osobno.",
+    "time": 40,
+    "ingredients": [
+      "1,2 l bulionu",
+      "450 g głównego warzywa lub strączków z nazwy",
+      "3 ziemniaki lub 100 g ryżu/kaszy",
+      "2 marchewki",
+      "1 cebula",
+      "1 łyżka oliwy",
+      "100 ml jogurtu lub mleka opcjonalnie",
+      "koperek, sól, pieprz"
+    ],
+    "steps": [
+      "Warzywa umyj, obierz i pokrój, cebulę posiekaj; strączki przepłucz.",
+      "Na oliwie zeszklij cebulę, dodaj warzywa, bulion i ziemniaki lub kaszę.",
+      "Gotuj 20–30 minut do miękkości; ryż lub makaron dodaj w czasie wskazanym na opakowaniu.",
+      "Zupę krem zmiksuj i opcjonalnie zabiel zahartowanym jogurtem; dopraw i dodaj zieleninę."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 135,
+    "name": "Krem z marchewki i imbiru",
+    "note": "Rodzinny przepis na cztery porcje, z łagodnymi przyprawami i możliwością podania dodatków osobno.",
+    "time": 40,
+    "ingredients": [
+      "1,2 l bulionu",
+      "450 g głównego warzywa lub strączków z nazwy",
+      "3 ziemniaki lub 100 g ryżu/kaszy",
+      "2 marchewki",
+      "1 cebula",
+      "1 łyżka oliwy",
+      "100 ml jogurtu lub mleka opcjonalnie",
+      "koperek, sól, pieprz"
+    ],
+    "steps": [
+      "Warzywa umyj, obierz i pokrój, cebulę posiekaj; strączki przepłucz.",
+      "Na oliwie zeszklij cebulę, dodaj warzywa, bulion i ziemniaki lub kaszę.",
+      "Gotuj 20–30 minut do miękkości; ryż lub makaron dodaj w czasie wskazanym na opakowaniu.",
+      "Zupę krem zmiksuj i opcjonalnie zabiel zahartowanym jogurtem; dopraw i dodaj zieleninę."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 136,
+    "name": "Krem z pieczarek",
+    "note": "Rodzinny przepis na cztery porcje, z łagodnymi przyprawami i możliwością podania dodatków osobno.",
+    "time": 40,
+    "ingredients": [
+      "1,2 l bulionu",
+      "450 g głównego warzywa lub strączków z nazwy",
+      "3 ziemniaki lub 100 g ryżu/kaszy",
+      "2 marchewki",
+      "1 cebula",
+      "1 łyżka oliwy",
+      "100 ml jogurtu lub mleka opcjonalnie",
+      "koperek, sól, pieprz"
+    ],
+    "steps": [
+      "Warzywa umyj, obierz i pokrój, cebulę posiekaj; strączki przepłucz.",
+      "Na oliwie zeszklij cebulę, dodaj warzywa, bulion i ziemniaki lub kaszę.",
+      "Gotuj 20–30 minut do miękkości; ryż lub makaron dodaj w czasie wskazanym na opakowaniu.",
+      "Zupę krem zmiksuj i opcjonalnie zabiel zahartowanym jogurtem; dopraw i dodaj zieleninę."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 137,
+    "name": "Minestrone",
+    "note": "Rodzinny przepis na cztery porcje, z łagodnymi przyprawami i możliwością podania dodatków osobno.",
+    "time": 40,
+    "ingredients": [
+      "1,2 l bulionu",
+      "450 g głównego warzywa lub strączków z nazwy",
+      "3 ziemniaki lub 100 g ryżu/kaszy",
+      "2 marchewki",
+      "1 cebula",
+      "1 łyżka oliwy",
+      "100 ml jogurtu lub mleka opcjonalnie",
+      "koperek, sól, pieprz"
+    ],
+    "steps": [
+      "Warzywa umyj, obierz i pokrój, cebulę posiekaj; strączki przepłucz.",
+      "Na oliwie zeszklij cebulę, dodaj warzywa, bulion i ziemniaki lub kaszę.",
+      "Gotuj 20–30 minut do miękkości; ryż lub makaron dodaj w czasie wskazanym na opakowaniu.",
+      "Zupę krem zmiksuj i opcjonalnie zabiel zahartowanym jogurtem; dopraw i dodaj zieleninę."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 138,
+    "name": "Zupa ogórkowa na lekkim bulionie",
+    "note": "Rodzinny przepis na cztery porcje, z łagodnymi przyprawami i możliwością podania dodatków osobno.",
+    "time": 40,
+    "ingredients": [
+      "1,2 l bulionu",
+      "450 g głównego warzywa lub strączków z nazwy",
+      "3 ziemniaki lub 100 g ryżu/kaszy",
+      "2 marchewki",
+      "1 cebula",
+      "1 łyżka oliwy",
+      "100 ml jogurtu lub mleka opcjonalnie",
+      "koperek, sól, pieprz"
+    ],
+    "steps": [
+      "Warzywa umyj, obierz i pokrój, cebulę posiekaj; strączki przepłucz.",
+      "Na oliwie zeszklij cebulę, dodaj warzywa, bulion i ziemniaki lub kaszę.",
+      "Gotuj 20–30 minut do miękkości; ryż lub makaron dodaj w czasie wskazanym na opakowaniu.",
+      "Zupę krem zmiksuj i opcjonalnie zabiel zahartowanym jogurtem; dopraw i dodaj zieleninę."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 139,
+    "name": "Zupa szczawiowa z jajkiem",
+    "note": "Rodzinny przepis na cztery porcje, z łagodnymi przyprawami i możliwością podania dodatków osobno.",
+    "time": 40,
+    "ingredients": [
+      "1,2 l bulionu",
+      "450 g głównego warzywa lub strączków z nazwy",
+      "3 ziemniaki lub 100 g ryżu/kaszy",
+      "2 marchewki",
+      "1 cebula",
+      "1 łyżka oliwy",
+      "100 ml jogurtu lub mleka opcjonalnie",
+      "koperek, sól, pieprz"
+    ],
+    "steps": [
+      "Warzywa umyj, obierz i pokrój, cebulę posiekaj; strączki przepłucz.",
+      "Na oliwie zeszklij cebulę, dodaj warzywa, bulion i ziemniaki lub kaszę.",
+      "Gotuj 20–30 minut do miękkości; ryż lub makaron dodaj w czasie wskazanym na opakowaniu.",
+      "Zupę krem zmiksuj i opcjonalnie zabiel zahartowanym jogurtem; dopraw i dodaj zieleninę."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 140,
+    "name": "Zupa koperkowa z ziemniakami",
+    "note": "Rodzinny przepis na cztery porcje, z łagodnymi przyprawami i możliwością podania dodatków osobno.",
+    "time": 40,
+    "ingredients": [
+      "1,2 l bulionu",
+      "450 g głównego warzywa lub strączków z nazwy",
+      "3 ziemniaki lub 100 g ryżu/kaszy",
+      "2 marchewki",
+      "1 cebula",
+      "1 łyżka oliwy",
+      "100 ml jogurtu lub mleka opcjonalnie",
+      "koperek, sól, pieprz"
+    ],
+    "steps": [
+      "Warzywa umyj, obierz i pokrój, cebulę posiekaj; strączki przepłucz.",
+      "Na oliwie zeszklij cebulę, dodaj warzywa, bulion i ziemniaki lub kaszę.",
+      "Gotuj 20–30 minut do miękkości; ryż lub makaron dodaj w czasie wskazanym na opakowaniu.",
+      "Zupę krem zmiksuj i opcjonalnie zabiel zahartowanym jogurtem; dopraw i dodaj zieleninę."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 141,
+    "name": "Zupa z soczewicy i pomidorów",
+    "note": "Rodzinny przepis na cztery porcje, z łagodnymi przyprawami i możliwością podania dodatków osobno.",
+    "time": 40,
+    "ingredients": [
+      "1,2 l bulionu",
+      "450 g głównego warzywa lub strączków z nazwy",
+      "3 ziemniaki lub 100 g ryżu/kaszy",
+      "2 marchewki",
+      "1 cebula",
+      "1 łyżka oliwy",
+      "100 ml jogurtu lub mleka opcjonalnie",
+      "koperek, sól, pieprz"
+    ],
+    "steps": [
+      "Warzywa umyj, obierz i pokrój, cebulę posiekaj; strączki przepłucz.",
+      "Na oliwie zeszklij cebulę, dodaj warzywa, bulion i ziemniaki lub kaszę.",
+      "Gotuj 20–30 minut do miękkości; ryż lub makaron dodaj w czasie wskazanym na opakowaniu.",
+      "Zupę krem zmiksuj i opcjonalnie zabiel zahartowanym jogurtem; dopraw i dodaj zieleninę."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 142,
+    "name": "Zupa grochowa z warzywami",
+    "note": "Rodzinny przepis na cztery porcje, z łagodnymi przyprawami i możliwością podania dodatków osobno.",
+    "time": 40,
+    "ingredients": [
+      "1,2 l bulionu",
+      "450 g głównego warzywa lub strączków z nazwy",
+      "3 ziemniaki lub 100 g ryżu/kaszy",
+      "2 marchewki",
+      "1 cebula",
+      "1 łyżka oliwy",
+      "100 ml jogurtu lub mleka opcjonalnie",
+      "koperek, sól, pieprz"
+    ],
+    "steps": [
+      "Warzywa umyj, obierz i pokrój, cebulę posiekaj; strączki przepłucz.",
+      "Na oliwie zeszklij cebulę, dodaj warzywa, bulion i ziemniaki lub kaszę.",
+      "Gotuj 20–30 minut do miękkości; ryż lub makaron dodaj w czasie wskazanym na opakowaniu.",
+      "Zupę krem zmiksuj i opcjonalnie zabiel zahartowanym jogurtem; dopraw i dodaj zieleninę."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 143,
+    "name": "Krem z batatów",
+    "note": "Rodzinny przepis na cztery porcje, z łagodnymi przyprawami i możliwością podania dodatków osobno.",
+    "time": 40,
+    "ingredients": [
+      "1,2 l bulionu",
+      "450 g głównego warzywa lub strączków z nazwy",
+      "3 ziemniaki lub 100 g ryżu/kaszy",
+      "2 marchewki",
+      "1 cebula",
+      "1 łyżka oliwy",
+      "100 ml jogurtu lub mleka opcjonalnie",
+      "koperek, sól, pieprz"
+    ],
+    "steps": [
+      "Warzywa umyj, obierz i pokrój, cebulę posiekaj; strączki przepłucz.",
+      "Na oliwie zeszklij cebulę, dodaj warzywa, bulion i ziemniaki lub kaszę.",
+      "Gotuj 20–30 minut do miękkości; ryż lub makaron dodaj w czasie wskazanym na opakowaniu.",
+      "Zupę krem zmiksuj i opcjonalnie zabiel zahartowanym jogurtem; dopraw i dodaj zieleninę."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 144,
+    "name": "Zupa kalafiorowa z koperkiem",
+    "note": "Rodzinny przepis na cztery porcje, z łagodnymi przyprawami i możliwością podania dodatków osobno.",
+    "time": 40,
+    "ingredients": [
+      "1,2 l bulionu",
+      "450 g głównego warzywa lub strączków z nazwy",
+      "3 ziemniaki lub 100 g ryżu/kaszy",
+      "2 marchewki",
+      "1 cebula",
+      "1 łyżka oliwy",
+      "100 ml jogurtu lub mleka opcjonalnie",
+      "koperek, sól, pieprz"
+    ],
+    "steps": [
+      "Warzywa umyj, obierz i pokrój, cebulę posiekaj; strączki przepłucz.",
+      "Na oliwie zeszklij cebulę, dodaj warzywa, bulion i ziemniaki lub kaszę.",
+      "Gotuj 20–30 minut do miękkości; ryż lub makaron dodaj w czasie wskazanym na opakowaniu.",
+      "Zupę krem zmiksuj i opcjonalnie zabiel zahartowanym jogurtem; dopraw i dodaj zieleninę."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 145,
+    "name": "Zupa z fasolką szparagową",
+    "note": "Rodzinny przepis na cztery porcje, z łagodnymi przyprawami i możliwością podania dodatków osobno.",
+    "time": 40,
+    "ingredients": [
+      "1,2 l bulionu",
+      "450 g głównego warzywa lub strączków z nazwy",
+      "3 ziemniaki lub 100 g ryżu/kaszy",
+      "2 marchewki",
+      "1 cebula",
+      "1 łyżka oliwy",
+      "100 ml jogurtu lub mleka opcjonalnie",
+      "koperek, sól, pieprz"
+    ],
+    "steps": [
+      "Warzywa umyj, obierz i pokrój, cebulę posiekaj; strączki przepłucz.",
+      "Na oliwie zeszklij cebulę, dodaj warzywa, bulion i ziemniaki lub kaszę.",
+      "Gotuj 20–30 minut do miękkości; ryż lub makaron dodaj w czasie wskazanym na opakowaniu.",
+      "Zupę krem zmiksuj i opcjonalnie zabiel zahartowanym jogurtem; dopraw i dodaj zieleninę."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 146,
+    "name": "Zupa cebulowa domowa",
+    "note": "Rodzinny przepis na cztery porcje, z łagodnymi przyprawami i możliwością podania dodatków osobno.",
+    "time": 40,
+    "ingredients": [
+      "1,2 l bulionu",
+      "450 g głównego warzywa lub strączków z nazwy",
+      "3 ziemniaki lub 100 g ryżu/kaszy",
+      "2 marchewki",
+      "1 cebula",
+      "1 łyżka oliwy",
+      "100 ml jogurtu lub mleka opcjonalnie",
+      "koperek, sól, pieprz"
+    ],
+    "steps": [
+      "Warzywa umyj, obierz i pokrój, cebulę posiekaj; strączki przepłucz.",
+      "Na oliwie zeszklij cebulę, dodaj warzywa, bulion i ziemniaki lub kaszę.",
+      "Gotuj 20–30 minut do miękkości; ryż lub makaron dodaj w czasie wskazanym na opakowaniu.",
+      "Zupę krem zmiksuj i opcjonalnie zabiel zahartowanym jogurtem; dopraw i dodaj zieleninę."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 147,
+    "name": "Zupa meksykańska z fasolą",
+    "note": "Rodzinny przepis na cztery porcje, z łagodnymi przyprawami i możliwością podania dodatków osobno.",
+    "time": 40,
+    "ingredients": [
+      "1,2 l bulionu",
+      "450 g głównego warzywa lub strączków z nazwy",
+      "3 ziemniaki lub 100 g ryżu/kaszy",
+      "2 marchewki",
+      "1 cebula",
+      "1 łyżka oliwy",
+      "100 ml jogurtu lub mleka opcjonalnie",
+      "koperek, sól, pieprz"
+    ],
+    "steps": [
+      "Warzywa umyj, obierz i pokrój, cebulę posiekaj; strączki przepłucz.",
+      "Na oliwie zeszklij cebulę, dodaj warzywa, bulion i ziemniaki lub kaszę.",
+      "Gotuj 20–30 minut do miękkości; ryż lub makaron dodaj w czasie wskazanym na opakowaniu.",
+      "Zupę krem zmiksuj i opcjonalnie zabiel zahartowanym jogurtem; dopraw i dodaj zieleninę."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 148,
+    "name": "Zupa rybna z warzywami",
+    "note": "Rodzinny przepis na cztery porcje, z łagodnymi przyprawami i możliwością podania dodatków osobno.",
+    "time": 40,
+    "ingredients": [
+      "1,2 l bulionu",
+      "450 g głównego warzywa lub strączków z nazwy",
+      "3 ziemniaki lub 100 g ryżu/kaszy",
+      "2 marchewki",
+      "1 cebula",
+      "1 łyżka oliwy",
+      "100 ml jogurtu lub mleka opcjonalnie",
+      "koperek, sól, pieprz"
+    ],
+    "steps": [
+      "Warzywa umyj, obierz i pokrój, cebulę posiekaj; strączki przepłucz.",
+      "Na oliwie zeszklij cebulę, dodaj warzywa, bulion i ziemniaki lub kaszę.",
+      "Gotuj 20–30 minut do miękkości; ryż lub makaron dodaj w czasie wskazanym na opakowaniu.",
+      "Zupę krem zmiksuj i opcjonalnie zabiel zahartowanym jogurtem; dopraw i dodaj zieleninę."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 149,
+    "name": "Zupa z pulpecikami drobiowymi",
+    "note": "Rodzinny przepis na cztery porcje, z łagodnymi przyprawami i możliwością podania dodatków osobno.",
+    "time": 40,
+    "ingredients": [
+      "1,2 l bulionu",
+      "450 g głównego warzywa lub strączków z nazwy",
+      "3 ziemniaki lub 100 g ryżu/kaszy",
+      "2 marchewki",
+      "1 cebula",
+      "1 łyżka oliwy",
+      "100 ml jogurtu lub mleka opcjonalnie",
+      "koperek, sól, pieprz"
+    ],
+    "steps": [
+      "Warzywa umyj, obierz i pokrój, cebulę posiekaj; strączki przepłucz.",
+      "Na oliwie zeszklij cebulę, dodaj warzywa, bulion i ziemniaki lub kaszę.",
+      "Gotuj 20–30 minut do miękkości; ryż lub makaron dodaj w czasie wskazanym na opakowaniu.",
+      "Zupę krem zmiksuj i opcjonalnie zabiel zahartowanym jogurtem; dopraw i dodaj zieleninę."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 150,
+    "name": "Zupa makaronowa z indykiem",
+    "note": "Rodzinny przepis na cztery porcje, z łagodnymi przyprawami i możliwością podania dodatków osobno.",
+    "time": 40,
+    "ingredients": [
+      "1,2 l bulionu",
+      "450 g głównego warzywa lub strączków z nazwy",
+      "3 ziemniaki lub 100 g ryżu/kaszy",
+      "2 marchewki",
+      "1 cebula",
+      "1 łyżka oliwy",
+      "100 ml jogurtu lub mleka opcjonalnie",
+      "koperek, sól, pieprz"
+    ],
+    "steps": [
+      "Warzywa umyj, obierz i pokrój, cebulę posiekaj; strączki przepłucz.",
+      "Na oliwie zeszklij cebulę, dodaj warzywa, bulion i ziemniaki lub kaszę.",
+      "Gotuj 20–30 minut do miękkości; ryż lub makaron dodaj w czasie wskazanym na opakowaniu.",
+      "Zupę krem zmiksuj i opcjonalnie zabiel zahartowanym jogurtem; dopraw i dodaj zieleninę."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 151,
+    "name": "Zupa z warzywami i kaszą",
+    "note": "Rodzinny przepis na cztery porcje, z łagodnymi przyprawami i możliwością podania dodatków osobno.",
+    "time": 40,
+    "ingredients": [
+      "1,2 l bulionu",
+      "450 g głównego warzywa lub strączków z nazwy",
+      "3 ziemniaki lub 100 g ryżu/kaszy",
+      "2 marchewki",
+      "1 cebula",
+      "1 łyżka oliwy",
+      "100 ml jogurtu lub mleka opcjonalnie",
+      "koperek, sól, pieprz"
+    ],
+    "steps": [
+      "Warzywa umyj, obierz i pokrój, cebulę posiekaj; strączki przepłucz.",
+      "Na oliwie zeszklij cebulę, dodaj warzywa, bulion i ziemniaki lub kaszę.",
+      "Gotuj 20–30 minut do miękkości; ryż lub makaron dodaj w czasie wskazanym na opakowaniu.",
+      "Zupę krem zmiksuj i opcjonalnie zabiel zahartowanym jogurtem; dopraw i dodaj zieleninę."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 152,
+    "name": "Bigos z młodej kapusty",
+    "note": "Rodzinny przepis na cztery porcje, z łagodnymi przyprawami i możliwością podania dodatków osobno.",
+    "time": 55,
+    "ingredients": [
+      "600 g mięsa lub 1 puszka fasoli/ciecierzycy",
+      "2 cebule",
+      "2 marchewki",
+      "1 papryka lub 300 g dyni/cukinii",
+      "400 g pomidorów z puszki",
+      "250 ml bulionu",
+      "1 łyżka oliwy",
+      "250 g ryżu/kaszy lub pieczywo",
+      "papryka, oregano/majeranek, sól, pieprz"
+    ],
+    "steps": [
+      "Cebulę posiekaj, warzywa i mięso pokrój w kostkę.",
+      "Na oliwie podsmaż cebulę, następnie mięso lub warzywa przez kilka minut.",
+      "Dodaj pomidory, bulion, przyprawy i odsączone strączki. Duś 20–35 minut, aż składniki zmiękną.",
+      "Ugotuj dodatek, dopraw gulasz i odparuj sos bez przykrycia, jeśli jest zbyt rzadki."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 153,
+    "name": "Kapusta duszona z pomidorami i fasolą",
+    "note": "Rodzinny przepis na cztery porcje, z łagodnymi przyprawami i możliwością podania dodatków osobno.",
+    "time": 55,
+    "ingredients": [
+      "600 g mięsa lub 1 puszka fasoli/ciecierzycy",
+      "2 cebule",
+      "2 marchewki",
+      "1 papryka lub 300 g dyni/cukinii",
+      "400 g pomidorów z puszki",
+      "250 ml bulionu",
+      "1 łyżka oliwy",
+      "250 g ryżu/kaszy lub pieczywo",
+      "papryka, oregano/majeranek, sól, pieprz"
+    ],
+    "steps": [
+      "Cebulę posiekaj, warzywa i mięso pokrój w kostkę.",
+      "Na oliwie podsmaż cebulę, następnie mięso lub warzywa przez kilka minut.",
+      "Dodaj pomidory, bulion, przyprawy i odsączone strączki. Duś 20–35 minut, aż składniki zmiękną.",
+      "Ugotuj dodatek, dopraw gulasz i odparuj sos bez przykrycia, jeśli jest zbyt rzadki."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 154,
+    "name": "Gulasz warzywny z soczewicą",
+    "note": "Rodzinny przepis na cztery porcje, z łagodnymi przyprawami i możliwością podania dodatków osobno.",
+    "time": 55,
+    "ingredients": [
+      "600 g mięsa lub 1 puszka fasoli/ciecierzycy",
+      "2 cebule",
+      "2 marchewki",
+      "1 papryka lub 300 g dyni/cukinii",
+      "400 g pomidorów z puszki",
+      "250 ml bulionu",
+      "1 łyżka oliwy",
+      "250 g ryżu/kaszy lub pieczywo",
+      "papryka, oregano/majeranek, sól, pieprz"
+    ],
+    "steps": [
+      "Cebulę posiekaj, warzywa i mięso pokrój w kostkę.",
+      "Na oliwie podsmaż cebulę, następnie mięso lub warzywa przez kilka minut.",
+      "Dodaj pomidory, bulion, przyprawy i odsączone strączki. Duś 20–35 minut, aż składniki zmiękną.",
+      "Ugotuj dodatek, dopraw gulasz i odparuj sos bez przykrycia, jeśli jest zbyt rzadki."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 155,
+    "name": "Dyniowe curry z ciecierzycą",
+    "note": "Rodzinny przepis na cztery porcje, z łagodnymi przyprawami i możliwością podania dodatków osobno.",
+    "time": 55,
+    "ingredients": [
+      "600 g mięsa lub 1 puszka fasoli/ciecierzycy",
+      "2 cebule",
+      "2 marchewki",
+      "1 papryka lub 300 g dyni/cukinii",
+      "400 g pomidorów z puszki",
+      "250 ml bulionu",
+      "1 łyżka oliwy",
+      "250 g ryżu/kaszy lub pieczywo",
+      "papryka, oregano/majeranek, sól, pieprz"
+    ],
+    "steps": [
+      "Cebulę posiekaj, warzywa i mięso pokrój w kostkę.",
+      "Na oliwie podsmaż cebulę, następnie mięso lub warzywa przez kilka minut.",
+      "Dodaj pomidory, bulion, przyprawy i odsączone strączki. Duś 20–35 minut, aż składniki zmiękną.",
+      "Ugotuj dodatek, dopraw gulasz i odparuj sos bez przykrycia, jeśli jest zbyt rzadki."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 156,
+    "name": "Tofu w sosie pomidorowo-kokosowym",
+    "note": "Rodzinny przepis na cztery porcje, z łagodnymi przyprawami i możliwością podania dodatków osobno.",
+    "time": 55,
+    "ingredients": [
+      "600 g mięsa lub 1 puszka fasoli/ciecierzycy",
+      "2 cebule",
+      "2 marchewki",
+      "1 papryka lub 300 g dyni/cukinii",
+      "400 g pomidorów z puszki",
+      "250 ml bulionu",
+      "1 łyżka oliwy",
+      "250 g ryżu/kaszy lub pieczywo",
+      "papryka, oregano/majeranek, sól, pieprz"
+    ],
+    "steps": [
+      "Cebulę posiekaj, warzywa i mięso pokrój w kostkę.",
+      "Na oliwie podsmaż cebulę, następnie mięso lub warzywa przez kilka minut.",
+      "Dodaj pomidory, bulion, przyprawy i odsączone strączki. Duś 20–35 minut, aż składniki zmiękną.",
+      "Ugotuj dodatek, dopraw gulasz i odparuj sos bez przykrycia, jeśli jest zbyt rzadki."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 157,
+    "name": "Tofu z warzywami i ryżem",
+    "note": "Rodzinny przepis na cztery porcje, z łagodnymi przyprawami i możliwością podania dodatków osobno.",
+    "time": 55,
+    "ingredients": [
+      "250 g kaszy z nazwy",
+      "400 g kurczaka, pieczarek lub warzyw",
+      "1 cebula",
+      "2 marchewki",
+      "1 cukinia lub 250 g pieczarek",
+      "600 ml bulionu",
+      "1 łyżka oliwy",
+      "100 g fety lub twarogu opcjonalnie",
+      "natka, sól, pieprz"
+    ],
+    "steps": [
+      "Kaszę przepłucz, warzywa i główny składnik pokrój; cebulę posiekaj.",
+      "Na oliwie podsmaż cebulę, mięso lub warzywa przez 5–7 minut.",
+      "Wsyp kaszę, wlej bulion i gotuj pod przykryciem zgodnie z jej rodzajem, dolewając płyn w razie potrzeby.",
+      "Dopraw, dodaj zieleninę i opcjonalnie fetę; kuskus przygotuj przez zalanie wrzątkiem i odstaw na 5 minut."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 158,
+    "name": "Pieczone warzywa korzeniowe z fetą",
+    "note": "Rodzinny przepis na cztery porcje, z łagodnymi przyprawami i możliwością podania dodatków osobno.",
+    "time": 55,
+    "ingredients": [
+      "700 g ziemniaków lub warzyw z nazwy",
+      "250 g dodatkowych warzyw",
+      "1 cebula",
+      "150 g sera, fety lub twarogu",
+      "2 łyżki oliwy",
+      "150 ml passaty, jogurtu lub bulionu",
+      "zioła, sól, pieprz"
+    ],
+    "steps": [
+      "Warzywa pokrój równo, twardsze podgotuj 8–10 minut; cebulę posiekaj.",
+      "Podsmaż cebulę na oliwie, przygotuj sos i farsz wskazany w nazwie, dopraw ziołami.",
+      "Ułóż składniki w naczyniu, dodaj sos i ser/farsz, skrop oliwą.",
+      "Piecz w 190°C przez 30–40 minut, aż warzywa zmiękną, a wierzch się zarumieni."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 159,
+    "name": "Gratin z kalafiora i ziemniaków",
+    "note": "Rodzinny przepis na cztery porcje, z łagodnymi przyprawami i możliwością podania dodatków osobno.",
+    "time": 55,
+    "ingredients": [
+      "700 g ziemniaków lub warzyw z nazwy",
+      "250 g dodatkowych warzyw",
+      "1 cebula",
+      "150 g sera, fety lub twarogu",
+      "2 łyżki oliwy",
+      "150 ml passaty, jogurtu lub bulionu",
+      "zioła, sól, pieprz"
+    ],
+    "steps": [
+      "Warzywa pokrój równo, twardsze podgotuj 8–10 minut; cebulę posiekaj.",
+      "Podsmaż cebulę na oliwie, przygotuj sos i farsz wskazany w nazwie, dopraw ziołami.",
+      "Ułóż składniki w naczyniu, dodaj sos i ser/farsz, skrop oliwą.",
+      "Piecz w 190°C przez 30–40 minut, aż warzywa zmiękną, a wierzch się zarumieni."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 160,
+    "name": "Zapiekanka z kaszy gryczanej i pieczarek",
+    "note": "Rodzinny przepis na cztery porcje, z łagodnymi przyprawami i możliwością podania dodatków osobno.",
+    "time": 55,
+    "ingredients": [
+      "250 g kaszy z nazwy",
+      "400 g kurczaka, pieczarek lub warzyw",
+      "1 cebula",
+      "2 marchewki",
+      "1 cukinia lub 250 g pieczarek",
+      "600 ml bulionu",
+      "1 łyżka oliwy",
+      "100 g fety lub twarogu opcjonalnie",
+      "natka, sól, pieprz"
+    ],
+    "steps": [
+      "Kaszę przepłucz, warzywa i główny składnik pokrój; cebulę posiekaj.",
+      "Na oliwie podsmaż cebulę, mięso lub warzywa przez 5–7 minut.",
+      "Wsyp kaszę, wlej bulion i gotuj pod przykryciem zgodnie z jej rodzajem, dolewając płyn w razie potrzeby.",
+      "Dopraw, dodaj zieleninę i opcjonalnie fetę; kuskus przygotuj przez zalanie wrzątkiem i odstaw na 5 minut."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 161,
+    "name": "Zapiekanka makaronowa z tuńczykiem",
+    "note": "Rodzinny przepis na cztery porcje, z łagodnymi przyprawami i możliwością podania dodatków osobno.",
+    "time": 55,
+    "ingredients": [
+      "350 g makaronu",
+      "400 g głównego składnika z nazwy (kurczak, tuńczyk, pieczarki lub warzywa)",
+      "1 cebula i 2 ząbki czosnku",
+      "300 g warzyw",
+      "200 g passaty lub 150 ml śmietanki 12%",
+      "1 łyżka oliwy",
+      "30 g sera lub 2 łyżki pesto",
+      "zioła, sól, pieprz"
+    ],
+    "steps": [
+      "Makaron ugotuj al dente, zachowaj pół szklanki wody z gotowania.",
+      "Na oliwie zeszklij cebulę i czosnek, dodaj składnik główny z nazwy i podsmaż do gotowości.",
+      "Dodaj warzywa i passatę/śmietankę, duś 5–8 minut, dopraw ziołami.",
+      "Połącz sos z makaronem, w razie potrzeby dolej wodę z gotowania, posyp serem i podawaj."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 162,
+    "name": "Zapiekanka z kurczakiem i brokułem",
+    "note": "Rodzinny przepis na cztery porcje, z łagodnymi przyprawami i możliwością podania dodatków osobno.",
+    "time": 55,
+    "ingredients": [
+      "700 g ziemniaków lub warzyw z nazwy",
+      "250 g dodatkowych warzyw",
+      "1 cebula",
+      "150 g sera, fety lub twarogu",
+      "2 łyżki oliwy",
+      "150 ml passaty, jogurtu lub bulionu",
+      "zioła, sól, pieprz"
+    ],
+    "steps": [
+      "Warzywa pokrój równo, twardsze podgotuj 8–10 minut; cebulę posiekaj.",
+      "Podsmaż cebulę na oliwie, przygotuj sos i farsz wskazany w nazwie, dopraw ziołami.",
+      "Ułóż składniki w naczyniu, dodaj sos i ser/farsz, skrop oliwą.",
+      "Piecz w 190°C przez 30–40 minut, aż warzywa zmiękną, a wierzch się zarumieni."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 163,
+    "name": "Placki z dyni i jogurt",
+    "note": "Rodzinny przepis na cztery porcje, z łagodnymi przyprawami i możliwością podania dodatków osobno.",
+    "time": 55,
+    "ingredients": [
+      "700 g warzywa lub ziemniaków z nazwy",
+      "2 jajka lub 150 g ugotowanej soczewicy",
+      "80 g płatków owsianych lub bułki tartej",
+      "1 cebula",
+      "100 g fety lub twarogu opcjonalnie",
+      "2 łyżki oleju",
+      "200 g jogurtu na sos",
+      "koperek, sól, pieprz"
+    ],
+    "steps": [
+      "Warzywa zetrzyj lub ugotuj i rozgnieć; odciśnij nadmiar płynu.",
+      "Połącz z jajkami lub soczewicą, płatkami, cebulą i dodatkami z nazwy; dopraw i odstaw na 10 minut.",
+      "Uformuj kotleciki/placki, ułóż na papierze, skrop olejem i piecz w 200°C przez 20–30 minut, obracając w połowie.",
+      "Jogurt wymieszaj z koperkiem i podaj z kotlecikami oraz sałatą lub kaszą."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 164,
+    "name": "Placki twarogowo-ziemniaczane",
+    "note": "Rodzinny przepis na cztery porcje, z łagodnymi przyprawami i możliwością podania dodatków osobno.",
+    "time": 55,
+    "ingredients": [
+      "700 g warzywa lub ziemniaków z nazwy",
+      "2 jajka lub 150 g ugotowanej soczewicy",
+      "80 g płatków owsianych lub bułki tartej",
+      "1 cebula",
+      "100 g fety lub twarogu opcjonalnie",
+      "2 łyżki oleju",
+      "200 g jogurtu na sos",
+      "koperek, sól, pieprz"
+    ],
+    "steps": [
+      "Warzywa zetrzyj lub ugotuj i rozgnieć; odciśnij nadmiar płynu.",
+      "Połącz z jajkami lub soczewicą, płatkami, cebulą i dodatkami z nazwy; dopraw i odstaw na 10 minut.",
+      "Uformuj kotleciki/placki, ułóż na papierze, skrop olejem i piecz w 200°C przez 20–30 minut, obracając w połowie.",
+      "Jogurt wymieszaj z koperkiem i podaj z kotlecikami oraz sałatą lub kaszą."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 165,
+    "name": "Kotleciki z kaszy jaglanej",
+    "note": "Rodzinny przepis na cztery porcje, z łagodnymi przyprawami i możliwością podania dodatków osobno.",
+    "time": 55,
+    "ingredients": [
+      "250 g kaszy z nazwy",
+      "400 g kurczaka, pieczarek lub warzyw",
+      "1 cebula",
+      "2 marchewki",
+      "1 cukinia lub 250 g pieczarek",
+      "600 ml bulionu",
+      "1 łyżka oliwy",
+      "100 g fety lub twarogu opcjonalnie",
+      "natka, sól, pieprz"
+    ],
+    "steps": [
+      "Kaszę przepłucz, warzywa i główny składnik pokrój; cebulę posiekaj.",
+      "Na oliwie podsmaż cebulę, mięso lub warzywa przez 5–7 minut.",
+      "Wsyp kaszę, wlej bulion i gotuj pod przykryciem zgodnie z jej rodzajem, dolewając płyn w razie potrzeby.",
+      "Dopraw, dodaj zieleninę i opcjonalnie fetę; kuskus przygotuj przez zalanie wrzątkiem i odstaw na 5 minut."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 166,
+    "name": "Kotleciki z czerwonej soczewicy",
+    "note": "Rodzinny przepis na cztery porcje, z łagodnymi przyprawami i możliwością podania dodatków osobno.",
+    "time": 55,
+    "ingredients": [
+      "700 g warzywa lub ziemniaków z nazwy",
+      "2 jajka lub 150 g ugotowanej soczewicy",
+      "80 g płatków owsianych lub bułki tartej",
+      "1 cebula",
+      "100 g fety lub twarogu opcjonalnie",
+      "2 łyżki oleju",
+      "200 g jogurtu na sos",
+      "koperek, sól, pieprz"
+    ],
+    "steps": [
+      "Warzywa zetrzyj lub ugotuj i rozgnieć; odciśnij nadmiar płynu.",
+      "Połącz z jajkami lub soczewicą, płatkami, cebulą i dodatkami z nazwy; dopraw i odstaw na 10 minut.",
+      "Uformuj kotleciki/placki, ułóż na papierze, skrop olejem i piecz w 200°C przez 20–30 minut, obracając w połowie.",
+      "Jogurt wymieszaj z koperkiem i podaj z kotlecikami oraz sałatą lub kaszą."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 167,
+    "name": "Pieczone klopsiki z indyka",
+    "note": "Rodzinny przepis na cztery porcje, z łagodnymi przyprawami i możliwością podania dodatków osobno.",
+    "time": 55,
+    "ingredients": [
+      "600 g mielonego mięsa",
+      "1 jajko",
+      "50 g bułki tartej",
+      "1 mała cebula",
+      "2 marchewki",
+      "500 ml bulionu",
+      "200 g passaty lub pieczarek",
+      "250 g ryżu albo 700 g ziemniaków",
+      "majeranek, sól, pieprz"
+    ],
+    "steps": [
+      "Cebulę posiekaj, mięso wymieszaj z jajkiem, bułką i przyprawami; uformuj 16 pulpecików.",
+      "Zagotuj bulion z marchewką i składnikiem sosu, delikatnie włóż pulpety.",
+      "Gotuj pod przykryciem 15–20 minut, aż będą w pełni ugotowane; sos dopraw i ewentualnie lekko zagęść.",
+      "Ugotuj ryż lub ziemniaki i podawaj z pulpecikami oraz sosem."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 168,
+    "name": "Pulpeciki koperkowe z puree",
+    "note": "Rodzinny przepis na cztery porcje, z łagodnymi przyprawami i możliwością podania dodatków osobno.",
+    "time": 55,
+    "ingredients": [
+      "700 g kurczaka",
+      "700 g ziemniaków lub 250 g ryżu",
+      "2 marchewki",
+      "1 cebula",
+      "1 papryka lub cukinia",
+      "2 łyżki oliwy",
+      "150 ml bulionu",
+      "zioła, łagodna papryka, sól i pieprz"
+    ],
+    "steps": [
+      "Mięso i warzywa pokrój, kurczaka dopraw ziołami i papryką.",
+      "Obsmaż kurczaka na oliwie, dodaj cebulę i warzywa, krótko podsmaż.",
+      "Wlej bulion, przykryj i duś 20 minut lub piecz w 200°C około 30 minut, aż mięso będzie gotowe.",
+      "Ugotuj ziemniaki, ryż albo kaszę, dopraw sos i podawaj."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 169,
+    "name": "Kurczak pieczony z rozmarynem",
+    "note": "Rodzinny przepis na cztery porcje, z łagodnymi przyprawami i możliwością podania dodatków osobno.",
+    "time": 55,
+    "ingredients": [
+      "700 g ziemniaków lub warzyw z nazwy",
+      "250 g dodatkowych warzyw",
+      "1 cebula",
+      "150 g sera, fety lub twarogu",
+      "2 łyżki oliwy",
+      "150 ml passaty, jogurtu lub bulionu",
+      "zioła, sól, pieprz"
+    ],
+    "steps": [
+      "Warzywa pokrój równo, twardsze podgotuj 8–10 minut; cebulę posiekaj.",
+      "Podsmaż cebulę na oliwie, przygotuj sos i farsz wskazany w nazwie, dopraw ziołami.",
+      "Ułóż składniki w naczyniu, dodaj sos i ser/farsz, skrop oliwą.",
+      "Piecz w 190°C przez 30–40 minut, aż warzywa zmiękną, a wierzch się zarumieni."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 170,
+    "name": "Kurczak duszony z porami",
+    "note": "Rodzinny przepis na cztery porcje, z łagodnymi przyprawami i możliwością podania dodatków osobno.",
+    "time": 55,
+    "ingredients": [
+      "700 g kurczaka",
+      "700 g ziemniaków lub 250 g ryżu",
+      "2 marchewki",
+      "1 cebula",
+      "1 papryka lub cukinia",
+      "2 łyżki oliwy",
+      "150 ml bulionu",
+      "zioła, łagodna papryka, sól i pieprz"
+    ],
+    "steps": [
+      "Mięso i warzywa pokrój, kurczaka dopraw ziołami i papryką.",
+      "Obsmaż kurczaka na oliwie, dodaj cebulę i warzywa, krótko podsmaż.",
+      "Wlej bulion, przykryj i duś 20 minut lub piecz w 200°C około 30 minut, aż mięso będzie gotowe.",
+      "Ugotuj ziemniaki, ryż albo kaszę, dopraw sos i podawaj."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 171,
+    "name": "Indyk w sosie szpinakowym",
+    "note": "Rodzinny przepis na cztery porcje, z łagodnymi przyprawami i możliwością podania dodatków osobno.",
+    "time": 55,
+    "ingredients": [
+      "700 g kurczaka",
+      "700 g ziemniaków lub 250 g ryżu",
+      "2 marchewki",
+      "1 cebula",
+      "1 papryka lub cukinia",
+      "2 łyżki oliwy",
+      "150 ml bulionu",
+      "zioła, łagodna papryka, sól i pieprz"
+    ],
+    "steps": [
+      "Mięso i warzywa pokrój, kurczaka dopraw ziołami i papryką.",
+      "Obsmaż kurczaka na oliwie, dodaj cebulę i warzywa, krótko podsmaż.",
+      "Wlej bulion, przykryj i duś 20 minut lub piecz w 200°C około 30 minut, aż mięso będzie gotowe.",
+      "Ugotuj ziemniaki, ryż albo kaszę, dopraw sos i podawaj."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 172,
+    "name": "Kurczak z marchewką i kuskusem",
+    "note": "Rodzinny przepis na cztery porcje, z łagodnymi przyprawami i możliwością podania dodatków osobno.",
+    "time": 55,
+    "ingredients": [
+      "250 g kaszy z nazwy",
+      "400 g kurczaka, pieczarek lub warzyw",
+      "1 cebula",
+      "2 marchewki",
+      "1 cukinia lub 250 g pieczarek",
+      "600 ml bulionu",
+      "1 łyżka oliwy",
+      "100 g fety lub twarogu opcjonalnie",
+      "natka, sól, pieprz"
+    ],
+    "steps": [
+      "Kaszę przepłucz, warzywa i główny składnik pokrój; cebulę posiekaj.",
+      "Na oliwie podsmaż cebulę, mięso lub warzywa przez 5–7 minut.",
+      "Wsyp kaszę, wlej bulion i gotuj pod przykryciem zgodnie z jej rodzajem, dolewając płyn w razie potrzeby.",
+      "Dopraw, dodaj zieleninę i opcjonalnie fetę; kuskus przygotuj przez zalanie wrzątkiem i odstaw na 5 minut."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 173,
+    "name": "Schab w sosie musztardowym",
+    "note": "Rodzinny przepis na cztery porcje, z łagodnymi przyprawami i możliwością podania dodatków osobno.",
+    "time": 55,
+    "ingredients": [
+      "700 g schabu, karkówki lub polędwiczki",
+      "700 g ziemniaków lub 250 g kaszy",
+      "2 cebule",
+      "250 g pieczarek lub 2 jabłka",
+      "1 łyżka oleju",
+      "250 ml bulionu",
+      "majeranek, sól, pieprz"
+    ],
+    "steps": [
+      "Mięso pokrój na porcje, osusz i dopraw majerankiem, solą oraz pieprzem.",
+      "Obsmaż mięso na oleju z obu stron, dodaj cebulę i składnik z nazwy.",
+      "Wlej bulion, przykryj i duś 30–45 minut, aż mięso zmięknie; polędwiczkę duś krócej.",
+      "Ugotuj dodatek, dopraw sos i podawaj mięso z warzywami."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 174,
+    "name": "Żeberka duszone z kapustą",
+    "note": "Rodzinny przepis na cztery porcje, z łagodnymi przyprawami i możliwością podania dodatków osobno.",
+    "time": 55,
+    "ingredients": [
+      "700 g schabu, karkówki lub polędwiczki",
+      "700 g ziemniaków lub 250 g kaszy",
+      "2 cebule",
+      "250 g pieczarek lub 2 jabłka",
+      "1 łyżka oleju",
+      "250 ml bulionu",
+      "majeranek, sól, pieprz"
+    ],
+    "steps": [
+      "Mięso pokrój na porcje, osusz i dopraw majerankiem, solą oraz pieprzem.",
+      "Obsmaż mięso na oleju z obu stron, dodaj cebulę i składnik z nazwy.",
+      "Wlej bulion, przykryj i duś 30–45 minut, aż mięso zmięknie; polędwiczkę duś krócej.",
+      "Ugotuj dodatek, dopraw sos i podawaj mięso z warzywami."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 175,
+    "name": "Wołowe klopsiki z pomidorami",
+    "note": "Rodzinny przepis na cztery porcje, z łagodnymi przyprawami i możliwością podania dodatków osobno.",
+    "time": 55,
+    "ingredients": [
+      "600 g mielonego mięsa",
+      "1 jajko",
+      "50 g bułki tartej",
+      "1 mała cebula",
+      "2 marchewki",
+      "500 ml bulionu",
+      "200 g passaty lub pieczarek",
+      "250 g ryżu albo 700 g ziemniaków",
+      "majeranek, sól, pieprz"
+    ],
+    "steps": [
+      "Cebulę posiekaj, mięso wymieszaj z jajkiem, bułką i przyprawami; uformuj 16 pulpecików.",
+      "Zagotuj bulion z marchewką i składnikiem sosu, delikatnie włóż pulpety.",
+      "Gotuj pod przykryciem 15–20 minut, aż będą w pełni ugotowane; sos dopraw i ewentualnie lekko zagęść.",
+      "Ugotuj ryż lub ziemniaki i podawaj z pulpecikami oraz sosem."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 176,
+    "name": "Boeuf bourguignon domowy",
+    "note": "Rodzinny przepis na cztery porcje, z łagodnymi przyprawami i możliwością podania dodatków osobno.",
+    "time": 55,
+    "ingredients": [
+      "700 g kurczaka",
+      "700 g ziemniaków lub 250 g ryżu",
+      "2 marchewki",
+      "1 cebula",
+      "1 papryka lub cukinia",
+      "2 łyżki oliwy",
+      "150 ml bulionu",
+      "zioła, łagodna papryka, sól i pieprz"
+    ],
+    "steps": [
+      "Mięso i warzywa pokrój, kurczaka dopraw ziołami i papryką.",
+      "Obsmaż kurczaka na oliwie, dodaj cebulę i warzywa, krótko podsmaż.",
+      "Wlej bulion, przykryj i duś 20 minut lub piecz w 200°C około 30 minut, aż mięso będzie gotowe.",
+      "Ugotuj ziemniaki, ryż albo kaszę, dopraw sos i podawaj."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 177,
+    "name": "Dorsz z pomidorami i oliwkami",
+    "note": "Rodzinny przepis na cztery porcje, z łagodnymi przyprawami i możliwością podania dodatków osobno.",
+    "time": 55,
+    "ingredients": [
+      "600 g filetów rybnych",
+      "700 g ziemniaków lub 250 g ryżu",
+      "1 por lub cebula",
+      "1 cytryna",
+      "2 łyżki oliwy",
+      "200 g pomidorów albo jogurtu",
+      "koperek, sól, pieprz",
+      "300 g warzyw na surówkę"
+    ],
+    "steps": [
+      "Rybę rozmroź w lodówce, osusz i sprawdź ości; skrop cytryną, dopraw.",
+      "Ziemniaki podpiecz 20 minut w 200°C lub nastaw ryż. Por pokrój i lekko podsmaż.",
+      "Rybę ułóż w naczyniu z warzywami i sosem, piecz 12–20 minut w 190°C.",
+      "Sprawdź, czy ryba łatwo rozdziela się widelcem; podaj z dodatkiem i surówką."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 178,
+    "name": "Łosoś z warzywami w papilotach",
+    "note": "Rodzinny przepis na cztery porcje, z łagodnymi przyprawami i możliwością podania dodatków osobno.",
+    "time": 55,
+    "ingredients": [
+      "600 g filetów rybnych",
+      "700 g ziemniaków lub 250 g ryżu",
+      "1 por lub cebula",
+      "1 cytryna",
+      "2 łyżki oliwy",
+      "200 g pomidorów albo jogurtu",
+      "koperek, sól, pieprz",
+      "300 g warzyw na surówkę"
+    ],
+    "steps": [
+      "Rybę rozmroź w lodówce, osusz i sprawdź ości; skrop cytryną, dopraw.",
+      "Ziemniaki podpiecz 20 minut w 200°C lub nastaw ryż. Por pokrój i lekko podsmaż.",
+      "Rybę ułóż w naczyniu z warzywami i sosem, piecz 12–20 minut w 190°C.",
+      "Sprawdź, czy ryba łatwo rozdziela się widelcem; podaj z dodatkiem i surówką."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 179,
+    "name": "Mintaj z marchewką i porem",
+    "note": "Rodzinny przepis na cztery porcje, z łagodnymi przyprawami i możliwością podania dodatków osobno.",
+    "time": 55,
+    "ingredients": [
+      "600 g filetów rybnych",
+      "700 g ziemniaków lub 250 g ryżu",
+      "1 por lub cebula",
+      "1 cytryna",
+      "2 łyżki oliwy",
+      "200 g pomidorów albo jogurtu",
+      "koperek, sól, pieprz",
+      "300 g warzyw na surówkę"
+    ],
+    "steps": [
+      "Rybę rozmroź w lodówce, osusz i sprawdź ości; skrop cytryną, dopraw.",
+      "Ziemniaki podpiecz 20 minut w 200°C lub nastaw ryż. Por pokrój i lekko podsmaż.",
+      "Rybę ułóż w naczyniu z warzywami i sosem, piecz 12–20 minut w 190°C.",
+      "Sprawdź, czy ryba łatwo rozdziela się widelcem; podaj z dodatkiem i surówką."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 180,
+    "name": "Pstrąg z migdałową posypką",
+    "note": "Rodzinny przepis na cztery porcje, z łagodnymi przyprawami i możliwością podania dodatków osobno.",
+    "time": 55,
+    "ingredients": [
+      "600 g filetów rybnych",
+      "700 g ziemniaków lub 250 g ryżu",
+      "1 por lub cebula",
+      "1 cytryna",
+      "2 łyżki oliwy",
+      "200 g pomidorów albo jogurtu",
+      "koperek, sól, pieprz",
+      "300 g warzyw na surówkę"
+    ],
+    "steps": [
+      "Rybę rozmroź w lodówce, osusz i sprawdź ości; skrop cytryną, dopraw.",
+      "Ziemniaki podpiecz 20 minut w 200°C lub nastaw ryż. Por pokrój i lekko podsmaż.",
+      "Rybę ułóż w naczyniu z warzywami i sosem, piecz 12–20 minut w 190°C.",
+      "Sprawdź, czy ryba łatwo rozdziela się widelcem; podaj z dodatkiem i surówką."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 181,
+    "name": "Makaron z krewetkami i czosnkiem",
+    "note": "Rodzinny przepis na cztery porcje, z łagodnymi przyprawami i możliwością podania dodatków osobno.",
+    "time": 55,
+    "ingredients": [
+      "350 g makaronu",
+      "400 g głównego składnika z nazwy (kurczak, tuńczyk, pieczarki lub warzywa)",
+      "1 cebula i 2 ząbki czosnku",
+      "300 g warzyw",
+      "200 g passaty lub 150 ml śmietanki 12%",
+      "1 łyżka oliwy",
+      "30 g sera lub 2 łyżki pesto",
+      "zioła, sól, pieprz"
+    ],
+    "steps": [
+      "Makaron ugotuj al dente, zachowaj pół szklanki wody z gotowania.",
+      "Na oliwie zeszklij cebulę i czosnek, dodaj składnik główny z nazwy i podsmaż do gotowości.",
+      "Dodaj warzywa i passatę/śmietankę, duś 5–8 minut, dopraw ziołami.",
+      "Połącz sos z makaronem, w razie potrzeby dolej wodę z gotowania, posyp serem i podawaj."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 182,
+    "name": "Makaron z papryką i fetą",
+    "note": "Rodzinny przepis na cztery porcje, z łagodnymi przyprawami i możliwością podania dodatków osobno.",
+    "time": 55,
+    "ingredients": [
+      "350 g makaronu",
+      "400 g głównego składnika z nazwy (kurczak, tuńczyk, pieczarki lub warzywa)",
+      "1 cebula i 2 ząbki czosnku",
+      "300 g warzyw",
+      "200 g passaty lub 150 ml śmietanki 12%",
+      "1 łyżka oliwy",
+      "30 g sera lub 2 łyżki pesto",
+      "zioła, sól, pieprz"
+    ],
+    "steps": [
+      "Makaron ugotuj al dente, zachowaj pół szklanki wody z gotowania.",
+      "Na oliwie zeszklij cebulę i czosnek, dodaj składnik główny z nazwy i podsmaż do gotowości.",
+      "Dodaj warzywa i passatę/śmietankę, duś 5–8 minut, dopraw ziołami.",
+      "Połącz sos z makaronem, w razie potrzeby dolej wodę z gotowania, posyp serem i podawaj."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 183,
+    "name": "Orzo z kurczakiem i szpinakiem",
+    "note": "Rodzinny przepis na cztery porcje, z łagodnymi przyprawami i możliwością podania dodatków osobno.",
+    "time": 55,
+    "ingredients": [
+      "350 g makaronu",
+      "400 g głównego składnika z nazwy (kurczak, tuńczyk, pieczarki lub warzywa)",
+      "1 cebula i 2 ząbki czosnku",
+      "300 g warzyw",
+      "200 g passaty lub 150 ml śmietanki 12%",
+      "1 łyżka oliwy",
+      "30 g sera lub 2 łyżki pesto",
+      "zioła, sól, pieprz"
+    ],
+    "steps": [
+      "Makaron ugotuj al dente, zachowaj pół szklanki wody z gotowania.",
+      "Na oliwie zeszklij cebulę i czosnek, dodaj składnik główny z nazwy i podsmaż do gotowości.",
+      "Dodaj warzywa i passatę/śmietankę, duś 5–8 minut, dopraw ziołami.",
+      "Połącz sos z makaronem, w razie potrzeby dolej wodę z gotowania, posyp serem i podawaj."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 184,
+    "name": "Risotto z zielonym groszkiem",
+    "note": "Rodzinny przepis na cztery porcje, z łagodnymi przyprawami i możliwością podania dodatków osobno.",
+    "time": 55,
+    "ingredients": [
+      "250 g kaszy z nazwy",
+      "400 g kurczaka, pieczarek lub warzyw",
+      "1 cebula",
+      "2 marchewki",
+      "1 cukinia lub 250 g pieczarek",
+      "600 ml bulionu",
+      "1 łyżka oliwy",
+      "100 g fety lub twarogu opcjonalnie",
+      "natka, sól, pieprz"
+    ],
+    "steps": [
+      "Kaszę przepłucz, warzywa i główny składnik pokrój; cebulę posiekaj.",
+      "Na oliwie podsmaż cebulę, mięso lub warzywa przez 5–7 minut.",
+      "Wsyp kaszę, wlej bulion i gotuj pod przykryciem zgodnie z jej rodzajem, dolewając płyn w razie potrzeby.",
+      "Dopraw, dodaj zieleninę i opcjonalnie fetę; kuskus przygotuj przez zalanie wrzątkiem i odstaw na 5 minut."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 185,
+    "name": "Ryż smażony z kurczakiem",
+    "note": "Rodzinny przepis na cztery porcje, z łagodnymi przyprawami i możliwością podania dodatków osobno.",
+    "time": 55,
+    "ingredients": [
+      "250 g kaszy z nazwy",
+      "400 g kurczaka, pieczarek lub warzyw",
+      "1 cebula",
+      "2 marchewki",
+      "1 cukinia lub 250 g pieczarek",
+      "600 ml bulionu",
+      "1 łyżka oliwy",
+      "100 g fety lub twarogu opcjonalnie",
+      "natka, sól, pieprz"
+    ],
+    "steps": [
+      "Kaszę przepłucz, warzywa i główny składnik pokrój; cebulę posiekaj.",
+      "Na oliwie podsmaż cebulę, mięso lub warzywa przez 5–7 minut.",
+      "Wsyp kaszę, wlej bulion i gotuj pod przykryciem zgodnie z jej rodzajem, dolewając płyn w razie potrzeby.",
+      "Dopraw, dodaj zieleninę i opcjonalnie fetę; kuskus przygotuj przez zalanie wrzątkiem i odstaw na 5 minut."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 186,
+    "name": "Pilaw z indykiem i marchewką",
+    "note": "Rodzinny przepis na cztery porcje, z łagodnymi przyprawami i możliwością podania dodatków osobno.",
+    "time": 55,
+    "ingredients": [
+      "250 g kaszy z nazwy",
+      "400 g kurczaka, pieczarek lub warzyw",
+      "1 cebula",
+      "2 marchewki",
+      "1 cukinia lub 250 g pieczarek",
+      "600 ml bulionu",
+      "1 łyżka oliwy",
+      "100 g fety lub twarogu opcjonalnie",
+      "natka, sól, pieprz"
+    ],
+    "steps": [
+      "Kaszę przepłucz, warzywa i główny składnik pokrój; cebulę posiekaj.",
+      "Na oliwie podsmaż cebulę, mięso lub warzywa przez 5–7 minut.",
+      "Wsyp kaszę, wlej bulion i gotuj pod przykryciem zgodnie z jej rodzajem, dolewając płyn w razie potrzeby.",
+      "Dopraw, dodaj zieleninę i opcjonalnie fetę; kuskus przygotuj przez zalanie wrzątkiem i odstaw na 5 minut."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 187,
+    "name": "Kasza jaglana z jabłkiem i twarogiem",
+    "note": "Rodzinny przepis na cztery porcje, z łagodnymi przyprawami i możliwością podania dodatków osobno.",
+    "time": 55,
+    "ingredients": [
+      "250 g kaszy z nazwy",
+      "400 g kurczaka, pieczarek lub warzyw",
+      "1 cebula",
+      "2 marchewki",
+      "1 cukinia lub 250 g pieczarek",
+      "600 ml bulionu",
+      "1 łyżka oliwy",
+      "100 g fety lub twarogu opcjonalnie",
+      "natka, sól, pieprz"
+    ],
+    "steps": [
+      "Kaszę przepłucz, warzywa i główny składnik pokrój; cebulę posiekaj.",
+      "Na oliwie podsmaż cebulę, mięso lub warzywa przez 5–7 minut.",
+      "Wsyp kaszę, wlej bulion i gotuj pod przykryciem zgodnie z jej rodzajem, dolewając płyn w razie potrzeby.",
+      "Dopraw, dodaj zieleninę i opcjonalnie fetę; kuskus przygotuj przez zalanie wrzątkiem i odstaw na 5 minut."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 188,
+    "name": "Kasza jęczmienna z warzywami",
+    "note": "Rodzinny przepis na cztery porcje, z łagodnymi przyprawami i możliwością podania dodatków osobno.",
+    "time": 55,
+    "ingredients": [
+      "250 g kaszy z nazwy",
+      "400 g kurczaka, pieczarek lub warzyw",
+      "1 cebula",
+      "2 marchewki",
+      "1 cukinia lub 250 g pieczarek",
+      "600 ml bulionu",
+      "1 łyżka oliwy",
+      "100 g fety lub twarogu opcjonalnie",
+      "natka, sól, pieprz"
+    ],
+    "steps": [
+      "Kaszę przepłucz, warzywa i główny składnik pokrój; cebulę posiekaj.",
+      "Na oliwie podsmaż cebulę, mięso lub warzywa przez 5–7 minut.",
+      "Wsyp kaszę, wlej bulion i gotuj pod przykryciem zgodnie z jej rodzajem, dolewając płyn w razie potrzeby.",
+      "Dopraw, dodaj zieleninę i opcjonalnie fetę; kuskus przygotuj przez zalanie wrzątkiem i odstaw na 5 minut."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 189,
+    "name": "Burrito z fasolą i ryżem",
+    "note": "Rodzinny przepis na cztery porcje, z łagodnymi przyprawami i możliwością podania dodatków osobno.",
+    "time": 55,
+    "ingredients": [
+      "250 g kaszy z nazwy",
+      "400 g kurczaka, pieczarek lub warzyw",
+      "1 cebula",
+      "2 marchewki",
+      "1 cukinia lub 250 g pieczarek",
+      "600 ml bulionu",
+      "1 łyżka oliwy",
+      "100 g fety lub twarogu opcjonalnie",
+      "natka, sól, pieprz"
+    ],
+    "steps": [
+      "Kaszę przepłucz, warzywa i główny składnik pokrój; cebulę posiekaj.",
+      "Na oliwie podsmaż cebulę, mięso lub warzywa przez 5–7 minut.",
+      "Wsyp kaszę, wlej bulion i gotuj pod przykryciem zgodnie z jej rodzajem, dolewając płyn w razie potrzeby.",
+      "Dopraw, dodaj zieleninę i opcjonalnie fetę; kuskus przygotuj przez zalanie wrzątkiem i odstaw na 5 minut."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 190,
+    "name": "Wrap z kurczakiem i jogurtem",
+    "note": "Rodzinny przepis na cztery porcje, z łagodnymi przyprawami i możliwością podania dodatków osobno.",
+    "time": 55,
+    "ingredients": [
+      "700 g kurczaka",
+      "700 g ziemniaków lub 250 g ryżu",
+      "2 marchewki",
+      "1 cebula",
+      "1 papryka lub cukinia",
+      "2 łyżki oliwy",
+      "150 ml bulionu",
+      "zioła, łagodna papryka, sól i pieprz"
+    ],
+    "steps": [
+      "Mięso i warzywa pokrój, kurczaka dopraw ziołami i papryką.",
+      "Obsmaż kurczaka na oliwie, dodaj cebulę i warzywa, krótko podsmaż.",
+      "Wlej bulion, przykryj i duś 20 minut lub piecz w 200°C około 30 minut, aż mięso będzie gotowe.",
+      "Ugotuj ziemniaki, ryż albo kaszę, dopraw sos i podawaj."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 191,
+    "name": "Pizza cienka z warzywami",
+    "note": "Rodzinny przepis na cztery porcje, z łagodnymi przyprawami i możliwością podania dodatków osobno.",
+    "time": 55,
+    "ingredients": [
+      "700 g ziemniaków lub warzyw z nazwy",
+      "250 g dodatkowych warzyw",
+      "1 cebula",
+      "150 g sera, fety lub twarogu",
+      "2 łyżki oliwy",
+      "150 ml passaty, jogurtu lub bulionu",
+      "zioła, sól, pieprz"
+    ],
+    "steps": [
+      "Warzywa pokrój równo, twardsze podgotuj 8–10 minut; cebulę posiekaj.",
+      "Podsmaż cebulę na oliwie, przygotuj sos i farsz wskazany w nazwie, dopraw ziołami.",
+      "Ułóż składniki w naczyniu, dodaj sos i ser/farsz, skrop oliwą.",
+      "Piecz w 190°C przez 30–40 minut, aż warzywa zmiękną, a wierzch się zarumieni."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 192,
+    "name": "Pizza z kurczakiem i pieczarkami",
+    "note": "Rodzinny przepis na cztery porcje, z łagodnymi przyprawami i możliwością podania dodatków osobno.",
+    "time": 55,
+    "ingredients": [
+      "700 g ziemniaków lub warzyw z nazwy",
+      "250 g dodatkowych warzyw",
+      "1 cebula",
+      "150 g sera, fety lub twarogu",
+      "2 łyżki oliwy",
+      "150 ml passaty, jogurtu lub bulionu",
+      "zioła, sól, pieprz"
+    ],
+    "steps": [
+      "Warzywa pokrój równo, twardsze podgotuj 8–10 minut; cebulę posiekaj.",
+      "Podsmaż cebulę na oliwie, przygotuj sos i farsz wskazany w nazwie, dopraw ziołami.",
+      "Ułóż składniki w naczyniu, dodaj sos i ser/farsz, skrop oliwą.",
+      "Piecz w 190°C przez 30–40 minut, aż warzywa zmiękną, a wierzch się zarumieni."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 193,
+    "name": "Tarta z pomidorami i cukinią",
+    "note": "Rodzinny przepis na cztery porcje, z łagodnymi przyprawami i możliwością podania dodatków osobno.",
+    "time": 55,
+    "ingredients": [
+      "700 g ziemniaków lub warzyw z nazwy",
+      "250 g dodatkowych warzyw",
+      "1 cebula",
+      "150 g sera, fety lub twarogu",
+      "2 łyżki oliwy",
+      "150 ml passaty, jogurtu lub bulionu",
+      "zioła, sól, pieprz"
+    ],
+    "steps": [
+      "Warzywa pokrój równo, twardsze podgotuj 8–10 minut; cebulę posiekaj.",
+      "Podsmaż cebulę na oliwie, przygotuj sos i farsz wskazany w nazwie, dopraw ziołami.",
+      "Ułóż składniki w naczyniu, dodaj sos i ser/farsz, skrop oliwą.",
+      "Piecz w 190°C przez 30–40 minut, aż warzywa zmiękną, a wierzch się zarumieni."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 194,
+    "name": "Frittata z ziemniakami i szpinakiem",
+    "note": "Rodzinny przepis na cztery porcje, z łagodnymi przyprawami i możliwością podania dodatków osobno.",
+    "time": 55,
+    "ingredients": [
+      "6 jajek",
+      "400 g ziemniaków lub 250 g pieczywa",
+      "300 g warzyw z nazwy",
+      "1 cebula",
+      "50 g sera opcjonalnie",
+      "1 łyżka oliwy",
+      "szczypiorek, sól, pieprz",
+      "200 g sałaty lub pomidorów"
+    ],
+    "steps": [
+      "Warzywa pokrój; ziemniaki ugotuj lub podsmaż do miękkości, cebulę zeszklij na oliwie.",
+      "Dodaj warzywa i krótko podsmaż. Jajka roztrzep z przyprawami.",
+      "Wlej jajka, przykryj i smaż na małym ogniu 6–8 minut lub piecz w 180°C przez 12–18 minut.",
+      "Posyp serem i szczypiorkiem, podawaj z ziemniakami/pieczywem oraz sałatą."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 195,
+    "name": "Jajecznica z warzywami",
+    "note": "Rodzinny przepis na cztery porcje, z łagodnymi przyprawami i możliwością podania dodatków osobno.",
+    "time": 55,
+    "ingredients": [
+      "6 jajek",
+      "400 g ziemniaków lub 250 g pieczywa",
+      "300 g warzyw z nazwy",
+      "1 cebula",
+      "50 g sera opcjonalnie",
+      "1 łyżka oliwy",
+      "szczypiorek, sól, pieprz",
+      "200 g sałaty lub pomidorów"
+    ],
+    "steps": [
+      "Warzywa pokrój; ziemniaki ugotuj lub podsmaż do miękkości, cebulę zeszklij na oliwie.",
+      "Dodaj warzywa i krótko podsmaż. Jajka roztrzep z przyprawami.",
+      "Wlej jajka, przykryj i smaż na małym ogniu 6–8 minut lub piecz w 180°C przez 12–18 minut.",
+      "Posyp serem i szczypiorkiem, podawaj z ziemniakami/pieczywem oraz sałatą."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 196,
+    "name": "Sałatka grecka z kurczakiem",
+    "note": "Rodzinny przepis na cztery porcje, z łagodnymi przyprawami i możliwością podania dodatków osobno.",
+    "time": 55,
+    "ingredients": [
+      "700 g kurczaka",
+      "700 g ziemniaków lub 250 g ryżu",
+      "2 marchewki",
+      "1 cebula",
+      "1 papryka lub cukinia",
+      "2 łyżki oliwy",
+      "150 ml bulionu",
+      "zioła, łagodna papryka, sól i pieprz"
+    ],
+    "steps": [
+      "Mięso i warzywa pokrój, kurczaka dopraw ziołami i papryką.",
+      "Obsmaż kurczaka na oliwie, dodaj cebulę i warzywa, krótko podsmaż.",
+      "Wlej bulion, przykryj i duś 20 minut lub piecz w 200°C około 30 minut, aż mięso będzie gotowe.",
+      "Ugotuj ziemniaki, ryż albo kaszę, dopraw sos i podawaj."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 197,
+    "name": "Sałatka z tuńczykiem i jajkiem",
+    "note": "Rodzinny przepis na cztery porcje, z łagodnymi przyprawami i możliwością podania dodatków osobno.",
+    "time": 55,
+    "ingredients": [
+      "6 jajek",
+      "400 g ziemniaków lub 250 g pieczywa",
+      "300 g warzyw z nazwy",
+      "1 cebula",
+      "50 g sera opcjonalnie",
+      "1 łyżka oliwy",
+      "szczypiorek, sól, pieprz",
+      "200 g sałaty lub pomidorów"
+    ],
+    "steps": [
+      "Warzywa pokrój; ziemniaki ugotuj lub podsmaż do miękkości, cebulę zeszklij na oliwie.",
+      "Dodaj warzywa i krótko podsmaż. Jajka roztrzep z przyprawami.",
+      "Wlej jajka, przykryj i smaż na małym ogniu 6–8 minut lub piecz w 180°C przez 12–18 minut.",
+      "Posyp serem i szczypiorkiem, podawaj z ziemniakami/pieczywem oraz sałatą."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 198,
+    "name": "Sałatka z soczewicą i marchewką",
+    "note": "Rodzinny przepis na cztery porcje, z łagodnymi przyprawami i możliwością podania dodatków osobno.",
+    "time": 55,
+    "ingredients": [
+      "700 g kurczaka",
+      "700 g ziemniaków lub 250 g ryżu",
+      "2 marchewki",
+      "1 cebula",
+      "1 papryka lub cukinia",
+      "2 łyżki oliwy",
+      "150 ml bulionu",
+      "zioła, łagodna papryka, sól i pieprz"
+    ],
+    "steps": [
+      "Mięso i warzywa pokrój, kurczaka dopraw ziołami i papryką.",
+      "Obsmaż kurczaka na oliwie, dodaj cebulę i warzywa, krótko podsmaż.",
+      "Wlej bulion, przykryj i duś 20 minut lub piecz w 200°C około 30 minut, aż mięso będzie gotowe.",
+      "Ugotuj ziemniaki, ryż albo kaszę, dopraw sos i podawaj."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 199,
+    "name": "Sałatka makaronowa z mozzarellą",
+    "note": "Rodzinny przepis na cztery porcje, z łagodnymi przyprawami i możliwością podania dodatków osobno.",
+    "time": 55,
+    "ingredients": [
+      "350 g makaronu",
+      "400 g głównego składnika z nazwy (kurczak, tuńczyk, pieczarki lub warzywa)",
+      "1 cebula i 2 ząbki czosnku",
+      "300 g warzyw",
+      "200 g passaty lub 150 ml śmietanki 12%",
+      "1 łyżka oliwy",
+      "30 g sera lub 2 łyżki pesto",
+      "zioła, sól, pieprz"
+    ],
+    "steps": [
+      "Makaron ugotuj al dente, zachowaj pół szklanki wody z gotowania.",
+      "Na oliwie zeszklij cebulę i czosnek, dodaj składnik główny z nazwy i podsmaż do gotowości.",
+      "Dodaj warzywa i passatę/śmietankę, duś 5–8 minut, dopraw ziołami.",
+      "Połącz sos z makaronem, w razie potrzeby dolej wodę z gotowania, posyp serem i podawaj."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 200,
+    "name": "Bataty pieczone z twarożkiem",
+    "note": "Rodzinny przepis na cztery porcje, z łagodnymi przyprawami i możliwością podania dodatków osobno.",
+    "time": 55,
+    "ingredients": [
+      "700 g ziemniaków lub warzyw z nazwy",
+      "250 g dodatkowych warzyw",
+      "1 cebula",
+      "150 g sera, fety lub twarogu",
+      "2 łyżki oliwy",
+      "150 ml passaty, jogurtu lub bulionu",
+      "zioła, sól, pieprz"
+    ],
+    "steps": [
+      "Warzywa pokrój równo, twardsze podgotuj 8–10 minut; cebulę posiekaj.",
+      "Podsmaż cebulę na oliwie, przygotuj sos i farsz wskazany w nazwie, dopraw ziołami.",
+      "Ułóż składniki w naczyniu, dodaj sos i ser/farsz, skrop oliwą.",
+      "Piecz w 190°C przez 30–40 minut, aż warzywa zmiękną, a wierzch się zarumieni."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
   }
 ]
