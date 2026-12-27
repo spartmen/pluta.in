@@ -6,7 +6,7 @@ $historyFile = __DIR__ . '/data/menu-history.json';
 $recipes = json_decode((string)file_get_contents($dataFile), true) ?: [];
 if (!is_dir(__DIR__.'/data')) mkdir(__DIR__.'/data',0755,true);
 $history = file_exists($historyFile) ? (json_decode((string)file_get_contents($historyFile),true) ?: []) : [];
-$weekKey = date('o-\\WW');
+$now = new DateTimeImmutable('now');\n$weekStart = $now->modify('monday this week')->setTime(15,0);\nif ($now < $weekStart) $weekStart = $weekStart->modify('-7 days');\n$weekKey = $weekStart->format('o-\\WW');
 $menu = $history[$weekKey] ?? null;
 if (!$menu) {
   $lastIds = [];
