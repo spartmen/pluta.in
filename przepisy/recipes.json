@@ -1,0 +1,1265 @@
+[
+  {
+    "id": 1,
+    "name": "Rosół z makaronem",
+    "note": "Klasyczny rodzinny rosół, gotowany spokojnie na warzywach i drobiu.",
+    "time": 120,
+    "ingredients": [
+      "1 kg kurczaka lub porcji rosołowej",
+      "3 marchewki",
+      "1 pietruszka",
+      "kawałek selera (150 g)",
+      "1 por",
+      "1 cebula",
+      "2,5 l wody",
+      "200 g makaronu",
+      "natka pietruszki, sól, pieprz, 2 liście laurowe"
+    ],
+    "steps": [
+      "Mięso zalej zimną wodą, powoli doprowadź do lekkiego wrzenia i zbierz szumowiny.",
+      "Dodaj obrane warzywa, przyprawy i gotuj na małym ogniu około 90 minut.",
+      "Przecedź bulion, dopraw, podaj z ugotowanym osobno makaronem i natką."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 2,
+    "name": "Kotleciki mielone z ziemniakami i mizerią",
+    "note": "Domowy klasyk; do lżejszej wersji kotlety upiecz w piekarniku.",
+    "time": 45,
+    "ingredients": [
+      "600 g mielonego mięsa",
+      "1 jajko",
+      "1 mała cebula",
+      "1 bułka (ok. 50 g)",
+      "700 g ziemniaków",
+      "2 ogórki",
+      "150 g jogurtu naturalnego",
+      "1 łyżka oleju",
+      "koperek, sól, pieprz"
+    ],
+    "steps": [
+      "Bułkę namocz i odciśnij. Cebulę drobno posiekaj.",
+      "Wymieszaj mięso, jajko, bułkę i cebulę, dopraw. Uformuj 8 kotletów.",
+      "Piecz na blasze z odrobiną oleju w 200°C około 25–30 minut, obracając w połowie.",
+      "Ziemniaki ugotuj. Ogórki pokrój, połącz z jogurtem i koperkiem."
+    ],
+    "photo": "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 3,
+    "name": "Kurczak pieczony z warzywami",
+    "note": "Prosty obiad z jednej blachy, bez ciężkiego sosu.",
+    "time": 55,
+    "ingredients": [
+      "700 g filetów z kurczaka",
+      "800 g ziemniaków",
+      "2 marchewki",
+      "1 papryka",
+      "1 cebula",
+      "2 łyżki oliwy",
+      "1 łyżeczka papryki słodkiej",
+      "majeranek, sól, pieprz"
+    ],
+    "steps": [
+      "Nagrzej piekarnik do 200°C. Ziemniaki i warzywa pokrój na kawałki.",
+      "Kurczaka pokrój, wymieszaj z oliwą i przyprawami.",
+      "Rozłóż wszystko na blasze i piecz 35–45 minut, aż mięso będzie gotowe, a warzywa miękkie."
+    ],
+    "photo": "https://images.unsplash.com/photo-159810344209 завер?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 4,
+    "name": "Łagodny gulasz wieprzowy z kaszą",
+    "note": "Rozgrzewający gulasz z warzywami i kaszą gryczaną.",
+    "time": 75,
+    "ingredients": [
+      "600 g łopatki wieprzowej",
+      "2 cebule",
+      "2 marchewki",
+      "1 łyżka oleju",
+      "1 łyżka mąki",
+      "500 ml bulionu",
+      "250 g kaszy gryczanej",
+      "papryka słodka, majeranek, sól, pieprz"
+    ],
+    "steps": [
+      "Mięso pokrój w kostkę, cebulę posiekaj, marchew pokrój w plasterki.",
+      "Obsmaż mięso na oleju, dodaj cebulę i marchew.",
+      "Oprósz mąką i papryką, wymieszaj, wlej bulion. Duś pod przykryciem około 60 minut.",
+      "Kaszę ugotuj według instrukcji. Gulasz dopraw i podaj z kaszą."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 5,
+    "name": "Naleśniki z twarogiem i owocami",
+    "note": "Słodki obiad w domowej wersji; twaróg i owoce zamiast ciężkiego nadzienia.",
+    "time": 35,
+    "ingredients": [
+      "250 g mąki",
+      "2 jajka",
+      "500 ml mleka",
+      "1 łyżka oleju",
+      "400 g twarogu",
+      "150 g jogurtu naturalnego",
+      "2 łyżki cukru lub miodu",
+      "300 g owoców sezonowych"
+    ],
+    "steps": [
+      "Z mąki, jajek, mleka i oleju przygotuj gładkie ciasto. Odstaw na 10 minut.",
+      "Usmaż cienkie naleśniki na lekko natłuszczonej patelni.",
+      "Twaróg wymieszaj z jogurtem i niewielką ilością cukru lub miodu.",
+      "Nadziewaj naleśniki, złóż i podawaj z owocami."
+    ],
+    "photo": "https://images.unsplash.com/photo-1517741991040-913a5a9c5e1b?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 6,
+    "name": "Pulpety w sosie koperkowym z ryżem",
+    "note": "Delikatne pulpeciki w lekkim sosie jogurtowo-koperkowym.",
+    "time": 45,
+    "ingredients": [
+      "600 g mielonego mięsa drobiowego",
+      "1 jajko",
+      "3 łyżki bułki tartej",
+      "1 marchewka",
+      "700 ml bulionu",
+      "150 g jogurtu naturalnego",
+      "2 łyżeczki mąki",
+      "pęczek koperku",
+      "250 g ryżu",
+      "sól, pieprz"
+    ],
+    "steps": [
+      "Mięso wymieszaj z jajkiem, bułką tartą i przyprawami. Uformuj małe pulpety.",
+      "Bulion zagotuj z pokrojoną marchewką, włóż pulpety i gotuj 15–18 minut.",
+      "Jogurt zahartuj kilkoma łyżkami gorącego wywaru, wymieszaj z mąką i dodaj do sosu.",
+      "Gotuj kilka minut do zgęstnienia, dodaj koperek. Ryż ugotuj osobno."
+    ],
+    "photo": "https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 7,
+    "name": "Dorsz pieczony z ziemniakami i surówką",
+    "note": "Lekki rybny obiad z piekarnika i chrupiącą surówką.",
+    "time": 40,
+    "ingredients": [
+      "600 g filetów z dorsza",
+      "700 g ziemniaków",
+      "1 cytryna",
+      "1 łyżka oliwy",
+      "300 g białej kapusty",
+      "1 marchewka",
+      "1 łyżka jogurtu",
+      "koperek, sól, pieprz"
+    ],
+    "steps": [
+      "Ziemniaki pokrój w łódeczki, wymieszaj z oliwą i piecz 20 minut w 200°C.",
+      "Rybę skrop cytryną, dopraw i ułóż na blasze obok ziemniaków.",
+      "Piecz kolejne 12–15 minut, aż ryba będzie łatwo się rozdzielać widelcem.",
+      "Kapustę poszatkuj, marchew zetrzyj i wymieszaj z jogurtem oraz koperkiem."
+    ],
+    "photo": "https://images.unsplash.com/photo-151970  "
+  },
+  {
+    "id": 8,
+    "name": "Pierogi ruskie z cebulką",
+    "note": "Domowy obiad dla całej rodziny; można dopasować przyprawy do dzieci.",
+    "time": 40,
+    "ingredients": [
+      "600 g głównego składnika (mięso, ryba lub warzywa)",
+      "700 g ziemniaków, ryżu lub makaronu",
+      "2 marchewki lub inne warzywa sezonowe",
+      "1 cebula",
+      "2 łyżki oleju",
+      "200 ml bulionu lub sosu",
+      "sól, pieprz i łagodne przyprawy"
+    ],
+    "steps": [
+      "Przygotuj i pokrój składniki, warzywa umyj i obierz.",
+      "Podsmaż cebulę na oleju, dodaj główny składnik i warzywa.",
+      "Dodaj bulion lub sos i duś/piecz do miękkości; dopraw łagodnie.",
+      "Przygotuj dodatek skrobiowy i podaj świeżo po przygotowaniu."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 9,
+    "name": "Zupa pomidorowa z ryżem",
+    "note": "Domowy obiad dla całej rodziny; można dopasować przyprawy do dzieci.",
+    "time": 50,
+    "ingredients": [
+      "600 g głównego składnika (mięso, ryba lub warzywa)",
+      "700 g ziemniaków, ryżu lub makaronu",
+      "2 marchewki lub inne warzywa sezonowe",
+      "1 cebula",
+      "2 łyżki oleju",
+      "200 ml bulionu lub sosu",
+      "sól, pieprz i łagodne przyprawy"
+    ],
+    "steps": [
+      "Przygotuj i pokrój składniki, warzywa umyj i obierz.",
+      "Podsmaż cebulę na oleju, dodaj główny składnik i warzywa.",
+      "Dodaj bulion lub sos i duś/piecz do miękkości; dopraw łagodnie.",
+      "Przygotuj dodatek skrobiowy i podaj świeżo po przygotowaniu."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 10,
+    "name": "Schab pieczony z jabłkami",
+    "note": "Domowy obiad dla całej rodziny; można dopasować przyprawy do dzieci.",
+    "time": 60,
+    "ingredients": [
+      "600 g głównego składnika (mięso, ryba lub warzywa)",
+      "700 g ziemniaków, ryżu lub makaronu",
+      "2 marchewki lub inne warzywa sezonowe",
+      "1 cebula",
+      "2 łyżki oleju",
+      "200 ml bulionu lub sosu",
+      "sól, pieprz i łagodne przyprawy"
+    ],
+    "steps": [
+      "Przygotuj i pokrój składniki, warzywa umyj i obierz.",
+      "Podsmaż cebulę na oleju, dodaj główny składnik i warzywa.",
+      "Dodaj bulion lub sos i duś/piecz do miękkości; dopraw łagodnie.",
+      "Przygotuj dodatek skrobiowy i podaj świeżo po przygotowaniu."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 11,
+    "name": "Placki ziemniaczane z jogurtem",
+    "note": "Domowy obiad dla całej rodziny; można dopasować przyprawy do dzieci.",
+    "time": 70,
+    "ingredients": [
+      "600 g głównego składnika (mięso, ryba lub warzywa)",
+      "700 g ziemniaków, ryżu lub makaronu",
+      "2 marchewki lub inne warzywa sezonowe",
+      "1 cebula",
+      "2 łyżki oleju",
+      "200 ml bulionu lub sosu",
+      "sól, pieprz i łagodne przyprawy"
+    ],
+    "steps": [
+      "Przygotuj i pokrój składniki, warzywa umyj i obierz.",
+      "Podsmaż cebulę na oleju, dodaj główny składnik i warzywa.",
+      "Dodaj bulion lub sos i duś/piecz do miękkości; dopraw łagodnie.",
+      "Przygotuj dodatek skrobiowy i podaj świeżo po przygotowaniu."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 12,
+    "name": "Gołąbki w sosie pomidorowym",
+    "note": "Domowy obiad dla całej rodziny; można dopasować przyprawy do dzieci.",
+    "time": 40,
+    "ingredients": [
+      "600 g głównego składnika (mięso, ryba lub warzywa)",
+      "700 g ziemniaków, ryżu lub makaronu",
+      "2 marchewki lub inne warzywa sezonowe",
+      "1 cebula",
+      "2 łyżki oleju",
+      "200 ml bulionu lub sosu",
+      "sól, pieprz i łagodne przyprawy"
+    ],
+    "steps": [
+      "Przygotuj i pokrój składniki, warzywa umyj i obierz.",
+      "Podsmaż cebulę na oleju, dodaj główny składnik i warzywa.",
+      "Dodaj bulion lub sos i duś/piecz do miękkości; dopraw łagodnie.",
+      "Przygotuj dodatek skrobiowy i podaj świeżo po przygotowaniu."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 13,
+    "name": "Kluski śląskie z sosem pieczarkowym",
+    "note": "Domowy obiad dla całej rodziny; można dopasować przyprawy do dzieci.",
+    "time": 50,
+    "ingredients": [
+      "600 g głównego składnika (mięso, ryba lub warzywa)",
+      "700 g ziemniaków, ryżu lub makaronu",
+      "2 marchewki lub inne warzywa sezonowe",
+      "1 cebula",
+      "2 łyżki oleju",
+      "200 ml bulionu lub sosu",
+      "sól, pieprz i łagodne przyprawy"
+    ],
+    "steps": [
+      "Przygotuj i pokrój składniki, warzywa umyj i obierz.",
+      "Podsmaż cebulę na oleju, dodaj główny składnik i warzywa.",
+      "Dodaj bulion lub sos i duś/piecz do miękkości; dopraw łagodnie.",
+      "Przygotuj dodatek skrobiowy i podaj świeżo po przygotowaniu."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 14,
+    "name": "Leczo z kiełbasą i pieczywem",
+    "note": "Domowy obiad dla całej rodziny; można dopasować przyprawy do dzieci.",
+    "time": 60,
+    "ingredients": [
+      "600 g głównego składnika (mięso, ryba lub warzywa)",
+      "700 g ziemniaków, ryżu lub makaronu",
+      "2 marchewki lub inne warzywa sezonowe",
+      "1 cebula",
+      "2 łyżki oleju",
+      "200 ml bulionu lub sosu",
+      "sól, pieprz i łagodne przyprawy"
+    ],
+    "steps": [
+      "Przygotuj i pokrój składniki, warzywa umyj i obierz.",
+      "Podsmaż cebulę na oleju, dodaj główny składnik i warzywa.",
+      "Dodaj bulion lub sos i duś/piecz do miękkości; dopraw łagodnie.",
+      "Przygotuj dodatek skrobiowy i podaj świeżo po przygotowaniu."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 15,
+    "name": "Pstrąg pieczony z koperkiem",
+    "note": "Domowy obiad dla całej rodziny; można dopasować przyprawy do dzieci.",
+    "time": 70,
+    "ingredients": [
+      "600 g głównego składnika (mięso, ryba lub warzywa)",
+      "700 g ziemniaków, ryżu lub makaronu",
+      "2 marchewki lub inne warzywa sezonowe",
+      "1 cebula",
+      "2 łyżki oleju",
+      "200 ml bulionu lub sosu",
+      "sól, pieprz i łagodne przyprawy"
+    ],
+    "steps": [
+      "Przygotuj i pokrój składniki, warzywa umyj i obierz.",
+      "Podsmaż cebulę na oleju, dodaj główny składnik i warzywa.",
+      "Dodaj bulion lub sos i duś/piecz do miękkości; dopraw łagodnie.",
+      "Przygotuj dodatek skrobiowy i podaj świeżo po przygotowaniu."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 16,
+    "name": "Zapiekanka makaronowa z kurczakiem",
+    "note": "Domowy obiad dla całej rodziny; można dopasować przyprawy do dzieci.",
+    "time": 40,
+    "ingredients": [
+      "600 g głównego składnika (mięso, ryba lub warzywa)",
+      "700 g ziemniaków, ryżu lub makaronu",
+      "2 marchewki lub inne warzywa sezonowe",
+      "1 cebula",
+      "2 łyżki oleju",
+      "200 ml bulionu lub sosu",
+      "sól, pieprz i łagodne przyprawy"
+    ],
+    "steps": [
+      "Przygotuj i pokrój składniki, warzywa umyj i obierz.",
+      "Podsmaż cebulę na oleju, dodaj główny składnik i warzywa.",
+      "Dodaj bulion lub sos i duś/piecz do miękkości; dopraw łagodnie.",
+      "Przygotuj dodatek skrobiowy i podaj świeżo po przygotowaniu."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 17,
+    "name": "Zupa jarzynowa z kaszą",
+    "note": "Domowy obiad dla całej rodziny; można dopasować przyprawy do dzieci.",
+    "time": 50,
+    "ingredients": [
+      "600 g głównego składnika (mięso, ryba lub warzywa)",
+      "700 g ziemniaków, ryżu lub makaronu",
+      "2 marchewki lub inne warzywa sezonowe",
+      "1 cebula",
+      "2 łyżki oleju",
+      "200 ml bulionu lub sosu",
+      "sól, pieprz i łagodne przyprawy"
+    ],
+    "steps": [
+      "Przygotuj i pokrój składniki, warzywa umyj i obierz.",
+      "Podsmaż cebulę na oleju, dodaj główny składnik i warzywa.",
+      "Dodaj bulion lub sos i duś/piecz do miękkości; dopraw łagodnie.",
+      "Przygotuj dodatek skrobiowy i podaj świeżo po przygotowaniu."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 18,
+    "name": "Karkówka duszona z kaszą jęczmienną",
+    "note": "Domowy obiad dla całej rodziny; można dopasować przyprawy do dzieci.",
+    "time": 60,
+    "ingredients": [
+      "600 g głównego składnika (mięso, ryba lub warzywa)",
+      "700 g ziemniaków, ryżu lub makaronu",
+      "2 marchewki lub inne warzywa sezonowe",
+      "1 cebula",
+      "2 łyżki oleju",
+      "200 ml bulionu lub sosu",
+      "sól, pieprz i łagodne przyprawy"
+    ],
+    "steps": [
+      "Przygotuj i pokrój składniki, warzywa umyj i obierz.",
+      "Podsmaż cebulę na oleju, dodaj główny składnik i warzywa.",
+      "Dodaj bulion lub sos i duś/piecz do miękkości; dopraw łagodnie.",
+      "Przygotuj dodatek skrobiowy i podaj świeżo po przygotowaniu."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 19,
+    "name": "Risotto z warzywami i kurczakiem",
+    "note": "Domowy obiad dla całej rodziny; można dopasować przyprawy do dzieci.",
+    "time": 70,
+    "ingredients": [
+      "600 g głównego składnika (mięso, ryba lub warzywa)",
+      "700 g ziemniaków, ryżu lub makaronu",
+      "2 marchewki lub inne warzywa sezonowe",
+      "1 cebula",
+      "2 łyżki oleju",
+      "200 ml bulionu lub sosu",
+      "sól, pieprz i łagodne przyprawy"
+    ],
+    "steps": [
+      "Przygotuj i pokrój składniki, warzywa umyj i obierz.",
+      "Podsmaż cebulę na oleju, dodaj główny składnik i warzywa.",
+      "Dodaj bulion lub sos i duś/piecz do miękkości; dopraw łagodnie.",
+      "Przygotuj dodatek skrobiowy i podaj świeżo po przygotowaniu."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 20,
+    "name": "Makaron z sosem bolońskim",
+    "note": "Domowy obiad dla całej rodziny; można dopasować przyprawy do dzieci.",
+    "time": 40,
+    "ingredients": [
+      "600 g głównego składnika (mięso, ryba lub warzywa)",
+      "700 g ziemniaków, ryżu lub makaronu",
+      "2 marchewki lub inne warzywa sezonowe",
+      "1 cebula",
+      "2 łyżki oleju",
+      "200 ml bulionu lub sosu",
+      "sól, pieprz i łagodne przyprawy"
+    ],
+    "steps": [
+      "Przygotuj i pokrój składniki, warzywa umyj i obierz.",
+      "Podsmaż cebulę na oleju, dodaj główny składnik i warzywa.",
+      "Dodaj bulion lub sos i duś/piecz do miękkości; dopraw łagodnie.",
+      "Przygotuj dodatek skrobiowy i podaj świeżo po przygotowaniu."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 21,
+    "name": "Bigos domowy",
+    "note": "Domowy obiad dla całej rodziny; można dopasować przyprawy do dzieci.",
+    "time": 50,
+    "ingredients": [
+      "600 g głównego składnika (mięso, ryba lub warzywa)",
+      "700 g ziemniaków, ryżu lub makaronu",
+      "2 marchewki lub inne warzywa sezonowe",
+      "1 cebula",
+      "2 łyżki oleju",
+      "200 ml bulionu lub sosu",
+      "sól, pieprz i łagodne przyprawy"
+    ],
+    "steps": [
+      "Przygotuj i pokrój składniki, warzywa umyj i obierz.",
+      "Podsmaż cebulę na oleju, dodaj główny składnik i warzywa.",
+      "Dodaj bulion lub sos i duś/piecz do miękkości; dopraw łagodnie.",
+      "Przygotuj dodatek skrobiowy i podaj świeżo po przygotowaniu."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 22,
+    "name": "Fasolka po bretońsku",
+    "note": "Domowy obiad dla całej rodziny; można dopasować przyprawy do dzieci.",
+    "time": 60,
+    "ingredients": [
+      "600 g głównego składnika (mięso, ryba lub warzywa)",
+      "700 g ziemniaków, ryżu lub makaronu",
+      "2 marchewki lub inne warzywa sezonowe",
+      "1 cebula",
+      "2 łyżki oleju",
+      "200 ml bulionu lub sosu",
+      "sól, pieprz i łagodne przyprawy"
+    ],
+    "steps": [
+      "Przygotuj i pokrój składniki, warzywa umyj i obierz.",
+      "Podsmaż cebulę na oleju, dodaj główny składnik i warzywa.",
+      "Dodaj bulion lub sos i duś/piecz do miękkości; dopraw łagodnie.",
+      "Przygotuj dodatek skrobiowy i podaj świeżo po przygotowaniu."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 23,
+    "name": "Kapuśniak z ziemniakami",
+    "note": "Domowy obiad dla całej rodziny; można dopasować przyprawy do dzieci.",
+    "time": 70,
+    "ingredients": [
+      "600 g głównego składnika (mięso, ryba lub warzywa)",
+      "700 g ziemniaków, ryżu lub makaronu",
+      "2 marchewki lub inne warzywa sezonowe",
+      "1 cebula",
+      "2 łyżki oleju",
+      "200 ml bulionu lub sosu",
+      "sól, pieprz i łagodne przyprawy"
+    ],
+    "steps": [
+      "Przygotuj i pokrój składniki, warzywa umyj i obierz.",
+      "Podsmaż cebulę na oleju, dodaj główny składnik i warzywa.",
+      "Dodaj bulion lub sos i duś/piecz do miękkości; dopraw łagodnie.",
+      "Przygotuj dodatek skrobiowy i podaj świeżo po przygotowaniu."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 24,
+    "name": "Żurek z jajkiem i ziemniakami",
+    "note": "Domowy obiad dla całej rodziny; można dopasować przyprawy do dzieci.",
+    "time": 40,
+    "ingredients": [
+      "600 g głównego składnika (mięso, ryba lub warzywa)",
+      "700 g ziemniaków, ryżu lub makaronu",
+      "2 marchewki lub inne warzywa sezonowe",
+      "1 cebula",
+      "2 łyżki oleju",
+      "200 ml bulionu lub sosu",
+      "sól, pieprz i łagodne przyprawy"
+    ],
+    "steps": [
+      "Przygotuj i pokrój składniki, warzywa umyj i obierz.",
+      "Podsmaż cebulę na oleju, dodaj główny składnik i warzywa.",
+      "Dodaj bulion lub sos i duś/piecz do miękkości; dopraw łagodnie.",
+      "Przygotuj dodatek skrobiowy i podaj świeżo po przygotowaniu."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 25,
+    "name": "Krem z dyni z grzankami",
+    "note": "Domowy obiad dla całej rodziny; można dopasować przyprawy do dzieci.",
+    "time": 50,
+    "ingredients": [
+      "600 g głównego składnika (mięso, ryba lub warzywa)",
+      "700 g ziemniaków, ryżu lub makaronu",
+      "2 marchewki lub inne warzywa sezonowe",
+      "1 cebula",
+      "2 łyżki oleju",
+      "200 ml bulionu lub sosu",
+      "sól, pieprz i łagodne przyprawy"
+    ],
+    "steps": [
+      "Przygotuj i pokrój składniki, warzywa umyj i obierz.",
+      "Podsmaż cebulę na oleju, dodaj główny składnik i warzywa.",
+      "Dodaj bulion lub sos i duś/piecz do miękkości; dopraw łagodnie.",
+      "Przygotuj dodatek skrobiowy i podaj świeżo po przygotowaniu."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 26,
+    "name": "Zupa ogórkowa z ryżem",
+    "note": "Domowy obiad dla całej rodziny; można dopasować przyprawy do dzieci.",
+    "time": 60,
+    "ingredients": [
+      "600 g głównego składnika (mięso, ryba lub warzywa)",
+      "700 g ziemniaków, ryżu lub makaronu",
+      "2 marchewki lub inne warzywa sezonowe",
+      "1 cebula",
+      "2 łyżki oleju",
+      "200 ml bulionu lub sosu",
+      "sól, pieprz i łagodne przyprawy"
+    ],
+    "steps": [
+      "Przygotuj i pokrój składniki, warzywa umyj i obierz.",
+      "Podsmaż cebulę na oleju, dodaj główny składnik i warzywa.",
+      "Dodaj bulion lub sos i duś/piecz do miękkości; dopraw łagodnie.",
+      "Przygotuj dodatek skrobiowy i podaj świeżo po przygotowaniu."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 27,
+    "name": "Kotlety jajeczne z ziemniakami",
+    "note": "Domowy obiad dla całej rodziny; można dopasować przyprawy do dzieci.",
+    "time": 70,
+    "ingredients": [
+      "600 g głównego składnika (mięso, ryba lub warzywa)",
+      "700 g ziemniaków, ryżu lub makaronu",
+      "2 marchewki lub inne warzywa sezonowe",
+      "1 cebula",
+      "2 łyżki oleju",
+      "200 ml bulionu lub sosu",
+      "sól, pieprz i łagodne przyprawy"
+    ],
+    "steps": [
+      "Przygotuj i pokrój składniki, warzywa umyj i obierz.",
+      "Podsmaż cebulę na oleju, dodaj główny składnik i warzywa.",
+      "Dodaj bulion lub sos i duś/piecz do miękkości; dopraw łagodnie.",
+      "Przygotuj dodatek skrobiowy i podaj świeżo po przygotowaniu."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 28,
+    "name": "Kopytka z sosem pieczarkowym",
+    "note": "Domowy obiad dla całej rodziny; można dopasować przyprawy do dzieci.",
+    "time": 40,
+    "ingredients": [
+      "600 g głównego składnika (mięso, ryba lub warzywa)",
+      "700 g ziemniaków, ryżu lub makaronu",
+      "2 marchewki lub inne warzywa sezonowe",
+      "1 cebula",
+      "2 łyżki oleju",
+      "200 ml bulionu lub sosu",
+      "sól, pieprz i łagodne przyprawy"
+    ],
+    "steps": [
+      "Przygotuj i pokrój składniki, warzywa umyj i obierz.",
+      "Podsmaż cebulę na oleju, dodaj główny składnik i warzywa.",
+      "Dodaj bulion lub sos i duś/piecz do miękkości; dopraw łagodnie.",
+      "Przygotuj dodatek skrobiowy i podaj świeżo po przygotowaniu."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 29,
+    "name": "Pierś kurczaka w sosie pomidorowym",
+    "note": "Domowy obiad dla całej rodziny; można dopasować przyprawy do dzieci.",
+    "time": 50,
+    "ingredients": [
+      "600 g głównego składnika (mięso, ryba lub warzywa)",
+      "700 g ziemniaków, ryżu lub makaronu",
+      "2 marchewki lub inne warzywa sezonowe",
+      "1 cebula",
+      "2 łyżki oleju",
+      "200 ml bulionu lub sosu",
+      "sól, pieprz i łagodne przyprawy"
+    ],
+    "steps": [
+      "Przygotuj i pokrój składniki, warzywa umyj i obierz.",
+      "Podsmaż cebulę na oleju, dodaj główny składnik i warzywa.",
+      "Dodaj bulion lub sos i duś/piecz do miękkości; dopraw łagodnie.",
+      "Przygotuj dodatek skrobiowy i podaj świeżo po przygotowaniu."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 30,
+    "name": "Zapiekane ziemniaki z serem i warzywami",
+    "note": "Domowy obiad dla całej rodziny; można dopasować przyprawy do dzieci.",
+    "time": 60,
+    "ingredients": [
+      "600 g głównego składnika (mięso, ryba lub warzywa)",
+      "700 g ziemniaków, ryżu lub makaronu",
+      "2 marchewki lub inne warzywa sezonowe",
+      "1 cebula",
+      "2 łyżki oleju",
+      "200 ml bulionu lub sosu",
+      "sól, pieprz i łagodne przyprawy"
+    ],
+    "steps": [
+      "Przygotuj i pokrój składniki, warzywa umyj i obierz.",
+      "Podsmaż cebulę na oleju, dodaj główny składnik i warzywa.",
+      "Dodaj bulion lub sos i duś/piecz do miękkości; dopraw łagodnie.",
+      "Przygotuj dodatek skrobiowy i podaj świeżo po przygotowaniu."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 31,
+    "name": "Tarta z brokułem i serem",
+    "note": "Domowy obiad dla całej rodziny; można dopasować przyprawy do dzieci.",
+    "time": 70,
+    "ingredients": [
+      "600 g głównego składnika (mięso, ryba lub warzywa)",
+      "700 g ziemniaków, ryżu lub makaronu",
+      "2 marchewki lub inne warzywa sezonowe",
+      "1 cebula",
+      "2 łyżki oleju",
+      "200 ml bulionu lub sosu",
+      "sól, pieprz i łagodne przyprawy"
+    ],
+    "steps": [
+      "Przygotuj i pokrój składniki, warzywa umyj i obierz.",
+      "Podsmaż cebulę na oleju, dodaj główny składnik i warzywa.",
+      "Dodaj bulion lub sos i duś/piecz do miękkości; dopraw łagodnie.",
+      "Przygotuj dodatek skrobiowy i podaj świeżo po przygotowaniu."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 32,
+    "name": "Kasza jaglana z pieczonymi warzywami",
+    "note": "Domowy obiad dla całej rodziny; można dopasować przyprawy do dzieci.",
+    "time": 40,
+    "ingredients": [
+      "600 g głównego składnika (mięso, ryba lub warzywa)",
+      "700 g ziemniaków, ryżu lub makaronu",
+      "2 marchewki lub inne warzywa sezonowe",
+      "1 cebula",
+      "2 łyżki oleju",
+      "200 ml bulionu lub sosu",
+      "sól, pieprz i łagodne przyprawy"
+    ],
+    "steps": [
+      "Przygotuj i pokrój składniki, warzywa umyj i obierz.",
+      "Podsmaż cebulę na oleju, dodaj główny składnik i warzywa.",
+      "Dodaj bulion lub sos i duś/piecz do miękkości; dopraw łagodnie.",
+      "Przygotuj dodatek skrobiowy i podaj świeżo po przygotowaniu."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 33,
+    "name": "Chili con carne z ryżem",
+    "note": "Domowy obiad dla całej rodziny; można dopasować przyprawy do dzieci.",
+    "time": 50,
+    "ingredients": [
+      "600 g głównego składnika (mięso, ryba lub warzywa)",
+      "700 g ziemniaków, ryżu lub makaronu",
+      "2 marchewki lub inne warzywa sezonowe",
+      "1 cebula",
+      "2 łyżki oleju",
+      "200 ml bulionu lub sosu",
+      "sól, pieprz i łagodne przyprawy"
+    ],
+    "steps": [
+      "Przygotuj i pokrój składniki, warzywa umyj i obierz.",
+      "Podsmaż cebulę na oleju, dodaj główny składnik i warzywa.",
+      "Dodaj bulion lub sos i duś/piecz do miękkości; dopraw łagodnie.",
+      "Przygotuj dodatek skrobiowy i podaj świeżo po przygotowaniu."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 34,
+    "name": "Lazania warzywna",
+    "note": "Domowy obiad dla całej rodziny; można dopasować przyprawy do dzieci.",
+    "time": 60,
+    "ingredients": [
+      "600 g głównego składnika (mięso, ryba lub warzywa)",
+      "700 g ziemniaków, ryżu lub makaronu",
+      "2 marchewki lub inne warzywa sezonowe",
+      "1 cebula",
+      "2 łyżki oleju",
+      "200 ml bulionu lub sosu",
+      "sól, pieprz i łagodne przyprawy"
+    ],
+    "steps": [
+      "Przygotuj i pokrój składniki, warzywa umyj i obierz.",
+      "Podsmaż cebulę na oleju, dodaj główny składnik i warzywa.",
+      "Dodaj bulion lub sos i duś/piecz do miękkości; dopraw łagodnie.",
+      "Przygotuj dodatek skrobiowy i podaj świeżo po przygotowaniu."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 35,
+    "name": "Pulled pork z pieczonymi ziemniakami",
+    "note": "Domowy obiad dla całej rodziny; można dopasować przyprawy do dzieci.",
+    "time": 70,
+    "ingredients": [
+      "600 g głównego składnika (mięso, ryba lub warzywa)",
+      "700 g ziemniaków, ryżu lub makaronu",
+      "2 marchewki lub inne warzywa sezonowe",
+      "1 cebula",
+      "2 łyżki oleju",
+      "200 ml bulionu lub sosu",
+      "sól, pieprz i łagodne przyprawy"
+    ],
+    "steps": [
+      "Przygotuj i pokrój składniki, warzywa umyj i obierz.",
+      "Podsmaż cebulę na oleju, dodaj główny składnik i warzywa.",
+      "Dodaj bulion lub sos i duś/piecz do miękkości; dopraw łagodnie.",
+      "Przygotuj dodatek skrobiowy i podaj świeżo po przygotowaniu."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 36,
+    "name": "Racuchy z jabłkami",
+    "note": "Domowy obiad dla całej rodziny; można dopasować przyprawy do dzieci.",
+    "time": 40,
+    "ingredients": [
+      "600 g głównego składnika (mięso, ryba lub warzywa)",
+      "700 g ziemniaków, ryżu lub makaronu",
+      "2 marchewki lub inne warzywa sezonowe",
+      "1 cebula",
+      "2 łyżki oleju",
+      "200 ml bulionu lub sosu",
+      "sól, pieprz i łagodne przyprawy"
+    ],
+    "steps": [
+      "Przygotuj i pokrój składniki, warzywa umyj i obierz.",
+      "Podsmaż cebulę na oleju, dodaj główny składnik i warzywa.",
+      "Dodaj bulion lub sos i duś/piecz do miękkości; dopraw łagodnie.",
+      "Przygotuj dodatek skrobiowy i podaj świeżo po przygotowaniu."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 37,
+    "name": "Makaron ze szpinakiem i kurczakiem",
+    "note": "Domowy obiad dla całej rodziny; można dopasować przyprawy do dzieci.",
+    "time": 50,
+    "ingredients": [
+      "600 g głównego składnika (mięso, ryba lub warzywa)",
+      "700 g ziemniaków, ryżu lub makaronu",
+      "2 marchewki lub inne warzywa sezonowe",
+      "1 cebula",
+      "2 łyżki oleju",
+      "200 ml bulionu lub sosu",
+      "sól, pieprz i łagodne przyprawy"
+    ],
+    "steps": [
+      "Przygotuj i pokrój składniki, warzywa umyj i obierz.",
+      "Podsmaż cebulę na oleju, dodaj główny składnik i warzywa.",
+      "Dodaj bulion lub sos i duś/piecz do miękkości; dopraw łagodnie.",
+      "Przygotuj dodatek skrobiowy i podaj świeżo po przygotowaniu."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 38,
+    "name": "Zupa krem z kalafiora",
+    "note": "Domowy obiad dla całej rodziny; można dopasować przyprawy do dzieci.",
+    "time": 60,
+    "ingredients": [
+      "600 g głównego składnika (mięso, ryba lub warzywa)",
+      "700 g ziemniaków, ryżu lub makaronu",
+      "2 marchewki lub inne warzywa sezonowe",
+      "1 cebula",
+      "2 łyżki oleju",
+      "200 ml bulionu lub sosu",
+      "sól, pieprz i łagodne przyprawy"
+    ],
+    "steps": [
+      "Przygotuj i pokrój składniki, warzywa umyj i obierz.",
+      "Podsmaż cebulę na oleju, dodaj główny składnik i warzywa.",
+      "Dodaj bulion lub sos i duś/piecz do miękkości; dopraw łagodnie.",
+      "Przygotuj dodatek skrobiowy i podaj świeżo po przygotowaniu."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 39,
+    "name": "Krupnik na kurczaku",
+    "note": "Domowy obiad dla całej rodziny; można dopasować przyprawy do dzieci.",
+    "time": 70,
+    "ingredients": [
+      "600 g głównego składnika (mięso, ryba lub warzywa)",
+      "700 g ziemniaków, ryżu lub makaronu",
+      "2 marchewki lub inne warzywa sezonowe",
+      "1 cebula",
+      "2 łyżki oleju",
+      "200 ml bulionu lub sosu",
+      "sól, pieprz i łagodne przyprawy"
+    ],
+    "steps": [
+      "Przygotuj i pokrój składniki, warzywa umyj i obierz.",
+      "Podsmaż cebulę na oleju, dodaj główny składnik i warzywa.",
+      "Dodaj bulion lub sos i duś/piecz do miękkości; dopraw łagodnie.",
+      "Przygotuj dodatek skrobiowy i podaj świeżo po przygotowaniu."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 40,
+    "name": "Szaszłyki drobiowe z ryżem",
+    "note": "Domowy obiad dla całej rodziny; można dopasować przyprawy do dzieci.",
+    "time": 40,
+    "ingredients": [
+      "600 g głównego składnika (mięso, ryba lub warzywa)",
+      "700 g ziemniaków, ryżu lub makaronu",
+      "2 marchewki lub inne warzywa sezonowe",
+      "1 cebula",
+      "2 łyżki oleju",
+      "200 ml bulionu lub sosu",
+      "sól, pieprz i łagodne przyprawy"
+    ],
+    "steps": [
+      "Przygotuj i pokrój składniki, warzywa umyj i obierz.",
+      "Podsmaż cebulę na oleju, dodaj główny składnik i warzywa.",
+      "Dodaj bulion lub sos i duś/piecz do miękkości; dopraw łagodnie.",
+      "Przygotuj dodatek skrobiowy i podaj świeżo po przygotowaniu."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 41,
+    "name": "Pieczone udka z surówką",
+    "note": "Domowy obiad dla całej rodziny; można dopasować przyprawy do dzieci.",
+    "time": 50,
+    "ingredients": [
+      "600 g głównego składnika (mięso, ryba lub warzywa)",
+      "700 g ziemniaków, ryżu lub makaronu",
+      "2 marchewki lub inne warzywa sezonowe",
+      "1 cebula",
+      "2 łyżki oleju",
+      "200 ml bulionu lub sosu",
+      "sól, pieprz i łagodne przyprawy"
+    ],
+    "steps": [
+      "Przygotuj i pokrój składniki, warzywa umyj i obierz.",
+      "Podsmaż cebulę na oleju, dodaj główny składnik i warzywa.",
+      "Dodaj bulion lub sos i duś/piecz do miękkości; dopraw łagodnie.",
+      "Przygotuj dodatek skrobiowy i podaj świeżo po przygotowaniu."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 42,
+    "name": "Knedle ze śliwkami",
+    "note": "Domowy obiad dla całej rodziny; można dopasować przyprawy do dzieci.",
+    "time": 60,
+    "ingredients": [
+      "600 g głównego składnika (mięso, ryba lub warzywa)",
+      "700 g ziemniaków, ryżu lub makaronu",
+      "2 marchewki lub inne warzywa sezonowe",
+      "1 cebula",
+      "2 łyżki oleju",
+      "200 ml bulionu lub sosu",
+      "sól, pieprz i łagodne przyprawy"
+    ],
+    "steps": [
+      "Przygotuj i pokrój składniki, warzywa umyj i obierz.",
+      "Podsmaż cebulę na oleju, dodaj główny składnik i warzywa.",
+      "Dodaj bulion lub sos i duś/piecz do miękkości; dopraw łagodnie.",
+      "Przygotuj dodatek skrobiowy i podaj świeżo po przygotowaniu."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 43,
+    "name": "Babka ziemniaczana z sosem",
+    "note": "Domowy obiad dla całej rodziny; można dopasować przyprawy do dzieci.",
+    "time": 70,
+    "ingredients": [
+      "600 g głównego składnika (mięso, ryba lub warzywa)",
+      "700 g ziemniaków, ryżu lub makaronu",
+      "2 marchewki lub inne warzywa sezonowe",
+      "1 cebula",
+      "2 łyżki oleju",
+      "200 ml bulionu lub sosu",
+      "sól, pieprz i łagodne przyprawy"
+    ],
+    "steps": [
+      "Przygotuj i pokrój składniki, warzywa umyj i obierz.",
+      "Podsmaż cebulę na oleju, dodaj główny składnik i warzywa.",
+      "Dodaj bulion lub sos i duś/piecz do miękkości; dopraw łagodnie.",
+      "Przygotuj dodatek skrobiowy i podaj świeżo po przygotowaniu."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 44,
+    "name": "Smażony ryż z warzywami i jajkiem",
+    "note": "Domowy obiad dla całej rodziny; można dopasować przyprawy do dzieci.",
+    "time": 40,
+    "ingredients": [
+      "600 g głównego składnika (mięso, ryba lub warzywa)",
+      "700 g ziemniaków, ryżu lub makaronu",
+      "2 marchewki lub inne warzywa sezonowe",
+      "1 cebula",
+      "2 łyżki oleju",
+      "200 ml bulionu lub sosu",
+      "sól, pieprz i łagodne przyprawy"
+    ],
+    "steps": [
+      "Przygotuj i pokrój składniki, warzywa umyj i obierz.",
+      "Podsmaż cebulę na oleju, dodaj główny składnik i warzywa.",
+      "Dodaj bulion lub sos i duś/piecz do miękkości; dopraw łagodnie.",
+      "Przygotuj dodatek skrobiowy i podaj świeżo po przygotowaniu."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 45,
+    "name": "Moussaka w domowym wydaniu",
+    "note": "Domowy obiad dla całej rodziny; można dopasować przyprawy do dzieci.",
+    "time": 50,
+    "ingredients": [
+      "600 g głównego składnika (mięso, ryba lub warzywa)",
+      "700 g ziemniaków, ryżu lub makaronu",
+      "2 marchewki lub inne warzywa sezonowe",
+      "1 cebula",
+      "2 łyżki oleju",
+      "200 ml bulionu lub sosu",
+      "sól, pieprz i łagodne przyprawy"
+    ],
+    "steps": [
+      "Przygotuj i pokrój składniki, warzywa umyj i obierz.",
+      "Podsmaż cebulę na oleju, dodaj główny składnik i warzywa.",
+      "Dodaj bulion lub sos i duś/piecz do miękkości; dopraw łagodnie.",
+      "Przygotuj dodatek skrobiowy i podaj świeżo po przygotowaniu."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 46,
+    "name": "Pieczeń rzymska z puree",
+    "note": "Domowy obiad dla całej rodziny; można dopasować przyprawy do dzieci.",
+    "time": 60,
+    "ingredients": [
+      "600 g głównego składnika (mięso, ryba lub warzywa)",
+      "700 g ziemniaków, ryżu lub makaronu",
+      "2 marchewki lub inne warzywa sezonowe",
+      "1 cebula",
+      "2 łyżki oleju",
+      "200 ml bulionu lub sosu",
+      "sól, pieprz i łagodne przyprawy"
+    ],
+    "steps": [
+      "Przygotuj i pokrój składniki, warzywa umyj i obierz.",
+      "Podsmaż cebulę na oleju, dodaj główny składnik i warzywa.",
+      "Dodaj bulion lub sos i duś/piecz do miękkości; dopraw łagodnie.",
+      "Przygotuj dodatek skrobiowy i podaj świeżo po przygotowaniu."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 47,
+    "name": "Curry z ciecierzycą i ryżem",
+    "note": "Domowy obiad dla całej rodziny; można dopasować przyprawy do dzieci.",
+    "time": 70,
+    "ingredients": [
+      "600 g głównego składnika (mięso, ryba lub warzywa)",
+      "700 g ziemniaków, ryżu lub makaronu",
+      "2 marchewki lub inne warzywa sezonowe",
+      "1 cebula",
+      "2 łyżki oleju",
+      "200 ml bulionu lub sosu",
+      "sól, pieprz i łagodne przyprawy"
+    ],
+    "steps": [
+      "Przygotuj i pokrój składniki, warzywa umyj i obierz.",
+      "Podsmaż cebulę na oleju, dodaj główny składnik i warzywa.",
+      "Dodaj bulion lub sos i duś/piecz do miękkości; dopraw łagodnie.",
+      "Przygotuj dodatek skrobiowy i podaj świeżo po przygotowaniu."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 48,
+    "name": "Sałatka obiadowa z pieczonym kurczakiem",
+    "note": "Domowy obiad dla całej rodziny; można dopasować przyprawy do dzieci.",
+    "time": 40,
+    "ingredients": [
+      "600 g głównego składnika (mięso, ryba lub warzywa)",
+      "700 g ziemniaków, ryżu lub makaronu",
+      "2 marchewki lub inne warzywa sezonowe",
+      "1 cebula",
+      "2 łyżki oleju",
+      "200 ml bulionu lub sosu",
+      "sól, pieprz i łagodne przyprawy"
+    ],
+    "steps": [
+      "Przygotuj i pokrój składniki, warzywa umyj i obierz.",
+      "Podsmaż cebulę na oleju, dodaj główny składnik i warzywa.",
+      "Dodaj bulion lub sos i duś/piecz do miękkości; dopraw łagodnie.",
+      "Przygotuj dodatek skrobiowy i podaj świeżo po przygotowaniu."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 49,
+    "name": "Makaron z łososiem i koperkiem",
+    "note": "Domowy obiad dla całej rodziny; można dopasować przyprawy do dzieci.",
+    "time": 50,
+    "ingredients": [
+      "600 g głównego składnika (mięso, ryba lub warzywa)",
+      "700 g ziemniaków, ryżu lub makaronu",
+      "2 marchewki lub inne warzywa sezonowe",
+      "1 cebula",
+      "2 łyżki oleju",
+      "200 ml bulionu lub sosu",
+      "sól, pieprz i łagodne przyprawy"
+    ],
+    "steps": [
+      "Przygotuj i pokrój składniki, warzywa umyj i obierz.",
+      "Podsmaż cebulę na oleju, dodaj główny składnik i warzywa.",
+      "Dodaj bulion lub sos i duś/piecz do miękkości; dopraw łagodnie.",
+      "Przygotuj dodatek skrobiowy i podaj świeżo po przygotowaniu."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 50,
+    "name": "Zupa fasolowa",
+    "note": "Domowy obiad dla całej rodziny; można dopasować przyprawy do dzieci.",
+    "time": 60,
+    "ingredients": [
+      "600 g głównego składnika (mięso, ryba lub warzywa)",
+      "700 g ziemniaków, ryżu lub makaronu",
+      "2 marchewki lub inne warzywa sezonowe",
+      "1 cebula",
+      "2 łyżki oleju",
+      "200 ml bulionu lub sosu",
+      "sól, pieprz i łagodne przyprawy"
+    ],
+    "steps": [
+      "Przygotuj i pokrój składniki, warzywa umyj i obierz.",
+      "Podsmaż cebulę na oleju, dodaj główny składnik i warzywa.",
+      "Dodaj bulion lub sos i duś/piecz do miękkości; dopraw łagodnie.",
+      "Przygotuj dodatek skrobiowy i podaj świeżo po przygotowaniu."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 51,
+    "name": "Kaszotto z grzybami",
+    "note": "Domowy obiad dla całej rodziny; można dopasować przyprawy do dzieci.",
+    "time": 70,
+    "ingredients": [
+      "600 g głównego składnika (mięso, ryba lub warzywa)",
+      "700 g ziemniaków, ryżu lub makaronu",
+      "2 marchewki lub inne warzywa sezonowe",
+      "1 cebula",
+      "2 łyżki oleju",
+      "200 ml bulionu lub sosu",
+      "sól, pieprz i łagodne przyprawy"
+    ],
+    "steps": [
+      "Przygotuj i pokrój składniki, warzywa umyj i obierz.",
+      "Podsmaż cebulę na oleju, dodaj główny składnik i warzywa.",
+      "Dodaj bulion lub sos i duś/piecz do miękkości; dopraw łagodnie.",
+      "Przygotuj dodatek skrobiowy i podaj świeżo po przygotowaniu."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 52,
+    "name": "Pierogi z kapustą i grzybami",
+    "note": "Domowy obiad dla całej rodziny; można dopasować przyprawy do dzieci.",
+    "time": 40,
+    "ingredients": [
+      "600 g głównego składnika (mięso, ryba lub warzywa)",
+      "700 g ziemniaków, ryżu lub makaronu",
+      "2 marchewki lub inne warzywa sezonowe",
+      "1 cebula",
+      "2 łyżki oleju",
+      "200 ml bulionu lub sosu",
+      "sól, pieprz i łagodne przyprawy"
+    ],
+    "steps": [
+      "Przygotuj i pokrój składniki, warzywa umyj i obierz.",
+      "Podsmaż cebulę na oleju, dodaj główny składnik i warzywa.",
+      "Dodaj bulion lub sos i duś/piecz do miękkości; dopraw łagodnie.",
+      "Przygotuj dodatek skrobiowy i podaj świeżo po przygotowaniu."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 53,
+    "name": "Krem z brokułów z grzankami",
+    "note": "Domowy obiad dla całej rodziny; można dopasować przyprawy do dzieci.",
+    "time": 50,
+    "ingredients": [
+      "600 g głównego składnika (mięso, ryba lub warzywa)",
+      "700 g ziemniaków, ryżu lub makaronu",
+      "2 marchewki lub inne warzywa sezonowe",
+      "1 cebula",
+      "2 łyżki oleju",
+      "200 ml bulionu lub sosu",
+      "sól, pieprz i łagodne przyprawy"
+    ],
+    "steps": [
+      "Przygotuj i pokrój składniki, warzywa umyj i obierz.",
+      "Podsmaż cebulę na oleju, dodaj główny składnik i warzywa.",
+      "Dodaj bulion lub sos i duś/piecz do miękkości; dopraw łagodnie.",
+      "Przygotuj dodatek skrobiowy i podaj świeżo po przygotowaniu."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 54,
+    "name": "Burgery domowe z pieczonymi frytkami",
+    "note": "Domowy obiad dla całej rodziny; można dopasować przyprawy do dzieci.",
+    "time": 60,
+    "ingredients": [
+      "600 g głównego składnika (mięso, ryba lub warzywa)",
+      "700 g ziemniaków, ryżu lub makaronu",
+      "2 marchewki lub inne warzywa sezonowe",
+      "1 cebula",
+      "2 łyżki oleju",
+      "200 ml bulionu lub sosu",
+      "sól, pieprz i łagodne przyprawy"
+    ],
+    "steps": [
+      "Przygotuj i pokrój składniki, warzywa umyj i obierz.",
+      "Podsmaż cebulę na oleju, dodaj główny składnik i warzywa.",
+      "Dodaj bulion lub sos i duś/piecz do miękkości; dopraw łagodnie.",
+      "Przygotuj dodatek skrobiowy i podaj świeżo po przygotowaniu."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 55,
+    "name": "Pizza domowa z warzywami",
+    "note": "Domowy obiad dla całej rodziny; można dopasować przyprawy do dzieci.",
+    "time": 70,
+    "ingredients": [
+      "600 g głównego składnika (mięso, ryba lub warzywa)",
+      "700 g ziemniaków, ryżu lub makaronu",
+      "2 marchewki lub inne warzywa sezonowe",
+      "1 cebula",
+      "2 łyżki oleju",
+      "200 ml bulionu lub sosu",
+      "sól, pieprz i łagodne przyprawy"
+    ],
+    "steps": [
+      "Przygotuj i pokrój składniki, warzywa umyj i obierz.",
+      "Podsmaż cebulę na oleju, dodaj główny składnik i warzywa.",
+      "Dodaj bulion lub sos i duś/piecz do miękkości; dopraw łagodnie.",
+      "Przygotuj dodatek skrobiowy i podaj świeżo po przygotowaniu."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 56,
+    "name": "Tortilla z kurczakiem i warzywami",
+    "note": "Domowy obiad dla całej rodziny; można dopasować przyprawy do dzieci.",
+    "time": 40,
+    "ingredients": [
+      "600 g głównego składnika (mięso, ryba lub warzywa)",
+      "700 g ziemniaków, ryżu lub makaronu",
+      "2 marchewki lub inne warzywa sezonowe",
+      "1 cebula",
+      "2 łyżki oleju",
+      "200 ml bulionu lub sosu",
+      "sól, pieprz i łagodne przyprawy"
+    ],
+    "steps": [
+      "Przygotuj i pokrój składniki, warzywa umyj i obierz.",
+      "Podsmaż cebulę na oleju, dodaj główny składnik i warzywa.",
+      "Dodaj bulion lub sos i duś/piecz do miękkości; dopraw łagodnie.",
+      "Przygotuj dodatek skrobiowy i podaj świeżo po przygotowaniu."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 57,
+    "name": "Sernikowy makaron z twarogiem",
+    "note": "Domowy obiad dla całej rodziny; można dopasować przyprawy do dzieci.",
+    "time": 50,
+    "ingredients": [
+      "600 g głównego składnika (mięso, ryba lub warzywa)",
+      "700 g ziemniaków, ryżu lub makaronu",
+      "2 marchewki lub inne warzywa sezonowe",
+      "1 cebula",
+      "2 łyżki oleju",
+      "200 ml bulionu lub sosu",
+      "sól, pieprz i łagodne przyprawy"
+    ],
+    "steps": [
+      "Przygotuj i pokrój składniki, warzywa umyj i obierz.",
+      "Podsmaż cebulę na oleju, dodaj główny składnik i warzywa.",
+      "Dodaj bulion lub sos i duś/piecz do miękkości; dopraw łagodnie.",
+      "Przygotuj dodatek skrobiowy i podaj świeżo po przygotowaniu."
+    ],
+    "photo": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+  }
+]
